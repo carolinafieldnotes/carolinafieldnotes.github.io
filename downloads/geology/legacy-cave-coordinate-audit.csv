@@ -1,0 +1,4 @@
+Name,Source type,Legacy or alternate latitude,Legacy or alternate longitude,Interpretation,Mapped feature latitude,Mapped feature longitude,Source URL
+Boone’s Cave,2006 ShowCaves KMZ,35.381432507357,-80.06231559102825,Rejected as cave point; 36.8 miles from county OID 6,35.7997791960487,-80.46782262837883,https://www.showcaves.com/kmz/us/Boone.kmz
+Linville Caverns,ShowCaves KMZ,35.91632492990263,-81.93776897098648,"Legacy placement; about 1,088 feet from mapped public entrance",35.9191885,-81.9387987,https://www.showcaves.com/kmz/us/Linville.kmz
+Tory’s Den,NC State Parks access point,36.4019,-80.2995,Parking; separate from the OSM cave entrance,36.4031304,-80.3002883,https://www.ncparks.gov/state-parks/hanging-rock-state-park

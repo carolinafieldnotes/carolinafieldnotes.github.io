@@ -1,0 +1,10 @@
+.quick-look{padding-block:1rem 1.3rem}
+.quick-look-inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);overflow:hidden;background:var(--fn-night-surface-302922,#fffaf0);border:1px solid var(--fn-night-edge-78634f,#c8b58f);border-radius:5px}
+.quick-look-description{padding:clamp(.85rem,3vw,1.5rem)}
+.quick-look h2{margin:.15rem 0 .55rem;font-size:clamp(1.4rem,5vw,2.1rem);line-height:1.12}
+.quick-look p{line-height:1.43;margin:.5rem 0}
+.quick-look figure{margin:0;align-self:center;padding:.7rem}
+.quick-look figure img{display:block;width:100%;height:auto}
+.quick-look figcaption{font-size:.8rem;margin-top:.35rem;color:var(--fn-night-ink-cfc8b7,#554c41)}
+.quick-look .explore-record{margin-top:.15rem}
+@media(max-width:635px){.quick-look-inner{grid-template-columns:1fr}.quick-look figure{order:-1;padding:.7rem .7rem 0}.quick-look-description{padding:.7rem}.quick-look .field-map-pair{display:grid;grid-template-columns:1fr 1fr}}

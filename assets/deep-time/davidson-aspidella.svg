@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+<title id="t">Reading the Aspidella impression</title><desc id="d">Schematic with an elongated outline, a small shallow depression at the center, and subtle rings near the rim.</desc>
+<rect width="640" height="400" rx="20" fill="#f1e5cc"/>
+<rect x="17" y="17" width="606" height="366" rx="13" fill="none" stroke="#956e54" stroke-width="2"/>
+<text x="39" y="56" fill="#532c22" font-family="Georgia,serif" font-size="29" font-weight="bold">The shape in the stone</text>
+<text x="40" y="84" fill="#604538" font-family="system-ui,sans-serif" font-size="17">ASPIDELLA · NCSM 9713 · DAVIDSON COUNTY</text>
+<path d="M83 239c24-54 142-79 241-78 77 1 130 32 117 79-13 45-99 72-194 71-101-1-184-32-164-72Z" fill="#dabb92" stroke="#77513b" stroke-width="4"/>
+<path d="M107 241c19-42 104-67 207-67 53 0 94 13 112 31M102 261c29 25 87 37 150 37 79 0 152-23 178-54M125 275c31 13 74 15 116 16" fill="none" stroke="#a77b5d" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="262" cy="235" rx="25" ry="11" fill="#99704f" stroke="#704b35" stroke-width="2"/>
+<path d="M267 222l47-89h88M422 198l38-8h128" fill="none" stroke="#532c22" stroke-width="2"/>
+<circle cx="267" cy="222" r="4" fill="#532c22"/><circle cx="422" cy="198" r="4" fill="#532c22"/>
+<text x="321" y="122" fill="#532c22" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">Small central dip</text>
+<text x="464" y="178" fill="#532c22" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">Faint rim rings</text>
+<text x="40" y="355" fill="#604538" font-family="system-ui,sans-serif" font-size="19">Shape guide · not a fossil photograph or a scale drawing</text>
+</svg>

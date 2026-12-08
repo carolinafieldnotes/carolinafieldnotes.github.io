@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Carolina Fieldnotes · Caves &amp; rock shelters</name><Folder><name>Mapped feature or mine locality</name><Placemark><name>Linville Caverns</name><description>Mapped visitor entrance — OpenStreetMap visitor entrance; operator confirms the site on US 221. Not an underground survey.
+Linville Caverns · official entrance and driving directions: https://www.linvillecaverns.com/driving-directions
+Mapped entrance · OSM node 10790815678: https://www.openstreetmap.org/node/10790815678
+State Archives · 1939 opening and 1966 photo: https://www.dncr.nc.gov/blog/2016/07/01/linville-caverns-mcdowell-countys-wondrous-splendors-open-public
+1859 · Colton’s Mountain Scenery, Southern Appalachian Digital Collections: https://southernappalachiandigitalcollections.org/browse/search/mountain-scenery-the-scenery-of-the-mountains-of-western-north-carolina-and-northwestern-south-carolina-37205
+Alternate scan of Colton’s book: https://archive.org/details/mountainscenerys00colt
+Older ShowCaves listing: https://showcaves.com/english/usa/showcaves/Linville.html</description><Point><coordinates>-81.9387987,35.9191885,0</coordinates></Point></Placemark><Placemark><name>Indian House Cave</name><description>Mapped rock shelter — OpenStreetMap labels this as a rock shelter. State Parks and the operator separately mark the named trail feature.
+NC State Parks · Grandfather Mountain trail map: https://www.ncparks.gov/maps/grandfather-mountain-state-park-map/open#page=1
+Operator · Grandfather Trail description: https://grandfather.com/grandfather-trail/
+Mapped shelter · OSM node 4966598731: https://www.openstreetmap.org/node/4966598731</description><Point><coordinates>-81.8189396,36.1035795,0</coordinates></Point></Placemark><Placemark><name>Boone’s Cave</name><description>County-mapped cave — Davidson County GIS, named feature OID 6. The county also maps parking separately as OID 10.
+Davidson County GIS · named cave, OID 6: https://webgis.co.davidson.nc.us/arcgis/rest/services/OpenSpace/OpenSpaceBoonesCave/FeatureServer/3/query?where=OID%3D6&amp;outFields=Name&amp;outSR=4326&amp;f=json
+Davidson County · park record: https://www.co.davidson.nc.us/Facilities/Facility/Details/Boones-Cave-Park-10
+2006 ShowCaves listing: https://www.showcaves.com/english/usa/caves/Boone.html</description><Point><coordinates>-80.46782262837883,35.7997791960487,0</coordinates></Point></Placemark><Placemark><name>Tory’s Den</name><description>Mapped trail cave entrance — Public OpenStreetMap cave-entrance node. The park’s published parking coordinate is a different point.
+NC State Parks · designated trails: https://www.ncparks.gov/state-parks/hanging-rock-state-park/trails
+NC State Parks · access coordinates: https://www.ncparks.gov/state-parks/hanging-rock-state-park
+Mapped entrance · OSM node 4303472323: https://www.openstreetmap.org/node/4303472323</description><Point><coordinates>-80.3002883,36.4031304,0</coordinates></Point></Placemark></Folder><Folder><name>Area, viewpoint or historical locator</name><Placemark><name>Rumbling Bald cave area</name><description>System documented · access locator — NC State Parks publishes this for the Rumbling Bald access. It is not a cave mouth.
+NC State Parks · access coordinates: https://www.ncparks.gov/state-parks/chimney-rock-state-park
+North Carolina Cave Survey · Table 5, PDF page 35: https://caves.org/wp-content/uploads/Publications/JCKS/v82/82_4_221.pdf#page=35
+Journal article landing page: https://caves.org/journal-of-cave-and-karst-studies/jcks-articles/the-fauna-of-caves-and-other-subterranean-habitats-of-north-carolina-usa-2/
+1941 National Speleological Society Bulletin: https://digitalcommons.usf.edu/kip_articles/560/
+1880s mountain guide · original scan: https://upload.wikimedia.org/wikipedia/commons/a/ad/Descriptive_illustrated_guide-book_to_North_Carolina_mountains._Their_principal_resorts_%28IA_descriptiveillus00chun%29.pdf#page=53</description><Point><coordinates>-82.2194,35.4434,0</coordinates></Point></Placemark><Placemark><name>Gneiss Cave</name><description>Published photo viewpoint — Photo geotag (camera location), not a measured cave entrance.
+Chimney Rock operator · Gneiss Cave on the Outcroppings Trail: https://www.chimneyrockpark.com/view_trail/outcroppings-trail/
+NC State Parks · alternate trail listing: https://www.ncparks.gov/state-parks/chimney-rock-state-park/trails
+2015 photo and its coordinate metadata: https://commons.wikimedia.org/wiki/File:2015_18_0210_gneiss_cave.jpg</description><Point><coordinates>-82.249769,35.433119,0</coordinates></Point></Placemark><Placemark><name>Wolf’s Den</name><description>Historical viewpoint only — Published road-viewpoint coordinate from the historical site storyteller, not a cave point.
+John Preston Arthur · Wolf’s Den tradition, Chapter V, part 2: https://www.ncgenweb.us/watauga/old-site/hist_watauga/history-watauga5b.html
+1915 book scan · UNC copy: https://archive.org/details/historyofwataug00arth
+Alternate Library of Congress copy: https://www.loc.gov/item/15024250/
+American Revolution NC · viewpoint and source discussion: https://amrevnc.com/wolfs-den/</description><Point><coordinates>-81.6464,36.3150,0</coordinates></Point></Placemark><Placemark><name>Conley Cave</name><description>2013 community-map waypoint — Point read directly from the Conley Cave placemark in the LinvilleGorge.net community KMZ. A map waypoint, not a survey of the opening.
+LGMAPS · Google Earth downloads and documentation: https://www.lgmaps.org/?page_id=12
+2016 printable trail map · Conley Cave on PDF page 3: https://lgmaps.org/maps/lgnet/LGW20160722_letter.pdf#page=3
+2014 firsthand account and photo: https://itsgreenmon.blogspot.com/2014/01/jan18-lost-tour.html</description><Point><coordinates>-81.903686961,35.888075978,0</coordinates></Point></Placemark></Folder></Document></kml>

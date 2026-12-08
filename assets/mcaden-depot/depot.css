@@ -1,0 +1,8 @@
+.depot-archive .depot-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin:1rem 0}
+.depot-archive .depot-clipping{margin:0;min-width:0;border:1px solid currentColor;border-radius:12px;overflow:hidden;align-self:start}
+.depot-archive .depot-clipping img{display:block;width:100%;height:auto}
+.depot-archive figcaption{padding:.75rem}
+.depot-archive .depot-steps{list-style:none;margin:0;padding:0 0 0 .85rem;border-left:2px dotted currentColor}
+.depot-archive .depot-steps li+li{margin-top:.75rem}
+.depot-archive .depot-steps strong{display:block}
+@media(max-width:630px){.depot-archive .depot-layout{grid-template-columns:minmax(0,1fr)}}

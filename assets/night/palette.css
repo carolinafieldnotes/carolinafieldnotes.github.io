@@ -1,0 +1,20 @@
+/* Color tokens are scoped to the clock, not to the seasonal theme. */
+html[data-fieldnotes-theme="dark"]{
+  color-scheme:dark;
+  --fn-night-edge-5b6e63:#5b6e63;
+  --fn-night-edge-5b6e6342:#5b6e6342;
+  --fn-night-edge-78634f:#78634f;
+  --fn-night-edge-78634f52:#78634f52;
+  --fn-night-edge-78634f65:#78634f65;
+  --fn-night-edge-78634f75:#78634f75;
+  --fn-night-ink-badcc6:#badcc6;
+  --fn-night-ink-cfc8b7:#cfc8b7;
+  --fn-night-ink-edcf9f:#edcf9f;
+  --fn-night-ink-eee5d4:#eee5d4;
+  --fn-night-ink-f2b59e:#f2b59e;
+  --fn-night-surface-25332e:#25332e;
+  --fn-night-surface-302922:#302922;
+  --fn-night-surface-302922dd:#302922dd;
+  --fn-night-surface-35423a:#35423a;
+  --fn-night-surface-403529:#403529;
+}

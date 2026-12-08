@@ -1,0 +1,29 @@
+.rl-card h2{font:700 clamp(1.25rem,3.3vw,1.65rem)/1.2 Georgia,serif;margin:.25rem 0 .5rem}
+.rl-card .rl-label{display:inline-block;background:var(--fn-night-surface-403529,#f1e0bf);color:var(--fn-night-ink-f2b59e,#47301e);border:1px solid var(--fn-night-edge-78634f,#c7b08b);border-radius:.3rem;font-weight:700;font-size:.85rem;padding:.25rem .45rem;margin:.1rem 0 .45rem}
+.rl-sources{margin-top:.65rem;font-size:.88rem}
+.rl-sources summary{cursor:pointer;min-height:44px;display:list-item;padding:.6rem 0;box-sizing:border-box}
+.rl-sources a{overflow-wrap:anywhere}
+.rl-card[hidden],.rl-filters[hidden],#rl-empty[hidden]{display:none!important}
+.rl-grid{margin:0 0 2rem}
+#residential-browse{scroll-margin-top:5rem}
+#rl-filters label{min-width:0}#rl-filters input,#rl-filters select{min-height:44px;max-width:100%;width:100%;box-sizing:border-box}
+
+/* Field observation strip. Icons describe what to look for, not reconstructed imagery. */
+.rl-viewlog{margin:.8rem 0 .2rem;padding:clamp(.7rem,2vw,1rem);border:1px solid var(--fn-night-edge-78634f,#bda789);border-radius:7px;background:var(--fn-night-surface-302922,#fff7e6)}
+.rl-viewlog .kicker{margin:0;font-size:.67rem}
+.rl-viewlog h3{margin:.2rem 0 .55rem;font:700 clamp(1.25rem,3vw,1.65rem)/1.14 Georgia,serif}
+.rl-viewlog ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;list-style:none;padding:0;margin:.75rem 0}
+.rl-viewlog li{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;align-content:start;min-width:0;padding:.55rem;border:1px solid var(--fn-night-edge-78634f,#cdb895);border-radius:5px;background:var(--fn-night-surface-25332e,#fbf3df)}
+.rl-viewlog li>div{min-width:0}
+.rl-viewlog li svg{width:33px;height:33px;color:var(--fn-night-ink-edcf9f,#89533c)}
+.rl-viewlog time{display:block;font:750 .73rem/1.2 system-ui,sans-serif;letter-spacing:.015em;margin-bottom:.3rem}
+.rl-viewlog li p,.rl-viewlog small{font-size:.86rem;line-height:1.4}
+.rl-viewlog small{display:block;margin-top:.55rem;color:var(--fn-night-ink-cfc8b7,#575043)}
+.rl-viewlog .btn{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .65rem;margin-top:.5rem}
+@media(max-width:680px){.rl-viewlog ol{grid-template-columns:minmax(0,1fr)}.rl-viewlog li{grid-template-columns:2.2rem minmax(0,1fr);align-items:center}}
+.rl-comparison-download{margin:.72rem 0 .35rem;padding:.6rem .65rem;border:1px dashed var(--fn-night-edge-78634f,#bda789);border-radius:5px}
+.rl-comparison-download .btn{margin:0;font-weight:750;background:var(--fn-night-surface-25332e,#f6edda)}
+.rl-comparison-download small{margin-top:.3rem}
+.rl-comparison-download small a{display:inline-block;padding:.2rem 0}
+
+@media(min-width:681px){.rl-viewlog .rl-viewlog-four{grid-template-columns:repeat(2,minmax(0,1fr))}}

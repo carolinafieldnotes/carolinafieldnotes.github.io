@@ -1,0 +1,14 @@
+.app-install { max-width: 47rem; margin-inline: auto; padding-block: clamp(1.5rem, 6vw, 4rem) 4rem; }
+.app-install h1 { font-size: clamp(2.25rem, 9vw, 4rem); line-height: 1.02; margin: .3em 0; }
+.app-install h2 { font-size: clamp(1.4rem, 5vw, 1.9rem); }
+.app-install-intro { display: grid; grid-template-columns: clamp(64px, 18vw, 110px) minmax(0, 1fr); gap: clamp(.75rem, 4vw, 1.5rem); align-items: center; }
+.app-install-intro img { width: 100%; height: auto; border-radius: 22%; box-shadow: 0 4px 14px #243e3133; }
+.app-install ol { padding-inline-start: 1.5rem; }
+.app-install li { margin-block: .7rem; }
+.app-install p, .app-install li { max-width: 57ch; }
+.app-install .btn { min-height: 44px; }
+.app-installed-view { display: none; }
+@media (display-mode: standalone) {
+  .app-browser-view, .app-install-link { display: none !important; }
+  .app-installed-view { display: block; }
+}

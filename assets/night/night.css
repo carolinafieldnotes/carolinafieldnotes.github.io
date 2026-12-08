@@ -1,0 +1,18 @@
+/* The site's appearance control leaves the holiday scene and map artwork alone. */
+.fieldnotes-appearance{
+  display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.15rem .85rem;
+  padding:.6rem 1rem 1rem;border-top:1px solid var(--fn-night-edge-78634f,#d1cbbc);
+  background:var(--fn-night-surface-302922,#f7f2e7);
+  color:var(--fn-night-ink-eee5d4,#243830);font:500 .84rem/1.4 system-ui,sans-serif
+}
+.fieldnotes-appearance label{display:inline-flex;align-items:center;gap:.55rem;font-weight:650}
+.fieldnotes-appearance select{
+  min-height:44px;padding:.45rem .65rem;border:1px solid var(--fn-night-edge-78634f,#a79b84);
+  border-radius:5px;background:var(--fn-night-surface-25332e,#fffaf0);color:inherit;font:inherit
+}
+.fieldnotes-appearance select:focus-visible{outline:2px solid #ba8640;outline-offset:3px}
+.fieldnotes-appearance-status{font-size:.78rem;color:var(--fn-night-ink-cfc8b7,#51594e)}
+html[data-fieldnotes-theme=dark]{background:#192520}
+html[data-fieldnotes-theme=dark] body:not(.arcade-page){background-color:#192520}
+html[data-fieldnotes-theme=dark] :where(input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea){caret-color:#eed4aa}
+@media print{.fieldnotes-appearance{display:none}}

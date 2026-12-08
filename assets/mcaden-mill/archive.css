@@ -1,0 +1,13 @@
+.mcaden-archive{margin:1.25rem 0;padding-top:1rem;border-top:1px solid currentColor;scroll-margin-top:4.5rem}
+.mcaden-archive h3{margin:.35rem 0;font-size:clamp(1.23rem,3vw,1.65rem);line-height:1.2}
+.mcaden-kicker{font-size:.8rem;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;margin:0}
+.mcaden-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0}
+.mcaden-views figure{min-width:0;margin:0;border:1px solid currentColor;border-radius:12px;overflow:hidden}
+.mcaden-image{display:block;background:#f6f3eb}
+.mcaden-image img{display:block;width:100%;height:auto;aspect-ratio:2.2;object-fit:contain}
+.mcaden-views figcaption{padding:.75rem}
+.mcaden-views figcaption p{margin:.3rem 0}
+.mcaden-credit{font-size:.85rem}
+.mcaden-links{display:flex;flex-wrap:wrap;gap:.4rem .9rem}
+.mcaden-links a,.mcaden-views figcaption a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:630px){.mcaden-views{grid-template-columns:1fr}}

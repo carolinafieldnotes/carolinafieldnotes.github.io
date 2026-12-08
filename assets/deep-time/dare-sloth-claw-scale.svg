@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">How large was the Nags Head claw cast?</title><desc id="desc">A rectangle compares the Smithsonian’s listed dimensions of 16.5 by 8 centimeters to a 5-centimeter scale bar. This is a dimensions guide, not the claw shape.</desc>
+<rect width="640" height="420" rx="18" fill="#f7ecd5"/>
+<g fill="#293c31" font-family="system-ui,sans-serif">
+<text x="38" y="55" font-size="34" font-weight="700">How big is the cast?</text>
+<text x="39" y="92" font-size="24">Smithsonian EO53198 · Nags Head</text>
+<rect x="92" y="159" width="330" height="160" rx="4" fill="#dfdfc4" stroke="#425846" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="257" y="229" text-anchor="middle" font-size="24" font-weight="650">Dimensions only</text>
+<text x="257" y="268" text-anchor="middle" font-size="23">Not the claw’s shape</text>
+<path d="M92 143v-13m0 7h330m0 -7v13m19 16h14m-7 0v160m-7 0h14M92 358v-15m0 7h100m0 -7v15" stroke="#65523c" stroke-width="2.5" fill="none"/>
+<text x="257" y="127" text-anchor="middle" font-size="23" font-weight="650">16.5 cm</text>
+<text x="465" y="247" font-size="23" font-weight="650">8 cm</text>
+<text x="142" y="388" text-anchor="middle" font-size="21">5 cm</text>
+<text x="603" y="388" text-anchor="end" font-size="22">Thickness: about 4 cm</text>
+</g></svg>

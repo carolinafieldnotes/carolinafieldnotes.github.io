@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+<title id="title">Two vanes preserved at different angles</title><desc id="desc">A diagram shows upright vane A extending into sediment and flat vane B resting along a layer boundary. It does not reconstruct a complete organism.</desc>
+<rect width="480" height="300" rx="16" fill="#f7eed9"/>
+<path d="M20 100Q102 89 182 98T460 96V249H20Z" fill="#e6cbb1"/>
+<path d="M20 134Q90 122 181 133T460 133M20 162Q85 152 183 162T460 162M20 233Q96 229 177 235T460 232" fill="none" stroke="#b38a70" stroke-width="2"/>
+<path d="M20 202H460" stroke="#754832" stroke-width="3"/>
+<path d="M216 200Q215 170 224 128T243 82Q248 114 242 141T226 200Z" fill="#3d6858" stroke="#244535" stroke-width="2"/>
+<path d="M221 199Q255 190 283 190T355 200L352 207H222Z" fill="#985440" stroke="#663321" stroke-width="2"/>
+<path d="M216 171L137 123M311 207L365 231" fill="none" stroke="#45372d" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="21" fill="#241d18"><text x="23" y="42">How the two vanes sit</text><text x="34" y="118">A · Upright</text><text x="350" y="253">B · Flat</text></g>
+<text x="24" y="280" font-family="system-ui,sans-serif" font-size="16" fill="#45372d">Side view · diagram, not to scale</text>
+</svg>

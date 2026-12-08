@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="t d">
+<title id="t">How erosion opened the Grandfather Mountain window</title>
+<desc id="d">Two schematic sections. After thrusting, an older rock sheet covers an underlying rock package. Later, erosion removes the sheet at the center and exposes the rocks beneath. The lower package also includes older basement rocks, not shown.</desc>
+<defs>
+ <pattern id="old" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><rect width="13" height="13" fill="#b9775c"/><path d="M1 0v13" stroke="#733c2c" opacity=".48" stroke-width="2"/></pattern>
+ <pattern id="below" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#bdd6c2"/><path d="M0 8l14-4" stroke="#597d6c" opacity=".45" stroke-width="1.6"/></pattern>
+</defs>
+<rect width="640" height="440" rx="18" fill="#f7eedc"/>
+<g font-family="system-ui,sans-serif" fill="#211c16">
+ <text x="31" y="43" font-size="24" font-weight="750">1 · After the thrust fault moved</text>
+ <path d="M31 86Q125 67 220 78T410 74T609 78V141H31Z" fill="url(#old)"/>
+ <path d="M31 141H609V192H31Z" fill="url(#below)"/>
+ <path d="M31 141H609" stroke="#4a302c" stroke-width="3"/>
+ <rect x="141" y="90" width="358" height="35" rx="5" fill="#f9efdc"/>
+ <text x="320" y="114" text-anchor="middle" font-size="22" font-weight="650">Older Blue Ridge thrust sheet</text>
+ <text x="320" y="173" text-anchor="middle" font-size="21" font-weight="650">Rock package underneath</text>
+ <text x="31" y="244" font-size="24" font-weight="750">2 · Erosion opens a window</text>
+ <path d="M31 288Q111 270 172 280Q212 287 244 337H31Z M396 337Q425 287 468 280Q537 270 609 288V337Z" fill="url(#old)"/>
+ <path d="M31 337H244Q320 363 396 337H609V404H31Z" fill="url(#below)"/>
+ <path d="M31 337H244 M396 337H609" stroke="#4a302c" stroke-width="3"/>
+ <path d="M320 300v39m-7-8 7 8 7-8" fill="none" stroke="#3c6551" stroke-width="3"/>
+ <text x="320" y="291" text-anchor="middle" font-size="19" font-weight="750">Window</text>
+ <text x="320" y="386" text-anchor="middle" font-size="20" font-weight="650">Rocks below the fault reach the surface</text>
+</g>
+</svg>

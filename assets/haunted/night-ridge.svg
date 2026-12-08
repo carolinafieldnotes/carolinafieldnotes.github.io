@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-label="Decorative illustration of a lantern beyond layered mountain ridges">
+ <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#152320"/><stop offset="1" stop-color="#475047"/></linearGradient><radialGradient id="glow"><stop stop-color="#fce8af" stop-opacity=".72"/><stop offset="1" stop-color="#f3bc62" stop-opacity="0"/></radialGradient><pattern id="grain" width="15" height="17" patternUnits="userSpaceOnUse"><path d="M1 2h1m6 4h2m-5 7h2m7 3h1" stroke="#efe3ba" stroke-opacity=".15" stroke-width="1"/></pattern></defs>
+ <path fill="url(#sky)" d="M0 0h720v410H0z"/>
+ <circle cx="507" cy="98" r="51" fill="#e4c58d" opacity=".84"/>
+ <path fill="#798273" opacity=".7" d="M0 231l66-21 48 10 41-49 77-27 52 40 41-6 25 19 54-14 41-63 29 4 55 48 37-6 47 29 37-7 70 20v202H0z"/>
+ <path fill="#3d5043" d="M0 238l40-6 47 25 82-35 54 9 49 25 72-31 29 7 45-19 43 11 49-17 62 29 31-10 35 13 82-18v189H0z"/>
+ <path fill="#293b33" d="M0 287l75-30 52 10 33 17 49-14 25 8 61-15 44 17 47-1 57 17 70-29 49 14 50-11 47 18 61-7v129H0z"/>
+ <path d="M0 348l50-15 67 19 74-24 45 11 69-18 60 17 52-13 35 8 62-24 58 9 63-17 85 12v97H0z" fill="#182c26"/>
+ <path fill="url(#grain)" d="M0 0h720v410H0z"/>
+ <circle cx="387" cy="277" r="46" fill="url(#glow)"/><circle cx="387" cy="277" r="4" fill="#ffdfa0"/>
+ <g fill="none" opacity=".46" stroke="#ead5a6" stroke-width="1"><path d="M16 16h688v378H16zM27 27h666v356H27z"/><path d="M47 327v37m-17-18h34m609-279v37m-17-18h34"/></g>
+</svg>

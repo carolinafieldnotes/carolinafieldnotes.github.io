@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-labelledby="title desc">
+<title id="title">Where the Abbey barns stood</title>
+<desc id="desc">North-up schematic from the historic district plan. Barn 20 lies just north of barn 21. Both are inside the road bend, west of the basilica and Stowe Hall.</desc>
+<rect width="640" height="460" rx="20" fill="#fbf3de"/>
+<path fill="none" stroke="#b5a98d" stroke-width="25" d="M186 114Q42 217 112 423"/>
+<path fill="none" stroke="#fdf6e6" stroke-width="2" stroke-dasharray="9 8" d="M186 114Q42 217 112 423"/>
+<path fill="none" stroke="#c1ac8c" stroke-width="4" stroke-dasharray="7 8" d="M211 140Q189 260 212 390"/>
+<g fill="#73382d" stroke="#582819" stroke-width="2">
+<path d="M128 224h22v31h-17v15h-23v-19h18z"/><path d="M128 295h27v23h-27z"/>
+</g>
+<g fill="#d7dbc7" stroke="#687453" stroke-width="2">
+<rect x="335" y="177" width="24" height="153" rx="4"/>
+<path d="M258 211h81v28h-81z M261 308h74v24h-74z"/>
+</g>
+<g font-family="system-ui,sans-serif" fill="#2f281e">
+<text x="34" y="60" font-size="32" font-weight="750">Where the Abbey barns stood</text>
+<text x="35" y="94" font-size="23" fill="#5f4b3b">1993 district plan · redrawn north-up</text>
+<text x="567" y="127" font-weight="750" font-size="24">N</text><path d="M575 143l-9 18h6v20h6v-20h6z" fill="#5f4b3b"/>
+<g font-size="25">
+<text x="378" y="233">Basilica</text><text x="378" y="326">Stowe Hall</text>
+<text x="163" y="252" font-weight="700" fill="#73382d">20</text><text x="164" y="316" font-weight="700" fill="#73382d">21</text>
+</g>
+<path d="M337 223h33 M333 320h37" fill="none" stroke="#687453" stroke-width="2"/>
+<text x="128" y="415" font-size="23">Belmont–Mount Holly Road</text>
+<text x="604" y="438" text-anchor="end" font-size="18" fill="#5f4b3b">Schematic · not to scale</text>
+</g></svg>

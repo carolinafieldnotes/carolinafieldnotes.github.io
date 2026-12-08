@@ -1,0 +1,13 @@
+.loray-exhibit{margin:1.4rem 0;padding:clamp(1rem,3vw,1.7rem);border:1px solid var(--fn-night-edge-78634f,#b8a689);border-radius:14px;background:var(--fn-night-surface-302922,#fcf4e4);color:var(--fn-night-ink-edcf9f,#30271d);scroll-margin-top:6rem}
+.loray-exhibit h2{margin:.2rem 0 .6rem;color:var(--fn-night-ink-edcf9f,#30271d)}
+.loray-exhibit a:not(.btn){color:var(--fn-night-ink-f2b59e,#70392b);text-decoration:underline;text-underline-offset:.16em}
+.loray-frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.loray-frames figure{margin:0;border:1px solid var(--fn-night-edge-78634f,#cdbb9e);border-radius:10px;overflow:hidden;background:var(--fn-night-surface-302922,#fffaf0)}
+.loray-frames figure>a{display:block;background:#453525}
+.loray-frames img{display:block;width:100%;height:auto}
+.loray-frames figcaption{padding:.85rem}
+.loray-frames figcaption p{margin:.45rem 0}
+.loray-frames figcaption a{display:inline-flex;min-height:44px;align-items:center}
+.loray-actions{display:flex;flex-wrap:wrap;gap:.45rem}
+.loray-actions a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:660px){.loray-frames{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,17 @@
+.belmont-christmas-home{margin-block:1.35rem}
+.belmont-christmas-card{display:grid;grid-template-columns:clamp(76px,13vw,165px) minmax(0,1fr);gap:clamp(.85rem,3vw,2rem);align-items:center;padding:clamp(.85rem,3vw,1.8rem);background:var(--fn-night-surface-302922,#fff5dd);border:1px solid var(--fn-night-edge-78634f,#b89463);border-radius:12px;color:var(--fn-night-ink-eee5d4,#243830)}
+.belmont-christmas-card svg{width:100%;height:auto;max-width:165px}
+.belmont-christmas-card .kicker{margin:0;color:var(--fn-night-ink-f2b59e,#923e33)}
+.belmont-christmas-card h2,.belmont-christmas-archive h1{color:var(--fn-night-ink-badcc6,#213e33);font:700 clamp(1.55rem,3.5vw,2.4rem)/1.07 Georgia,serif;margin:.25rem 0 .42rem}
+.belmont-christmas-card h3,.belmont-christmas-story h2{margin:.5rem 0 .25rem;font:700 clamp(1.1rem,2.5vw,1.5rem)/1.18 Georgia,serif}
+.belmont-christmas-meta{font:700 .83rem/1.4 system-ui,sans-serif;color:var(--fn-night-ink-edcf9f,#725036);margin:.2rem 0}
+.belmont-christmas-card p:not(.kicker),.belmont-christmas-story p:not(.kicker){max-width:67ch;line-height:1.48;margin:.35rem 0}
+.belmont-christmas-links{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .7rem;margin-top:.65rem}
+.belmont-christmas-links a,.belmont-christmas-archive>.btn{display:inline-flex;align-items:center;min-height:44px}
+.belmont-christmas-links a{overflow-wrap:anywhere}
+.belmont-christmas-archive{padding-block:1.2rem 3rem}
+.belmont-christmas-archive h1{margin-top:.6rem}
+.belmont-christmas-stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.3rem}
+.belmont-christmas-story{min-width:0;scroll-margin-top:1rem;margin:0;padding:.85rem;border:1px solid var(--fn-night-edge-78634f,#b89463);border-radius:8px;background:var(--fn-night-surface-302922,#fff9e9);color:var(--fn-night-ink-eee5d4,#243830);overflow-wrap:anywhere}
+@media(max-width:800px){.belmont-christmas-stories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.belmont-christmas-card{grid-template-columns:1fr;position:relative}.belmont-christmas-card svg{width:53px;position:absolute;top:.65rem;right:.65rem}.belmont-christmas-card h2,.belmont-christmas-card .kicker{padding-right:50px}.belmont-christmas-stories{grid-template-columns:minmax(0,1fr)}}

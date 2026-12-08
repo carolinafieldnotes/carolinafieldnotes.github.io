@@ -1,0 +1,44 @@
+{
+  "id": "/",
+  "name": "Carolina Fieldnotes",
+  "short_name": "Fieldnotes",
+  "description": "A private North Carolina research atlas.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#243e31",
+  "background_color": "#f6efd8",
+  "icons": [
+    {
+      "src": "/assets/app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Abandoned & disused",
+      "url": "/explore.html#browse-abandoned"
+    },
+    {
+      "name": "Haunted & dark history",
+      "url": "/explore.html#browse-haunted"
+    },
+    {
+      "name": "Map Desk",
+      "url": "/map-desk.html"
+    },
+    {
+      "name": "Infrastructure Atlas",
+      "url": "/infrastructure-atlas.html"
+    }
+  ]
+}

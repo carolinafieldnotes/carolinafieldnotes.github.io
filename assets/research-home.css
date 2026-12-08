@@ -1,0 +1,47 @@
+/* Homepage-only browse routes. Seasonal art and the underlying atlas stay in place. */
+.research-start{margin-top:1rem;max-width:39rem}
+.research-start-label{display:block;margin:0 0 .45rem;color:#efd9a3;font:700 .72rem/1.35 var(--sans,system-ui);letter-spacing:.15em;text-transform:uppercase}
+.research-start-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.research-start-link{--stamp:#88563b;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.48rem;align-items:center;min-width:0;min-height:58px;padding:.5rem .54rem;background:var(--fn-night-surface-302922,#fff7e5);color:var(--fn-night-ink-eee5d4,#23392d);border:1px solid var(--fn-night-edge-78634f,#dbc69b);border-radius:5px;text-decoration:none;transition:background .15s ease,border-color .15s ease}
+.research-start-link:hover{color:var(--fn-night-ink-eee5d4,#23392d);background:var(--fn-night-surface-302922,#ffedc5);border-color:var(--fn-night-edge-78634f,#c99753)}.research-start-link:focus-visible,.research-shortcuts a:focus-visible,.collection-jumps a:focus-visible{outline:3px solid #f1b258;outline-offset:2px}
+.research-start-link svg{display:block;width:2rem;height:2rem;padding:.36rem;border:1px solid var(--fn-night-edge-5b6e6342,#ffffff42);border-radius:3px;background:var(--stamp);color:#fff7e7;box-sizing:border-box;pointer-events:none}
+.research-start-link:nth-child(2){--stamp:#59425e}.research-start-link:nth-child(3){--stamp:#315748}.research-start-link:nth-child(4){--stamp:#7b5222}
+.research-start-link strong{display:block;font:700 .91rem/1.16 var(--sans,system-ui);overflow-wrap:break-word}
+.research-start-link small{display:block;margin-top:.15rem;font:.76rem/1.2 var(--sans,system-ui);color:var(--fn-night-ink-edcf9f,#534638)}
+.research-shortcuts{display:flex;align-items:center;flex-wrap:wrap;gap:.1rem 1rem;margin-top:.3rem}
+.research-shortcuts a{display:inline-flex;align-items:center;min-height:44px;color:#fff5df;font:700 .83rem/1.2 var(--sans,system-ui);text-decoration:underline;text-underline-offset:.2em}
+.research-shortcuts .research-all{color:#ffe097}
+.research-shortcuts a:hover{color:white}
+#collections,#collection-local,#collection-change,#collection-deep{scroll-margin-top:6rem}
+#collections .collection-intro{margin:.45rem 0 1rem;color:var(--fn-night-ink-cfc8b7,var(--muted,#585145));max-width:53ch}
+.collection-jumps{display:flex;flex-wrap:wrap;gap:.4rem;margin:.25rem 0 .85rem}
+.collection-jumps a{display:inline-flex;align-items:center;min-height:44px;padding:.25rem .65rem;border:1px solid var(--fn-night-edge-78634f,#b8a98e);border-radius:4px;background:var(--fn-night-surface-302922,#fbf4e2);color:var(--fn-night-ink-eee5d4,#263e32);font-size:.84rem;font-weight:700;text-decoration:none}
+.collection-jumps a:hover{background:var(--fn-night-surface-403529,#efe1bf)}
+.collection-stack section{padding:1.05rem 0 1.45rem;border-top:1px solid var(--fn-night-edge-78634f,var(--line,#cabba0))}
+.collection-stack section>:first-child{margin:0 0 .65rem;font:700 clamp(1.25rem,3.7vw,1.65rem)/1.1 var(--serif)}
+.collection-stack .collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.collection-grid .card{min-width:0;border:1px solid var(--fn-night-edge-78634f,var(--line,#cabba0));background:var(--fn-night-surface-302922,#fcf8ed);display:flex;align-items:stretch;border-radius:5px;text-decoration:none;box-shadow:none;overflow:hidden;min-height:78px}
+.collection-grid .card:hover,.collection-grid .card:focus-visible{background:var(--fn-night-surface-302922,#fff2ce);border-color:#985438;transform:none}
+.collection-grid .card:focus-visible{outline:2px solid #985438;outline-offset:2px}
+.collection-grid .cardpic{width:72px;flex:0 0 72px;aspect-ratio:auto}
+.collection-grid .cardpic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.collection-grid .cardpic .badge{display:none}
+.collection-grid .cardbody{padding:.56rem .67rem;flex:1;min-width:0}
+.collection-grid .cardbody h3,.collection-grid .cardbody h4{font:700 clamp(1.06rem,2vw,1.27rem)/1.08 var(--serif);margin:0 0 .2rem;color:var(--fn-night-ink-eee5d4,var(--ink,#273b30))}
+.collection-grid .cardbody p{font-size:.82rem;line-height:1.3;margin:0;color:var(--fn-night-ink-eee5d4,#514a3c)}
+.collection-grid .cardbody .kicker{font-size:.65rem;letter-spacing:.045em;color:var(--fn-night-ink-f2b59e,#684423);margin:0 0 .18rem;display:block}
+@media(max-width:850px){.collection-stack .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.collection-stack .collection-grid{grid-template-columns:minmax(0,1fr)}.research-start-link{grid-template-columns:1.65rem minmax(0,1fr);padding:.46rem .42rem;gap:.37rem}.research-start-link svg{width:1.65rem;height:1.65rem;padding:.29rem}.research-shortcuts{gap:0 .75rem}.research-shortcuts a{font-size:.79rem}}
+@media(max-width:350px){.research-start-link small{font-size:.72rem}.research-start-link strong{font-size:.84rem}}
+@media(prefers-reduced-motion:reduce){.research-start-link{transition:none}}
+
+/* Keep all collection tiles in one thumbnail-and-copy pattern at phone width too. */
+#collections .collection-grid>a.card{display:grid;grid-template-columns:clamp(62px,7vw,82px) minmax(0,1fr) 1.35rem;align-items:center;gap:0;min-height:86px;padding:.5rem;position:relative}
+#collections .collection-grid>a.card::after{content:"";width:.45rem;height:.45rem;border-top:2px solid #825738;border-right:2px solid #825738;transform:rotate(45deg);justify-self:center}
+#collections .collection-grid .cardpic{position:relative;margin:0;width:100%;height:auto;aspect-ratio:1;overflow:hidden;border-radius:.28rem;background:var(--fn-night-surface-403529,#e9dfc4);border:1px solid var(--fn-night-edge-78634f,#cfc2a3)}
+#collections .collection-grid .cardpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#collections .collection-grid .cardbody{padding:.2rem 0 .2rem .72rem}
+#collections .collection-grid .cardbody h4{overflow-wrap:anywhere;line-height:1.15}
+#collections .collection-grid .cardbody p{font-size:.82rem;line-height:1.32}
+@media(max-width:560px){#collections .collection-grid>a.card{grid-template-columns:64px minmax(0,1fr) .95rem;min-height:80px}
+#collections .collection-grid .cardbody p{font-size:.84rem}}
