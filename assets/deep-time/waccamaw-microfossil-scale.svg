@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title desc">
+<title id="title">A Cape Fear microfossil, measured</title>
+<desc id="desc">A 0.77 by 0.40 millimeter size box and one millimeter comparison bar, at the same enlarged scale.</desc>
+<rect width="600" height="340" rx="24" fill="#e8dec5"/>
+<rect x="15" y="15" width="570" height="310" rx="17" fill="#f5edda" stroke="#9d835e"/>
+<text x="48" y="55" fill="#34382c" font-family="Georgia,serif" font-size="28">A shell smaller than a millimeter</text>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#34382c">
+<text x="48" y="84" font-size="16">SIZE GUIDE · USGS PLATE 6, FIGURE 7A</text>
+<rect x="120" y="128" width="246.4" height="128" rx="4" fill="#d4dfd3" stroke="#3b5d50" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="243.2" y="115" text-anchor="middle">0.77 mm long</text>
+<text x="382" y="194">0.40 mm high</text>
+<path d="M120 282v16m0-8h320m0-8v16" fill="none" stroke="#76512e" stroke-width="3"/>
+<text x="461" y="297">1 mm</text>
+</g></svg>

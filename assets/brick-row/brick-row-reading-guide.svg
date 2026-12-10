@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-labelledby="title desc">
+<title id="title">Read a Brick Row façade</title><desc id="desc">Schematic comparison of the two entrances of a wide brick duplex and the one entrance of a narrower single dwelling. Not a measured drawing.</desc>
+<defs>
+<pattern id="brick" width="28" height="12" patternUnits="userSpaceOnUse"><path fill="#a75443" d="M0 0h28v12H0z"/><path fill="none" stroke="#edb7a1" stroke-width="1" d="M0 0h28M0 6h28M7 0v6m14 0v6"/></pattern>
+<g id="window"><path fill="#f6e7c4" stroke="#622f29" stroke-width="3" d="M-15 35V4Q0-5 15 4v31z"/><path stroke="#622f29" stroke-width="1.5" d="M0 3v32m-15-15h30"/></g>
+<g id="door"><path fill="#36574d" stroke="#f6e7c4" stroke-width="3" d="M-16 54V4Q0-5 16 4v50z"/><circle cx="9" cy="34" r="2" fill="#f6e7c4"/></g>
+</defs>
+<rect width="680" height="340" rx="24" fill="#f8efd7"/><path d="M341 38v256" stroke="#cbba92" stroke-width="2" stroke-dasharray="5 6"/>
+<g fill="url(#brick)" stroke="#63372c" stroke-width="3" stroke-linejoin="round"><path d="M48 232V111l121-62 121 62v121z"/><path d="M425 232V111l85-62 85 62v121z"/></g>
+<g stroke="#33463e" fill="none" stroke-width="7" stroke-linecap="round"><path d="M43 113l126-65 126 65m124 0l91-66 91 66"/></g>
+<use href="#window" x="114" y="117"/><use href="#window" x="224" y="117"/>
+<use href="#window" x="473" y="117"/><use href="#window" x="547" y="117"/>
+<use href="#door" x="114" y="178"/><use href="#door" x="224" y="178"/>
+<use href="#door" x="510" y="178"/>
+<g fill="#34483d" text-anchor="middle" font-family="Georgia,serif"><text x="169" y="267" font-size="26" font-weight="bold">Duplex</text><text x="510" y="267" font-size="26" font-weight="bold">Single dwelling</text><text x="169" y="294" font-size="19">Two front doors</text><text x="510" y="294" font-size="19">One front door</text><text x="340" y="323" font-size="15">Schematic only · porches omitted to show the entrances</text></g>
+</svg>

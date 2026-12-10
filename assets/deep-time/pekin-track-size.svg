@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="305" viewBox="0 0 540 305" role="img" aria-labelledby="title desc">
+<title id="title">Two sizes from the Pekin tracks</title>
+<desc id="desc">On the same ruler, the large five-toed track is about 35 centimeters long. The small three-toed tracks are under 15 centimeters long. These are measurements, not tracings.</desc>
+<rect width="540" height="305" rx="18" fill="#f8f1df"/>
+<rect x="12" y="12" width="516" height="281" rx="12" fill="none" stroke="#d6bd9c"/>
+<g font-family="system-ui,sans-serif" fill="#293a30">
+<text x="36" y="53" font-weight="bold" font-size="26">Two sizes from the Pekin tracks</text>
+<text x="36" y="94" font-size="19">Large five-toed cast · about 35 cm</text>
+<text x="36" y="170" font-size="19">Small three-toed tracks · under 15 cm</text>
+<text x="36" y="276" font-size="15">Measurements from Olsen &amp; Huber, 1998</text>
+<g font-size="15" text-anchor="middle"><text x="36" y="248">0</text><text x="146" y="248">10</text><text x="256" y="248">20</text><text x="366" y="248">30</text><text x="476" y="248">40 cm</text></g>
+</g>
+<rect x="36" y="108" width="385" height="17" rx="2" fill="#a55a3d"/>
+<path d="M36 191h165" stroke="#436859" stroke-width="14" stroke-dasharray="9 6"/>
+<path d="M201 179v24" stroke="#436859" stroke-width="2"/>
+<path d="M36 225h440m-440 0v8m55-8v5m55-5v8m55-8v5m55-5v8m55-8v5m55-5v8m55-8v5m55-5v8" fill="none" stroke="#685449" stroke-width="2"/>
+</svg>

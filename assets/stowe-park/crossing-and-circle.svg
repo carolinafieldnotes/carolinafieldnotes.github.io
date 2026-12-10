@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" role="img" aria-labelledby="title desc">
+<title id="title">Find the crossing and circular paths at Stowe Park</title>
+<desc id="desc">Schematic, north up. The railroad runs west to east across South Main. Stowe Park is southwest of the crossing. Inside the park are the circular path near South Main and a walking oval farther west.</desc>
+<rect width="680" height="460" rx="24" fill="#f6edda"/>
+<rect x="24" y="24" width="632" height="412" rx="19" fill="none" stroke="#d4c19b" stroke-width="2"/>
+<path d="M77 200 H460 V382 H307 V368 H248 V309 H207 V380 H160 V351 H75Z" fill="#c9d6a9" stroke="#829868" stroke-width="3"/>
+<path d="M72 167H610M72 181H610" stroke="#744b3b" stroke-width="3"/>
+<path d="M72 174H610" stroke="#744b3b" stroke-width="17" stroke-dasharray="2 9"/>
+<path d="M494 99V401M79 398H528" fill="none" stroke="#cab28e" stroke-width="17" stroke-linecap="round"/>
+<path d="M494 99V401M79 398H528" fill="none" stroke="#f8e5b7" stroke-width="9" stroke-linecap="round"/>
+<path d="M330 266H459M375 288V367M349 261Q302 235 272 274T204 314" fill="none" stroke="#f9f2df" stroke-width="6"/>
+<rect x="104" y="225" width="99" height="115" rx="46" fill="none" stroke="#f9f2df" stroke-width="6"/>
+<circle cx="375" cy="266" r="30" fill="#bbc997" stroke="#f9f2df" stroke-width="6"/>
+<circle cx="375" cy="266" r="7" fill="#709c9f"/>
+<path d="M545 210L504 180M382 307L377 287" fill="none" stroke="#914734" stroke-width="2.5"/>
+<circle cx="494" cy="174" r="16" fill="#914734" stroke="#fff4df" stroke-width="3"/>
+<circle cx="375" cy="266" r="15" fill="#914734" stroke="#fff4df" stroke-width="3"/>
+<g fill="#fff4df" font-family="sans-serif" font-weight="700" font-size="18" text-anchor="middle"><text x="494" y="180">1</text><text x="375" y="272">2</text></g>
+<g fill="#243f32" font-family="sans-serif" font-weight="700"><text x="55" y="68" font-size="32" font-family="Georgia,serif">Read the two aerials</text><text x="93" y="154" font-size="19">Railroad</text><text x="76" y="377" font-size="19">Stowe Park</text><text x="137" y="300" font-size="17" text-anchor="middle"><tspan x="153" dy="-18">Walking</tspan><tspan x="153" dy="19">oval</tspan></text><text x="386" y="323" font-size="18">Circle</text><text x="514" y="231" font-size="18">Crossing</text><text x="512" y="376" font-size="18">S Main St</text><text x="325" y="423" font-size="17">Myrtle St</text><text x="613" y="82" font-size="18" text-anchor="middle">N</text></g>
+<path d="M613 91l-9 17h18Z" fill="#243f32"/>
+<text x="56" y="97" fill="#634f3b" font-family="sans-serif" font-size="17">Orientation sketch · not to scale</text>
+</svg>

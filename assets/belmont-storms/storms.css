@@ -37,3 +37,5 @@
 @media(max-width:460px){.storm-visuals{grid-template-columns:1fr}.storm-date-index{grid-template-columns:repeat(3,minmax(0,1fr))}.storm-date-index a{padding:.62rem .4rem}.storm-links a{padding-block:.16rem}}
 
 #tornado-2003 .storm-plate{max-width:58rem;margin:1rem 0}#tornado-2003 .storm-plate img{aspect-ratio:auto}#tornado-2003 .storm-scan:focus-visible{outline:3px solid #834a30;outline-offset:4px}#tornado-2003 .storm-links a{display:inline-flex;align-items:center;min-height:44px}#tornado-2003 .storm-source-note{font-size:.9rem}
+
+.sloan-plates{grid-template-columns:repeat(2,minmax(0,1fr))}#sloans-ferry-1933 .storm-links a{display:inline-flex;align-items:center;min-height:44px}#sloans-ferry-1933 .storm-plate img{aspect-ratio:3/2;object-fit:contain}@media(max-width:580px){.sloan-plates{grid-template-columns:1fr}}

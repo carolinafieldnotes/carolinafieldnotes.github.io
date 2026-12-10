@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610" role="img" aria-labelledby="title desc">
+<title id="title">Station 850: the Neuse River bank above Seven Springs</title>
+<desc id="desc">Diagram of four feet of loam, seven feet of sand and gravel, and three feet of blue clay interlayered with thin leaf-bearing and lignitic beds. Only the three main units are drawn to relative scale.</desc>
+<defs>
+<pattern id="loam" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M4 7l2 2m8 5l3-1" stroke="#674c40" stroke-width="1.4" opacity=".48"/></pattern>
+<pattern id="sand" width="32" height="26" patternUnits="userSpaceOnUse"><path d="M5 8l4 2m11-3l6-3m-8 15l5 1" stroke="#876435" stroke-width="1.5" opacity=".62"/><circle cx="8" cy="20" r="1.8" fill="#876435"/></pattern>
+<pattern id="clay" width="27" height="16" patternUnits="userSpaceOnUse"><path d="M1 5h12m2 7h11" stroke="#365b70" stroke-width="1.1" opacity=".52"/></pattern>
+</defs>
+<rect width="640" height="610" rx="18" fill="#fbf3df"/>
+<path d="M36 89h568M36 535h568" stroke="#8c7856" opacity=".65"/>
+<g fill="#2b322d" font-family="system-ui,sans-serif">
+<text x="36" y="38" font-weight="700" font-size="16" letter-spacing="2">DEEP TIME / WAYNE COUNTY</text>
+<text x="36" y="72" font-family="Georgia,serif" font-size="30">Ice Age leaves in the riverbank</text>
+<text x="36" y="565" font-size="19">Main units to scale. Thin beds shown schematically.</text>
+<text x="36" y="592" font-size="17">Drawn from Berry’s 1926 USGS report, p. 97.</text>
+</g>
+<g transform="translate(42 119)">
+<path d="M0 0h183v112H0z" fill="#baa184"/><path d="M0 0h183v112H0z" fill="url(#loam)"/>
+<path d="M0 112h183v196H0z" fill="#e1c78d"/><path d="M0 112h183v196H0z" fill="url(#sand)"/>
+<path d="M0 308h183v84H0z" fill="#98b5bf"/><path d="M0 308h183v84H0z" fill="url(#clay)"/>
+<path d="M0 327h183m-183 26h183m-183 21h183" stroke="#37463b" stroke-width="6"/>
+<path d="M0 0h183v392H0zM0 112h183M0 308h183" fill="none" stroke="#5d5041" stroke-width="2"/>
+<path d="M183 55h24m-24 154h24m-24 131h24" fill="none" stroke="#5d5041" stroke-width="1.5"/>
+</g>
+<g fill="#2b322d" font-family="system-ui,sans-serif">
+<text x="264" y="168" font-size="24" font-weight="700">4 ft · Loam</text><text x="264" y="195" font-size="20">Grades from clayey to sandy</text>
+<text x="264" y="318" font-size="24" font-weight="700">7 ft · Coarse sand</text><text x="264" y="345" font-size="20">Gravel and boulders below</text>
+<text x="264" y="449" font-size="24" font-weight="700">3 ft · Blue clay</text><text x="264" y="476" font-size="20">Thin leaf and lignite beds</text><text x="264" y="501" font-size="19">reported at 2–3 inches thick</text>
+</g></svg>

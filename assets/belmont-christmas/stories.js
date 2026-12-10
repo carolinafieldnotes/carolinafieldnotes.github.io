@@ -95,5 +95,41 @@ window.BELMONT_CHRISTMAS_STORIES = [
     "story": "The holiday calendar listed an 8 p.m. performance by the Belmont Abbey College Chorus in the Abbey Church. The concert was advertised as free and open to the public.",
     "source": "https://newspapers.digitalnc.org/lccn/sn98058845/1997-12-04/ed-1/seq-15.pdf#page=1",
     "source_label": "Kings Mountain Herald \u00b7 open the calendar page"
+  },
+  {
+    "id": "abbey-christmas-electric-lights-1910",
+    "featured_on": "2026-12-08",
+    "place": "Belmont Abbey",
+    "date": "December 1910 \u00b7 event",
+    "title": "Hundreds of lights at the Abbey",
+    "story": "When the Benedictine order\u2019s Abbot Primate arrived from Charlotte the week before Christmas in 1910, the Abbey bells rang. At the afternoon reception, the boys\u2019 choir sang in a cathedral already dressed for Christmas. The prior remembered hundreds of electric lights illuminating the altars and interior. Later that week, the visitor stopped at Sacred Heart Convent to wish the students a happy Christmas.",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/A_short_sketch_of_Belmont_Abbey_the_canonical_erection_of_the_Abbatia_Nullius_and_the_silver_abbatial_jubilee_of_Rt._Rev._Leo_Haid%2C_D.D.%2C_O.S.B_%28IA_shortsketchofbel00belm%29.pdf#page=62",
+    "source_label": "Read the prior\u2019s account \u00b7 p. 40",
+    "extra": "https://upload.wikimedia.org/wikipedia/commons/7/7b/A_short_sketch_of_Belmont_Abbey_the_canonical_erection_of_the_Abbatia_Nullius_and_the_silver_abbatial_jubilee_of_Rt._Rev._Leo_Haid%2C_D.D.%2C_O.S.B_%28IA_shortsketchofbel00belm%29.pdf#page=61",
+    "extra_label": "Read about the visitor\u2019s arrival \u00b7 p. 39"
+  },
+  {
+    "id": "north-belmont-school-christmas-hall",
+    "date": "1937\u20131947 \u00b7 exact Christmas unrecorded",
+    "place": "North Belmont \u00b7 Post-office building",
+    "title": "The school Christmas party in a Supreme Court footnote",
+    "story": "North Belmont School held at least one Christmas party in the hall above the village post office. The room seated about 200, but it was built for the local lodge of the Patriotic Order Sons of America. A labor case is how the party made it into the record: the hall also hosted church banquets and safety classes, but the mill owners withdrew permission for a union meeting. The court record names the school, not the year of the party.",
+    "source": "https://www.govinfo.gov/content/pkg/USREPORTS-336/pdf/USREPORTS-336-226.pdf#page=14",
+    "source_label": "Read the footnote \u00b7 U.S. Reports, p. 239",
+    "extra": "https://openjurist.org/165/f2d/609/national-labor-relations-board-v-stowe-spinning-co",
+    "extra_label": "1947 appeals opinion \u00b7 paragraphs 7\u20138",
+    "featured_on": "2026-12-09"
+  },
+  {
+    "id": "central-school-santa-surprise-1949",
+    "place": "Belmont Central School",
+    "date": "December 1949 \u00b7 reported December 22",
+    "title": "Third graders gave Santa a surprise",
+    "story": "At 10:30 on a Friday morning, Mrs. Roy Moore\u2019s third graders took the auditorium stage for Christmas chapel. They read Bible stories and poems, then put on a short play called Santa Gets a Surprise. The Gastonia Gazette counted about 40 visitors. Its December 22 report calls the performance \u201cFriday,\u201d which points to December 16, but does not print the date outright. The museum photo shows the same school\u2019s stage in 1955, not the Christmas play.",
+    "source": "https://newspaperarchive.com/the-gastonia-gazette-dec-22-1949-p-10/",
+    "source_label": "Gastonia Gazette \u00b7 December 22, 1949, p. 10 (preview)",
+    "extra": "https://millicanpictorialhistorymuseum.com/product/the-1955-glee-club-class-poses-for-a-group-picture-dressed-in-their-dutch-costumes-at-belmont-central-school-auditorium-stage-that-was-located-on-the-corner-of-south-main-street-central-avenue-besid/",
+    "extra_label": "See the auditorium stage in 1955 \u00b7 Millican B3717",
+    "featured_on": "2026-12-10"
   }
 ];

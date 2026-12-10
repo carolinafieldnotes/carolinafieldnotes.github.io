@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" role="img" aria-labelledby="t d">
+<title id="t">The cross-section of a fossil furrow</title><desc id="d">A groove sits between two low ridges on an ancient muddy surface. This is a schematic, not to scale.</desc>
+<rect width="560" height="310" rx="18" fill="#f9efdc"/>
+<text x="28" y="42" fill="#213c36" font-family="Georgia,serif" font-size="29" font-weight="bold">A groove with raised edges</text>
+<text x="29" y="68" fill="#534634" font-family="sans-serif" font-size="15">FLOYD CHURCH FORMATION · CROSS-SECTION</text>
+<path d="M30 165 H166 Q191 165 210 146 Q228 136 246 159 Q280 200 314 159 Q332 136 350 146 Q369 165 394 165 H530 V257 H30Z" fill="#ba9a68" stroke="#56432d" stroke-width="3"/>
+<path d="M34 215 Q141 207 217 219 T364 218 T526 211 M34 237 Q146 227 230 239 T380 234 T526 232" fill="none" stroke="#765636" stroke-width="2"/>
+<g fill="#213c36" font-family="sans-serif" font-size="19" font-weight="bold"><text x="66" y="112">Raised edge</text><text x="365" y="113">Groove</text></g>
+<g fill="none" stroke="#213c36" stroke-width="2.5"><path d="M160 116L215 144"/><path d="M362 117L283 175"/></g>
+<text x="29" y="286" fill="#534634" font-family="sans-serif" font-size="16">Shape guide · vertical relief exaggerated · not to scale</text>
+</svg>

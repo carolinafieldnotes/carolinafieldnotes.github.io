@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-labelledby="title desc">
+<title id="title">Wilkinson Boulevard over the South Fork</title><desc id="desc">The four-lane 1926 bridge and the six-lane replacement in the 2026 contract cross the same river corridor. Sketch not to scale.</desc>
+<rect width="680" height="440" rx="20" fill="#f7f0df"/>
+<g fill="#273e40" font-family="Georgia, serif" font-weight="bold">
+<text x="28" y="43" font-size="30">Wilkinson over the South Fork</text></g>
+<g font-family="system-ui,sans-serif" fill="#273e40" font-weight="650" font-size="21">
+<text x="29" y="83">1926 bridge · documented in 2015</text>
+<text x="29" y="237">2026 contract · replacement plan</text></g>
+<g fill="#e9e1cb"><rect x="28" y="99" width="624" height="110" rx="10"/><rect x="28" y="252" width="624" height="140" rx="10"/></g>
+<g fill="none" stroke="#78b6bd" stroke-width="69"><path d="M365 102 Q329 145 312 206"/><path d="M365 255 Q328 320 312 389"/></g>
+<g stroke="#495b57" fill="#647570" stroke-width="2"><rect x="90" y="128" width="499" height="48" rx="3"/><rect x="90" y="285" width="499" height="74" rx="3"/></g>
+<g stroke="#fbf1d7" fill="none" stroke-width="1.5" stroke-dasharray="10 8"><path d="M91 140h497 M91 164h497 M91 297h497 M91 310h497 M91 334h497 M91 346h497"/></g>
+<g stroke="#f2d580" stroke-width="2"><path d="M91 152h497 M91 322h497"/></g>
+<g font-family="system-ui,sans-serif" fill="#273e40" font-size="18" font-weight="600">
+<text x="38" y="199">4 lanes</text><text x="38" y="382">6 lanes planned</text><text x="28" y="419">West: Market Street</text><text x="652" y="419" text-anchor="end">East: toward Belmont</text></g>
+</svg>

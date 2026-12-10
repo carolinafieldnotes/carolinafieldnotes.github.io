@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 292" role="img" aria-labelledby="t d">
+<title id="t">How to read the filmy fern fossil</title>
+<desc id="d">A pale leaflet stain carries a conspicuous dark ring at the tip. Enlarged schematic, not to scale.</desc>
+<rect width="560" height="292" rx="18" fill="#f2e5cd"/>
+<text x="28" y="41" fill="#2d473b" font-size="25" font-weight="700" font-family="Georgia,serif">A faint leaf, a dark ring</text>
+<text x="29" y="65" fill="#504437" font-size="14" font-family="system-ui">FIELDNOTES · FOSSIL READING GUIDE</text>
+<rect x="26" y="81" width="508" height="146" rx="12" fill="#e3caa6"/>
+<path d="M87 204Q126 190 153 162Q164 146 169 117Q185 93 198 111Q205 132 187 158Q158 190 87 204Z" fill="#cba983" stroke="#997651" stroke-dasharray="3 4" stroke-width="2"/>
+<path d="M90 204Q152 182 183 120" fill="none" stroke="#a07a56" stroke-width="3"/>
+<ellipse cx="188" cy="116" rx="8" ry="10" fill="none" stroke="#453024" stroke-width="4"/>
+<path d="M212 116H322" fill="none" stroke="#604c39" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="405" cy="153" r="51" fill="#eedbbd" stroke="#ac8e67" stroke-width="2"/>
+<ellipse cx="405" cy="153" rx="21" ry="28" fill="#d2b593" stroke="#453024" stroke-width="9" transform="rotate(18 405 153)"/>
+<text x="139" y="255" text-anchor="middle" fill="#332c22" font-size="18" font-family="system-ui">Leaflet stain</text>
+<text x="405" y="255" text-anchor="middle" fill="#332c22" font-size="18" font-family="system-ui">Spore-case ring</text>
+<text x="405" y="276" text-anchor="middle" fill="#504437" font-size="13" font-family="system-ui">Enlarged, not to scale</text>
+</svg>

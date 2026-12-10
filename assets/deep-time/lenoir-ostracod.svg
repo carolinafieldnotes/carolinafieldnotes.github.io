@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 425" role="img" aria-labelledby="title desc">
+<title id="title">Two valves, one tiny crustacean</title>
+<desc id="desc">A conceptual illustration of two ostracod valves with a dashed hinge line. It is not a drawing of the Lenoir specimen and not to scale.</desc>
+<defs><pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 12 0" stroke="#77a5a0" stroke-opacity=".16"/></pattern></defs>
+<rect width="640" height="425" rx="18" fill="#173638"/>
+<rect x="14" y="14" width="612" height="397" rx="12" fill="url(#lines)" stroke="#658c86"/>
+<g font-family="system-ui,sans-serif" fill="#f7e8ba">
+<text x="34" y="54" font-size="19" letter-spacing="2">LENOIR COUNTY · ALBIAN</text>
+<text x="34" y="92" font-size="30" font-weight="700">Two valves, one crustacean</text>
+<g stroke="#fff0cb" stroke-width="4">
+<path d="M74 207C77 163 117 132 179 133C241 133 273 156 285 186C266 228 232 249 171 249C116 249 87 231 74 207Z" fill="#357375"/>
+<path d="M566 207C563 163 523 132 461 133C399 133 367 156 355 186C374 228 408 249 469 249C524 249 553 231 566 207Z" fill="#357375"/>
+</g>
+<path d="M134 143Q182 121 234 142M406 142Q458 121 506 143" fill="none" stroke="#ffca80" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 8"/>
+<text x="178" y="285" text-anchor="middle" font-size="23">One valve</text>
+<text x="462" y="285" text-anchor="middle" font-size="23">Other valve</text>
+<path d="M34 309H606" stroke="#658c86"/>
+<text x="34" y="348" font-size="24" font-weight="700">USNM PAL132411</text>
+<text x="34" y="380" font-size="21">How the shell fits together · not to scale</text>
+</g></svg>

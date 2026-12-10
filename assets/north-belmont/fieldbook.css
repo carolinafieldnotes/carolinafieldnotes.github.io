@@ -115,3 +115,5 @@
 /* Reserve the scanned paper's proportions before lazy images load. */
 #chronicle-sanborn img{aspect-ratio:1640/716}
 #abbey-sanborn img{aspect-ratio:1330/1350}
+
+.nb-acme-frame.nb-cason-frame .nb-acme-image img{aspect-ratio:385/525}

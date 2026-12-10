@@ -16,3 +16,8 @@
 .dt-lee-photo {align-self:start}
 .dt-lee-photo a:has(img) {display:block; padding:1rem; background:var(--fn-night-surface-25332e,#fff); border-radius:.65rem}
 .dt-lee-photo img {display:block;width:min(100%,198px);height:auto;margin-inline:auto}
+
+.dt-town-strata{padding-left:1.35rem;margin:.7rem 0}
+.dt-town-strata li+li{margin-top:.45rem}
+
+.maney-objects{display:grid;gap:1rem;align-self:start}.maney-object{padding:.9rem;min-width:0}.maney-object+.maney-object{border-top:1px solid currentColor}.maney-object h4{font:700 1.26rem Georgia,serif;margin:.55rem 0 .35rem}.maney-object p{margin:0;line-height:1.5}.maney-object>.dt-links{margin:.6rem 0}.maney-object>a{font-size:.92rem;text-underline-offset:.17em}

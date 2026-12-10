@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="778" height="924" viewBox="0 0 389 462" role="img" aria-labelledby="title note">
+<title id="title">Belmont Abbey service buildings on the 1992 district survey plan</title>
+<desc id="note">Schematic, north up, not to scale. The water tower, number 18, lies north of the boiler house, number 16; both are north of the basilica and monastery.</desc>
+<rect width="389" height="462" rx="18" fill="#f6ebd5"/>
+<path d="M83 0C37 62 17 124 16 200c-2 88 17 166 35 262" fill="none" stroke="#d6ad82" stroke-width="15"/>
+<path d="M83 0C37 62 17 124 16 200c-2 88 17 166 35 262" fill="none" stroke="#fff0d5" stroke-width="2" stroke-dasharray="5 6"/>
+<g fill="#e2d3ba" stroke="#76614b" stroke-width="2">
+<path d="M245 197h24v177h-24z"/><path d="M134 218h111v27H134l-14-13z"/><path d="M141 350h104v29H141z"/>
+</g>
+<g fill="#332743" font-family="system-ui,sans-serif" font-size="14">
+<text x="80" y="264">Basilica</text><text x="279" y="290">Monastery</text><text x="148" y="402">Stowe Hall</text><text x="33" y="431" font-size="11">Belmont–Mount Holly Rd</text>
+</g>
+<path d="M255 89H201l-12 12M228 155h-43l-12 10" fill="none" stroke="#5a436d" stroke-width="2"/>
+<circle cx="273" cy="89" r="18" fill="#56376a" stroke="#fff5df" stroke-width="2"/>
+<rect x="230" y="137" width="40" height="37" rx="4" fill="#815025" stroke="#fff5df" stroke-width="2"/>
+<g fill="#fff7e4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700"><text x="273" y="94">18</text><text x="250" y="160">16</text></g>
+<g fill="#332743" font-family="system-ui,sans-serif" font-weight="700"><text x="73" y="102" font-size="16">Water tower</text><text x="67" y="170" font-size="16">Boiler house</text><text x="344" y="34" font-size="14">N</text></g>
+<path d="M349 43v28m-7-20 7-8 7 8" fill="none" stroke="#5a436d" stroke-width="2"/>
+</svg>
