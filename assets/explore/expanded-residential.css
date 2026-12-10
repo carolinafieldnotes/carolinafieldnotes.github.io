@@ -1,0 +1,7 @@
+.xrl-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;max-width:43rem;margin:1rem 0}
+.xrl-stats>div{background:var(--fn-night-surface-302922,#fff7e6);border:1px solid var(--fn-night-edge-78634f,#c7b08b);border-radius:.4rem;padding:.55rem .7rem;font:650 .82rem/1.3 system-ui,sans-serif}
+.xrl-stats strong{display:block;font:700 1.42rem/1.12 Georgia,serif}
+#xrl-results{scroll-margin-top:5rem}#xrl-title{margin-bottom:.25rem}
+.xrl-grid .rl-card{content-visibility:auto;contain-intrinsic-size:auto 360px;scroll-margin-top:4rem}
+.xrl-grid .rl-card:target{content-visibility:visible;outline:2px solid currentColor;outline-offset:2px}
+@media(max-width:650px){.xrl-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
