@@ -1,0 +1,512 @@
+/* Shared interior pages. Use the same paper, type and topography as the cover. */
+.edition {
+  --page:var(--fn-night-surface-302922,#f8f6ee);
+  --wash:var(--fn-night-surface-25332e,#f0edde);
+  --type:var(--fn-night-ink-eee5d4,#1c392e);
+  --secondary:var(--fn-night-ink-cfc8b7,#4c594f);
+  --accent:var(--fn-night-ink-f2b59e,#913c25);
+  --rule:var(--fn-night-edge-78634f,#c9c6b7);
+  --book:Georgia,"Times New Roman",serif;
+  --caption:system-ui,sans-serif;
+  --label:700 .76rem/1.5 "Courier New",monospace;
+}
+body.reading {
+  color:var(--type);
+  background:var(--page);
+  font:1rem/1.55 var(--caption);
+}
+.reading .wrap {width:min(89%,1180px)}
+.reading :is(h1,h2,h3) {text-wrap:balance}
+.reading :is(p,figcaption) {text-wrap:pretty}
+.reading main a {text-decoration-thickness:1px;text-underline-offset:.19em}
+.reading main :is(a,summary):focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+.reading main :is(.kicker,.meta,.edition-label,.cf-mode,.ff-kicker,.cf-chapter-label) {
+  color:var(--accent);
+  font:var(--label);
+  text-transform:uppercase;
+  letter-spacing:.105em;
+}
+.reading main h1 {
+  margin:.16em 0 0;
+  font:normal clamp(2.5rem,5.35vw,4.85rem)/1.04 var(--book);
+  letter-spacing:-.047em;
+  overflow-wrap:anywhere;
+}
+.reading .title-band {
+  position:relative;
+  isolation:isolate;
+  padding:clamp(2rem,4.5vw,4rem) 0;
+  margin:0;
+  border:0;
+  border-bottom:1px solid var(--rule);
+  color:var(--type);
+  background:var(--wash);
+  text-align:center;
+}
+.reading .title-band::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:url("contours.png") center/900px;
+  mask-image:linear-gradient(90deg,#000,transparent 42% 58%,#000);
+  opacity:.42;
+  pointer-events:none;
+}
+.reading .wrap>.intro {
+  margin-bottom:1.65rem;
+  box-shadow:0 1px var(--rule),0 0 0 50vw var(--wash);
+  clip-path:inset(0 -50vw -1px);
+}
+.reading .wrap>.intro::before {
+  width:100vw;
+  left:calc(50% - 50vw);
+  max-width:none;
+}
+.reading main:has(.wrap>.intro) {overflow-x:clip}
+.reading .title-band :is(.eyebrow,.kicker) {
+  display:block;
+  margin:0 auto .5rem;
+  color:var(--accent);
+  font:var(--label);
+  text-transform:uppercase;
+  letter-spacing:.11em;
+  text-wrap:balance;
+}
+.reading .title-band .eyebrow::before {display:none}
+.reading .title-band .kicker a {color:inherit;text-decoration:none}
+.reading .title-band .kicker a:hover {text-decoration:underline}
+.reading .title-band h1 {max-width:24ch;margin-inline:auto;color:var(--type)}
+.reading .title-band h1 em {color:inherit}
+.reading .title-band h1+p:not(.kicker) {
+  margin:.85rem auto 0;
+  max-width:54ch;
+  color:var(--secondary);
+  font:normal clamp(1.12rem,1.6vw,1.36rem)/1.44 var(--book);
+  text-wrap:balance;
+}
+.reading .title-band>.wrap {padding-block:0;gap:clamp(1.35rem,4vw,3.5rem)}
+.reading .title-band figure {margin:0;padding:0;background:none;border:0;box-shadow:none}
+.reading .title-band figure img {
+  display:block;width:100%;height:auto;max-height:none;
+  border:0;border-radius:0;box-shadow:none;
+}
+.reading .title-band figcaption {
+  padding:.6rem 0 0;
+  color:var(--secondary);
+  text-align:left;
+  font:.8rem/1.45 var(--caption);
+}
+.reading .title-band figcaption a {color:inherit}
+@media(min-width:900px){
+  .reading .title-band>.wrap:has(figure) {text-align:left}
+  .reading .title-band>.wrap:has(figure) :is(h1,h1+p,.eyebrow) {margin-inline:0}
+}
+@media(max-width:899px){
+  .reading .title-band>.wrap:has(figure) {display:grid;grid-template-columns:minmax(0,1fr)}
+  .reading .title-band figure {width:min(100%,520px);margin:auto}
+  .reading .title-band:has(figure) {padding-bottom:1.35rem}
+}
+.reading .title-band :is(.field-entry,.holler-jumps,.infra-links,.desk-jump) {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:0 1.2rem;
+  margin:1.1rem 0 0;
+  padding:0;
+}
+.reading .title-band :is(.field-entry,.holler-jumps,.infra-links,.desk-jump) a {
+  display:inline-flex;
+  align-items:center;
+  min-height:42px;
+  color:var(--accent);
+  font:600 .88rem/1.4 var(--caption);
+  padding:0;
+  border:0;
+  background:none;
+  text-decoration:underline;
+}
+@media(min-width:900px){
+  .reading .title-band .infra-links {justify-content:flex-start}
+}
+
+/* Contents and secondary links share one quiet, keyboard-accessible list. */
+.reading .reading-list,.reading .citations {
+  margin:1rem 0;
+  border-block:1px solid var(--rule);
+  color:var(--type);
+}
+.reading .title-band .reading-list {max-width:38rem;margin:1.3rem auto 0}
+.reading .reading-list summary,.reading .citations summary,.reading .story-method summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.5rem;
+  min-height:48px;
+  cursor:pointer;
+  color:var(--accent);
+  font:600 .92rem/1.4 var(--caption);
+  list-style:none;
+}
+.reading :is(.reading-list,.citations,.story-method) summary::-webkit-details-marker {display:none}
+.reading :is(.reading-list,.citations,.story-method)>summary::after {content:"+";font:1.45rem var(--book)}
+.reading :is(.reading-list,.citations,.story-method)[open]>summary::after {content:"−"}
+.reading .reading-list :is(nav,ul) {
+  position:static;
+  padding:0;
+  margin:0;
+  border:0;
+  background:none;
+  list-style:none;
+}
+.reading .reading-list :is(nav:not(.story-toc),ul,.reading-links),.reading .end-links {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));
+  gap:0 2rem;
+  text-align:left;
+}
+.reading .reading-list .story-toc {display:block}
+.reading .reading-list nav a,.reading .reading-links a,.reading .citations a,.reading .end-links a {
+  display:flex;
+  align-items:center;
+  min-height:46px;
+  color:var(--type);
+  padding:.7rem 0;
+  border:0;
+  border-top:1px solid var(--rule);
+  border-radius:0;
+  background:none;
+  font:normal 1.13rem/1.3 var(--book);
+  text-decoration:none;
+}
+.reading .reading-list nav a:hover,.reading :is(.reading-links,.citations,.end-links) a:hover {
+  background:none;color:var(--accent);text-decoration:underline;
+}
+.reading .end-links {margin-block:2rem}
+.reading .end-links+.end-links {margin-top:-2rem}
+
+/* County folios */
+.county-book .title-band {padding-inline:5%;padding-block:clamp(1.85rem,3.8vw,3.3rem)}
+.county-book .title-band h1 {font-size:clamp(2.55rem,5.3vw,4.65rem)}
+.county-book .county-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);
+  gap:clamp(2.25rem,5vw,4.7rem);
+  align-items:start;
+  max-width:1090px;
+  margin-block:clamp(2rem,4vw,3.5rem) 4rem;
+}
+.county-reading {display:grid;gap:2.1rem;border-left:1px solid var(--rule);padding-left:clamp(2rem,4vw,3.75rem)}
+.reading .county .edition-label {
+  display:flex;
+  gap:1rem;
+  align-items:center;
+  margin:0 0 .7rem;
+  font-size:.82rem;
+}
+.reading .edition-label::after {content:"";flex:1;height:1px;background:var(--rule)}
+.county-book .county-story {
+  font:normal clamp(1.16rem,1.55vw,1.32rem)/1.61 var(--book);
+  margin-bottom:2.75rem;
+  scroll-margin-top:20rem;
+}
+.county-story h2 {
+  margin:0;
+  font:normal clamp(2.05rem,4vw,3.35rem)/1.08 var(--book);
+  letter-spacing:-.038em;
+}
+.county-story p {margin:1em 0}
+.county-story .dateline {margin:.45rem 0 1.4rem;color:var(--secondary);font:italic 1rem/1.45 var(--book)}
+.county-story .dateline+p::first-letter {
+  float:left;
+  color:var(--accent);
+  font:normal 3.2em/.83 var(--book);
+  margin:.08em .09em 0 0;
+}
+.county-story .story-route {font:600 .92rem/1.55 var(--caption);margin:1.6rem 0}
+.county-story .story-route a {color:var(--accent);text-decoration:none}
+.county-story .story-route a::after {content:" →"}
+.county-story .story-route a:hover {text-decoration:underline}
+.county-story .citations a {font:.92rem/1.45 var(--caption)}
+.reading .county-reading .reading-links a:first-child {border:0}
+.reading .county .rows {columns:auto}
+.county-column .empty-county {margin:0;font:italic 1.15rem/1.5 var(--book)}
+@media(max-width:760px){
+  .county-book .county-layout {grid-template-columns:100%}
+  .county-reading {padding:0;border:0}
+  .county-book .county-story {margin-bottom:2.25rem}
+}
+@media(max-width:365px){
+  .county-story h2 {font-size:1.78rem}
+  .county-story .dateline {font-size:.92rem}
+}
+
+/* Search, public records and the reference shelves */
+.reading :is(.rows,.filelist) li {padding:.85rem 0;break-inside:avoid}
+.reading :is(.rows,.filelist) li:first-child {border-top:0}
+.reading :is(.rows,.filelist) a,.reading .ff-group strong {
+  font:normal 1.3rem/1.23 var(--book);
+  color:var(--type);
+  text-decoration:none;
+  letter-spacing:-.015em;
+}
+.reading :is(.rows,.filelist) a:hover,.reading .ff-group a:hover strong {color:var(--accent);text-decoration:underline}
+.reading :is(.rows,.filelist,.ff-group) small {font:.88rem/1.45 var(--caption);color:var(--secondary);margin-top:.25rem}
+.reading :is(.county-map,.county-map figcaption,.indexbar,.atlas-filter,.explore-controls,.cem-filters,.holler-controls,.ledger-filter) {
+  border:0;background:none;border-radius:0;padding-inline:0;box-shadow:none;color:var(--type);
+}
+.reading .indexbar {gap:.25rem;margin-block:1rem;justify-content:flex-start}
+.reading .indexbar a {
+  border:0;
+  border-radius:0;
+  background:none;
+  font:normal 1.12rem var(--book);
+  color:var(--accent);
+  min-width:2.35rem;
+  min-height:2.75rem;
+}
+.reading .indexbar a:hover {background:var(--wash)}
+.reading .ff-catalog {max-width:1020px}
+.reading .ff-catalog .ff-form {margin:1.6rem 0 2rem;max-width:38rem}
+.reading main :is(input[type=search],input[type=text],select) {
+  background:var(--fn-night-surface-403529,#fffef9);
+  border:1px solid var(--rule);
+  color:var(--type);
+  border-radius:3px;
+  font:1rem/1.4 var(--caption);
+  min-height:46px;
+}
+.reading main input::placeholder {color:var(--secondary)}
+.reading .ff-catalog .ff-input button {background:var(--type);color:var(--page);border:0;border-radius:3px}
+.reading .ff-directory {gap:1rem 3rem}
+.reading .ff-group h2 {margin-bottom:1rem;font-size:1.72rem;letter-spacing:-.03em}
+.reading .ff-group a,.reading .ff-results a {
+  padding:.85rem 0;
+  background:none;border:0;border-top:1px solid var(--rule);
+  border-radius:0;
+}
+.reading .record {padding-block:1.7rem}
+.reading .record h2,.reading .watch-card h2 {font:normal clamp(1.8rem,3vw,2.35rem)/1.1 var(--book);letter-spacing:-.03em;margin:.25rem 0 .75rem}
+.reading .record summary {min-height:44px;font:600 .92rem/1.4 var(--caption);padding:.65rem 0}
+.reading .record .facts {gap:1.2rem 2rem;margin:1.4rem 0}
+.reading .record .facts span {padding:0;border:0;font-size:.84rem;color:var(--secondary)}
+.reading .record .facts b {margin-bottom:.3rem;color:var(--type)}
+.reading .record .actions {margin-top:.8rem}
+.reading .record .actions a,.reading .record>a.btn {
+  border:0;padding:.4rem 0;background:none;color:var(--accent);font-weight:500;text-decoration:underline;
+}
+.reading .record .actions {gap:1.5rem}
+.reading .record .actions .ico {display:none}
+.reading .record p {max-width:68ch}
+@media(max-width:600px){
+  .reading .record .facts {display:grid;grid-template-columns:1fr 1fr;gap:1.25rem .6rem}
+  .reading .indexbar a {min-width:2.15rem}
+}
+
+/* Article interiors. Keep the full width for maps and plates and a shorter line for prose. */
+.reading :is(.nb-main,.ledger-main,.storm-body,.estate-main,.dt-main,.geo-main,.infra-main) {padding-top:0}
+.reading .cf-guide>.reading-list,.reading .cf-north-reading>.reading-list {margin-block:1.45rem 2.1rem}
+.reading .cf-guide>.reading-list+.story-chapter {border:0;padding-top:0}
+.reading .cf-guide .story-chapter,.reading .nb-main .story-chapter {scroll-margin-top:1rem}
+.reading .cf-guide>.story-chapter>.story-prose,.reading .nb-main .story-prose {
+  max-width:68ch;
+  font:normal clamp(1.14rem,1.46vw,1.28rem)/1.6 var(--book);
+  color:var(--type);
+}
+.reading .cf-guide .story-prose .cf-chapter-deck,
+.reading .nb-main .story-prose p:not(.kicker,.cf-chapter-label,.nb-links),
+.reading :is(.watch-head,.field-gallery-heading,.belmont-christmas-archive)>h1+p {
+  font:inherit;
+  line-height:1.6;
+}
+.reading .nb-main .nb-intro {
+  background:none;
+  border:0;
+  padding:0;
+  margin:0 auto 2.6rem;
+}
+.reading .story-prose>:first-child {margin-top:0}
+.reading .nb-main :is(.story-prose,.nb-intro)>h2,
+.reading .story-chapter .story-prose h2,
+.reading main :is(.estate-compound,.desk-case header,.dt-group,.infra-section,.loray-exhibit,.mcaden-archive,.holler-main section)>h2 {
+  font:normal clamp(1.96rem,3.5vw,2.95rem)/1.12 var(--book);
+  letter-spacing:-.035em;
+  color:var(--type);
+  margin:.28em 0 .5em;
+}
+.reading .nb-main .story-chapter>.story-prose {margin-inline:auto}
+.reading .nb-main .story-chapter .story-prose .cf-chapter-label {font:var(--label)}
+.reading .cf-guide .story-next {
+  padding:1.25rem 0;
+  background:none;
+  border:0;
+  border-top:1px solid var(--rule);
+  border-radius:0;
+}
+.reading .cf-guide .story-next a {font:normal 1.5rem var(--book);text-decoration:none}
+.reading .story-chapter .story-prose>a {font:600 .95rem/1.4 var(--caption)}
+.reading .nb-main :is(.nb-map-figure,.nb-plate),.reading .estate-aerial img {
+  background:none;border:0;border-radius:0;
+}
+.reading .nb-main :is(.nb-map-figure,.nb-plate) figcaption {padding:.65rem 0}
+.reading .nb-main,.reading .estate-main,.reading .holler-main {--paper:var(--page);--line:var(--rule);color:var(--type)}
+.reading .estate-main .eyebrow {color:var(--accent);font:var(--label)}
+.reading .estate-main .eyebrow:before {display:none}
+.reading .estate-main .estate-compound {padding-top:0;margin-top:0;border:0}
+.reading .estate-image-links a {
+  padding:.8rem 1.5rem .8rem 0;
+  border:0;
+  border-top:1px solid var(--rule);
+  background:none;
+  border-radius:0;
+  color:var(--type);
+}
+.reading .desk-key {margin-block:1.6rem;color:var(--secondary);max-width:72ch}
+.reading .desk-status,.reading .nb-record .nb-badge,.reading .watch-card .watch-tag {
+  background:none;
+  border:0;
+  color:var(--secondary);
+  padding:0;
+  font:italic 1rem/1.4 var(--book);
+}
+.reading :is(.nb-record,.ledger-case,.dt-card,.desk-case,.geo-record,.storm-entry,.watch-card,.estate-card,
+  .loray-exhibit,.mcaden-archive,.holler-card,.belmont-christmas-story,.rl-card,.estate-compare-grid article,
+  .estate-lanes section,.infra-record) {
+  background:none;
+  padding:1.5rem 0;
+  border:0;
+  border-top:1px solid var(--rule);
+  border-radius:0;
+  color:var(--type);
+  box-shadow:none;
+}
+.reading main :is(.nb-record,.ledger-case,.dt-main [id],.desk-case,.geo-record,.storm-entry,.holler-card,
+  .rl-card,.infra-record):target:not(:focus-visible) {
+  outline:none;
+  border-top-color:var(--accent);
+  scroll-margin-top:1.5rem;
+}
+.reading :is(.dt-card,.ledger-case,.nb-record,.holler-card,.geo-record,.estate-card,.rl-card,.estate-compare-grid article,.storm-entry) h3,
+.reading .belmont-christmas-story h2 {
+  font:normal clamp(1.55rem,2.2vw,2rem)/1.15 var(--book);
+  color:var(--type);
+  letter-spacing:-.025em;
+  margin:.4em 0;
+}
+.reading :is(.desk-case-body,.nb-copy,.ledger-case,.dt-card,.geo-record,.storm-entry,.watch-card,.holler-card,
+  .loray-exhibit,.mcaden-archive,.estate-compare-grid article,.belmont-christmas-story)>p:not([class]),
+.reading .estate-main .estate-lede,.reading .watch-card .cardbody>p:not([class]),
+.reading .field-gallery-heading h1+p,.reading.directory .record>p:not([class]) {
+  max-width:68ch;
+  font:normal 1.13rem/1.58 var(--book);
+  color:var(--type);
+}
+.reading :is(.sourcebox,.geo-note,.dt-look,.desk-case aside) {
+  padding:.4rem 0 .4rem 1rem;
+  border:0;
+  border-left:2px solid var(--rule);
+  background:none;
+  color:var(--secondary);
+  font:normal .93rem/1.6 var(--caption);
+}
+.reading main .field-map-pair {display:flex;flex-wrap:wrap;gap:0 1.3rem}
+.reading main .field-map-pair>a.btn,.reading main :is(.desk-actions,.dt-links,.geo-links,.storm-links,.estate-actions,
+  .loray-actions,.watch-links,.belmont-christmas-links,.field-gallery-nav) a.btn {
+  padding:.25rem 0;
+  text-align:left;
+  min-height:44px;
+  border:0;
+  border-radius:0;
+  background:none;
+  color:var(--accent);
+  text-decoration:underline;
+  font:600 .9rem/1.4 var(--caption);
+}
+.reading main :is(.desk-actions,.dt-links,.geo-links,.storm-links,.estate-actions,.watch-links,.belmont-christmas-links) {gap:0 1.3rem}
+.reading main .field-map-pair>a:hover,.reading main .btn:hover {text-decoration:underline}
+.reading :is(.dt-two,.ledger-grid,.geo-grid,.estate-cards,.estate-compare-grid,.watch-cards,.holler-grid,
+  .explore-grid,.belmont-christmas-stories,.nb-register) {gap:1rem clamp(2rem,3.5vw,3.5rem)}
+.reading .holler-tools,.reading .infra-controls,.reading .infra-map-panel {
+  padding:0;
+  border:0;
+  background:none;
+  color:var(--type);
+}
+.reading .holler-tools label,.reading .holler-tools output {color:var(--type)}
+.reading main .infra-starters {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:0 2rem}
+.reading main .infra-starters li {border:0;border-top:1px solid var(--rule);background:none;padding:.7rem 0}
+.reading main .infra-starters a {font:normal 1.16rem/1.38 var(--book);color:var(--type);text-decoration:none}
+.reading main .infra-starters a:hover {text-decoration:underline;color:var(--accent)}
+.reading .explorer-entry a {background:none;border:0;padding:0;color:var(--accent);text-decoration:underline}
+.reading .explorer-entry+.atlas-breakdown {padding:0;border-inline:0;border-radius:0;background:none}
+.reading .watch,.reading .belmont-christmas-archive {padding-top:0}
+.reading .watch .watch-head {display:block}
+.reading .watch-head .watch-date {
+  display:block;
+  color:var(--secondary);
+  padding:0;
+  margin:1rem auto 0;
+  border:none;
+  font:italic .96rem/1.4 var(--book);
+}
+.reading .watch-head .watch-date span {display:inline;color:inherit;font:inherit;letter-spacing:0;text-transform:none}
+.reading .watch-card .cardbody {padding:0}
+.reading .watch-cards {grid-template-columns:repeat(auto-fit,minmax(min(26rem,100%),1fr))}
+.reading .watch-card h2 {margin:.3em 0}
+.reading .watch-card .watch-clue {font-size:.94rem}
+.reading .field-gallery .field-gallery-nav {margin:0 0 1.3rem}
+.reading .field-gallery-heading .kicker {margin:0 0 .65rem}
+.reading .au-hero {align-items:center;background:none;border:0;padding:1rem 0}
+.reading .au-hero>.au-photo {grid-row:auto}
+.reading .au-image>span {background:#1e3a35;border-radius:2px}
+.reading .kress-archive {
+  --line:var(--rule);
+  color:var(--type);
+  border:0;
+  border-block:1px solid var(--rule);
+  background:none;
+  padding-inline:0;
+}
+.reading .holler-map {padding:0;border:0;background:none}
+.reading .holler-map figcaption,.reading .holler-card small {color:var(--secondary)}
+.reading .holler-map svg {background:#eddec4}
+.after-hours .cf-mast a {color:inherit}
+.after-hours .cf-mast :is(a:hover,[aria-current]) {color:var(--rust)}
+
+.reading .au-hero .au-intro {order:-1}
+.reading .au-hero .au-dek {font:1.18rem/1.5 var(--book)}
+.reading .au-hero .au-links a {background:none;color:var(--accent);border:0;text-decoration:underline;padding-inline:0}
+.reading .au-hero .au-links {gap:0 1.3rem}
+.reading .au-hero figure {background:none;padding:0;border:none}
+.reading .ev-hero:not(.ev-hero-witch) {background:var(--wash);color:var(--type);box-shadow:none;border:0;border-radius:0}
+.reading .ev-hero:not(.ev-hero-witch) :is(a,.ev-kicker) {color:var(--accent)}
+.reading .ev-hero:not(.ev-hero-witch) h1 {color:var(--type)}
+.reading .ev-hero:not(.ev-hero-witch) p:not(.ev-kicker) {color:var(--secondary);font:1.15rem/1.45 var(--book)}
+@media(max-width:620px){
+  .reading .ev-hero {display:block}
+  .reading .ev-hero img {display:none}
+  .reading .title-band .eyebrow,.reading .title-band .kicker {letter-spacing:.08em}
+  .reading .title-band h1 {font-size:clamp(2.1rem,10vw,3rem)}
+  .reading .title-band figure img {object-fit:contain;max-height:none}
+  .reading .watch-date time {display:inline}
+  .reading .title-band .desk-jump,.reading .title-band .infra-links,.reading .title-band .holler-jumps {gap:0 1rem}
+  .reading .nb-main .nb-intro {margin-top:1.8rem}
+  .reading main .reading-list {margin-block:1.25rem 1.65rem}
+  .reading .title-band .reading-list {margin-bottom:0}
+  .reading .wrap>.intro+.record {border:0;padding-top:.2rem}
+}
+.reading>footer {
+  background:var(--page);
+  color:var(--secondary);
+  border-top:1px solid var(--rule);
+  padding:0;
+  margin-top:1.8rem;
+}
+.reading>footer .wrap {min-height:72px;gap:.6rem 1rem;flex-wrap:wrap}
+.reading>footer :is(a,span) {color:inherit}
+.reading .fieldnotes-appearance {padding:0 1rem 1.35rem;background:var(--page);border:0}
+.reading .fieldnotes-appearance select {background:none;border:1px solid var(--rule);color:var(--type)}
+@media print{
+  .reading .title-band {box-shadow:none;clip-path:none}
+  .reading .title-band::before {content:none}
+}

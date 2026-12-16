@@ -99,12 +99,12 @@
  'belmont-mansions.html':{
   body:'.estate-main', next:['North Belmont','north-belmont.html'],ref:'House-by-house index & map links',sources:'sources',referenceNodes:'#houses',
   chapters:[
-   ['chapter-stowe-compound','The Stowe compound','Begin behind downtown, with the house you can barely see from the street, its pond and the grounds around it.', ['stowe-compound']],
+   ['chapter-stowe-compound','The Stowe compound','', ['stowe-compound']],
    ['chapter-mansions-hill','The houses on the hill','North Main and West Woodrow bring the Linebergers’ two houses and their neighbors into view.', ['north-main']],
    ['chapter-mansions-central','South Central Avenue','Cross to another stretch of family houses. Compare three Stowe households, including the manor rebuilt after a fire.', ['south-central']],
    ['chapter-mansions-core','Before the brick estates','The older houses near Catawba Street tell what downtown was like before the biggest mills. Follow their owners into the newspaper and court records.', ['early-core','paper-trail','downtown-records']]
   ],
-  method:['Photo dates, modern map addresses and older inventory numbers are labeled on each entry. A source that describes an interior is not evidence that it is open to visitors.','sources.html']
+  method:['Each entry gives photo dates, current map addresses and older inventory numbers. View these homes from public streets.','sources.html']
  },
  'gaston.html':{
   body:'main > .wrap:has(.atlas-filter)',hero:'.intro',next:['North Belmont','north-belmont.html'],ref:'Search the Gaston County atlas',
@@ -137,9 +137,9 @@
  'dark-belmont.html':{
   body:'.tour-main',next:['The Dark Ledger','haunted.html'],ref:'Tour details & map links',chapters:[
    ['walk-orientation','Start downtown','The walking tour begins at Primal Brewery. First get your bearings; the practical tour details are at the end.', []],
-   ['walk-mill','The story from Climax Mill','The mill account and the brewery’s Walter story are reported tour material, not two versions of the same event.', ['reported-stories']],
+   ['walk-mill','The story from Climax Mill','The tour pairs a story from Climax Mill with the brewery’s account of a ghost named Walter.', ['reported-stories']],
    ['walk-record','What the surviving records can tell us','The hotel and downtown history walk supply context independent of the ghost tour.', ['independent-leads']],
-   ['walk-open','Where the route goes quiet','The material made public does not establish a full stop-by-stop itinerary. Use the tour’s own listing for arrangements.', []]
+   ['walk-open','Where the route goes quiet','The published accounts trace part of the route. Use the tour’s own listing for arrangements.', []]
   ],referenceNodes:'#tour-details',method:['Keep reported tour stories separate from independently documented buildings and events.','sources.html']
  },
  'aurora.html':{
@@ -159,6 +159,13 @@
   ],method:['Use a case’s original report or institutional source to distinguish an observation from later retellings.','sources.html']
  }
  };
+ // Put chapter links and the original section index behind one disclosure.
+ function contents(container,toc,existing){
+  const list=existing||make('details','reading-list');
+  if(!existing)list.append(make('summary','','In this guide'));
+  list.querySelector('summary').after(toc);
+  container.prepend(list);
+ }
  function story(config){
   const body=document.querySelector(config.body);if(!body||body.querySelector(':scope > .cf-guide'))return;
   let hero=config.hero?body.querySelector(':scope > '+config.hero):null;
@@ -166,14 +173,22 @@
   const originalIds=new Set;
   document.body.classList.add('cf-editorial');
   const guide=make('div','cf-guide');if(first)body.insertBefore(guide,first);else body.append(guide);
-  const guided=make('p','cf-mode','Story mode · Read in order');guide.append(guided);
+
   const toc=make('nav','story-toc cf-mini-toc');toc.setAttribute('aria-label','On this page');
-  const marks=make('ul');toc.append(marks);guide.append(toc);
+  const marks=make('ul');toc.append(marks);
+  contents(guide,toc,document.querySelector('.title-band .reading-list'));
   function jump(title,target){const li=make('li');const a=make('a','',title);a.href='#'+target;li.append(a);marks.append(li);}
   for(const [i,[id,title,copy,nodes]] of config.chapters.entries()){
    jump(title,id);
    const chapter=make('section','story-chapter');chapter.id=id;
-   const prose=make('div','story-prose');prose.append(make('p','cf-chapter-label','Chapter '+(i+1)),make('h2','',title),make('p','cf-chapter-deck',copy));chapter.append(prose);
+   const prose=make('div','story-prose');
+   // The lead estate already has a heading and introduction in the static article.
+   if(copy){
+    prose.append(make('p','cf-chapter-label','Chapter '+(i+1)),make('h2','',title),make('p','cf-chapter-deck',copy));
+    chapter.append(prose);
+   }else{
+    chapter.setAttribute('aria-label',title);
+   }
    if(id==='downtown-belmont')prose.append(link('See the downtown mansions and Stowe compound','belmont-mansions.html'));
    for(const ident of nodes){
     const source=document.getElementById(ident);
@@ -185,7 +200,7 @@
   }
   jump('Reference','story-reference');
   const ref=make('section','story-reference cf-reference');ref.id='story-reference';
-  ref.append(make('p','cf-mode','Reference mode · Look up a place'),make('h2','',config.ref));
+  ref.append(make('h2','',config.ref));
   if(config.referenceLinks){
    const rlinks=make('ul','cf-reference-links');
    for(const [title,path] of config.referenceLinks){const li=make('li');li.append(link(title,path));rlinks.append(li);}
@@ -216,6 +231,7 @@
   const reading=make('div','cf-north-reading');
   toc.before(reading);
   for(let e=toc;e&&e!==reference;){const following=e.nextElementSibling;reading.append(e);e=following;}
+  contents(reading,toc);
  }
  function start(){navigation();if(page==='north-belmont.html')northReading();else if(configs[page]){try{story(configs[page]);}catch(err){console.warn('Fieldnotes story layout',err);}}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
