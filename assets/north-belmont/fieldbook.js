@@ -40,7 +40,8 @@
     link.href = '#' + id;
     link.textContent = 'Go to the full evidence record';
     picked.replaceChildren(h, a.querySelector('.nb-badge').cloneNode(true),
-      a.querySelector('.nb-copy').cloneNode(true), link);
+      a.querySelector('.nb-copy').cloneNode(true),
+      ...[...a.querySelectorAll('.nb-address')].map(row => row.cloneNode(true)), link);
     if (jump) {
       window.location.hash = id;
       a.querySelector('h3').focus({preventScroll:true});
