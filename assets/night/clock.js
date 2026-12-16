@@ -33,6 +33,7 @@
   }
   apply();
   document.addEventListener('DOMContentLoaded', () => {
+    if (document.body.classList.contains('journal')) return;
     const footer = document.querySelector('body > footer, footer') || document.body;
     const panel = document.createElement('div');
     panel.className = 'fieldnotes-appearance';
@@ -77,32 +78,22 @@
  const make=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt)e.textContent=txt;return e};
  const url=p=>new URL(p,atlasBase).href;
  const link=(title,p)=>{const e=make('a','',title);e.href=url(p);return e};
- const local=[
-  ['Stories / Field Guides',[['North Belmont','north-belmont.html'],['Downtown','gaston.html#downtown-belmont'],['Haunted & Creepy','haunted.html'],['Storm History','belmont-storms.html']]],
-  ['Maps & Atlases',[['County Atlas','counties.html'],['Map Desk','map-desk.html'],['Cemetery Atlas','gaston-cemeteries.html']]],
-  ['Place Index','places.html'],['Sources','sources.html'],['Updates','index.html#standing-sites-watch']
- ];
  function navigation(){
-  const mast=document.querySelector('body > header, header.mast');
-  if(!mast||mast.querySelector('.cf-global-nav'))return;
-  const existing=mast.querySelector('.wrap')||mast;
-  const nav=make('nav','cf-global-nav'); nav.setAttribute('aria-label','Main navigation');
-  const list=make('ul','cf-nav-items');nav.append(list);
-  const menus=[];
-  for(const [name,target] of local){
-   const item=make('li','cf-nav-item');list.append(item);
-   if(typeof target==='string'){
-    const a=link(name,target);if(!target.includes('#')&&target===page)a.setAttribute('aria-current','page');item.append(a);continue;
-   }
-   const panel=make('details','cf-nav-menu'),summary=make('summary','',name),sublist=make('ul','cf-nav-panel');
-   panel.append(summary,sublist);item.append(panel);menus.push(panel);
-   for(const [label,path] of target){const li=make('li'),a=link(label,path);if(path===page)a.setAttribute('aria-current','page');li.append(a);sublist.append(li);}
-   panel.addEventListener('toggle',()=>{if(panel.open)for(const other of menus)if(other!==panel)other.open=false;});
-  }
-  mast.querySelectorAll('nav,.atlas-phone-nav').forEach(e=>e.remove());
-  existing.append(nav);mast.classList.add('cf-clean-mast');
-  document.addEventListener('click',e=>{if(!nav.contains(e.target))for(const panel of menus)panel.open=false;});
-  nav.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const open=menus.find(m=>m.open);if(open){open.open=false;open.querySelector('summary').focus();e.preventDefault();}});
+  const nav=document.querySelector('.cf-global-nav');
+  if(!nav)return;
+  const menus=nav.querySelectorAll('details');
+  function close(){for(const menu of menus)menu.open=false;}
+  document.addEventListener('click',event=>{
+   if(!nav.contains(event.target)||event.target.closest('a'))close();
+  });
+  document.addEventListener('focusin',event=>{
+   for(const menu of menus)if(!menu.contains(event.target))menu.open=false;
+  });
+  nav.addEventListener('keydown',event=>{
+   if(event.key!=='Escape')return;
+   const menu=nav.querySelector('details[open]');
+   if(menu){close();menu.querySelector('summary').focus();}
+  });
  }
  const configs={
  'belmont-mansions.html':{
@@ -217,18 +208,6 @@
   const hash=location.hash.slice(1); const jumpTarget=hash&&document.getElementById(hash);
   if(jumpTarget&&guide.contains(jumpTarget))requestAnimationFrame(()=>jumpTarget.scrollIntoView({block:'start'}));
  }
- function home(){
-  const main=document.querySelector('main');if(!main)return;
-  const hero=main.querySelector(':scope > .hero'),collection=main.querySelector(':scope > #collections'),updates=main.querySelector(':scope > #standing-sites-watch');
-  if(hero&&collection){
-   const shelf=main.querySelector(':scope > .atlas-shelf');
-   if(shelf){hero.after(shelf);shelf.after(collection);}else hero.after(collection);
-   if(updates)collection.after(updates);
-   const first=hero.querySelector('.research-start');
-   if(first)first.setAttribute('aria-label','Quick links into the archive');
-   const label=first?.querySelector('.research-start-label');if(label)label.textContent='Start here';
-  }
- }
  function northReading(){
   const main=document.querySelector('.nb-main'),toc=main?.querySelector(':scope > .story-toc');
   const reference=main?.querySelector(':scope > #memory-map-chapter');
@@ -238,6 +217,6 @@
   toc.before(reading);
   for(let e=toc;e&&e!==reference;){const following=e.nextElementSibling;reading.append(e);e=following;}
  }
- function start(){navigation();if(page==='index.html')home();else if(page==='north-belmont.html')northReading();else if(configs[page]){try{story(configs[page]);}catch(err){console.warn('Fieldnotes story layout',err);}}}
+ function start(){navigation();if(page==='north-belmont.html')northReading();else if(configs[page]){try{story(configs[page]);}catch(err){console.warn('Fieldnotes story layout',err);}}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();

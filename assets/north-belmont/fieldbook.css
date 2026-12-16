@@ -117,3 +117,6 @@
 #abbey-sanborn img{aspect-ratio:1330/1350}
 
 .nb-acme-frame.nb-cason-frame .nb-acme-image img{aspect-ratio:385/525}
+.desk-hero.nb-hero {
+  background-image:linear-gradient(90deg,#213e33f0,#213e3370),url("../contours.png");
+}

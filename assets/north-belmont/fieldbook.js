@@ -38,7 +38,7 @@
     h.textContent = n + ' · ' + a.querySelector('h3').textContent;
     const link = document.createElement('a');
     link.href = '#' + id;
-    link.textContent = 'Go to the full evidence record';
+    link.textContent = 'Read the full entry';
     picked.replaceChildren(h, a.querySelector('.nb-badge').cloneNode(true),
       a.querySelector('.nb-copy').cloneNode(true),
       ...[...a.querySelectorAll('.nb-address')].map(row => row.cloneNode(true)), link);
