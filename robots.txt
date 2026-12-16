@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carolinafieldnotes.github.io/sitemap.xml
