@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 494" role="img" aria-labelledby="title desc">
+<title id="title">A reading key for Woodland People</title><desc id="desc">Three simple icons show corn, a flowering dogwood and a turtle. These are a Fieldnotes key to motifs named by the museum, not a drawing of the pot.</desc>
+<rect width="680" height="494" rx="34" fill="#f6e8cf"/><rect x="19" y="19" width="642" height="456" rx="24" fill="none" stroke="#b38a5d" stroke-width="2"/>
+<g fill="#38261f" font-family="Georgia,serif"><text x="43" y="62" font-size="19" letter-spacing="2">FIELDNOTES · OBJECT KEY</text><text x="43" y="110" font-size="43">Woodland People</text></g>
+<g stroke="#bea17d" stroke-width="2"><path d="M45 137h590M45 244h590M45 350h590"/></g>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="3" stroke="#61422f">
+<path fill="#d6a646" d="M89 161q-25 15-21 49 25 17 50-2 6-32-17-47z"/><path fill="#81915c" d="M69 183q13 33 28 47-27-5-39-34zm47 0q-13 34-21 48 27-6 33-36z"/><path fill="none" d="M80 174v27m11-31v35m11-33v31m-26-17h32m-32 9h33"/>
+<path fill="#fdf7e8" d="M94 281q-14-28-32-9 3 15 21 21-29 6-16 23 15 7 26-14 9 27 26 13 5-14-17-22 25-7 17-21-16-12-25 9z"/><circle cx="94" cy="293" r="6" fill="#d6a646"/>
+<ellipse cx="92" cy="404" rx="38" ry="22" fill="#849463"/><ellipse cx="132" cy="403" rx="10" ry="8" fill="#849463"/><path fill="none" d="M64 391l-7-9m8 37-6 8m59-36 6-10m-8 37 5 11m-46-37 17-8 17 8 0 22-17 7-17-7z"/>
+</g>
+<g fill="#38261f" font-family="system-ui,sans-serif"><text x="174" y="189" font-size="31" font-weight="700">Corn</text><text x="174" y="220" font-size="20">Food, farming and medicine</text><text x="174" y="293" font-size="31" font-weight="700">Flowering dogwood</text><text x="174" y="324" font-size="20">Renewal and new life</text><text x="174" y="400" font-size="31" font-weight="700">Turtle</text><text x="174" y="431" font-size="20">Long life and Mother Earth</text></g>
+</svg>

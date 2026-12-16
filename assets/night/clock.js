@@ -105,6 +105,16 @@
   nav.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const open=menus.find(m=>m.open);if(open){open.open=false;open.querySelector('summary').focus();e.preventDefault();}});
  }
  const configs={
+ 'belmont-mansions.html':{
+  body:'.estate-main', next:['North Belmont','north-belmont.html'],ref:'House-by-house index & map links',sources:'sources',referenceNodes:'#houses',
+  chapters:[
+   ['chapter-stowe-compound','The Stowe compound','Begin behind downtown, with the house you can barely see from the street, its pond and the grounds around it.', ['stowe-compound']],
+   ['chapter-mansions-hill','The houses on the hill','North Main and West Woodrow bring the Linebergers’ two houses and their neighbors into view.', ['north-main']],
+   ['chapter-mansions-central','South Central Avenue','Cross to another stretch of family houses. Compare three Stowe households, including the manor rebuilt after a fire.', ['south-central']],
+   ['chapter-mansions-core','Before the brick estates','The older houses near Catawba Street tell what downtown was like before the biggest mills. Follow their owners into the newspaper and court records.', ['early-core','paper-trail','downtown-records']]
+  ],
+  method:['Photo dates, modern map addresses and older inventory numbers are labeled on each entry. A source that describes an interior is not evidence that it is open to visitors.','sources.html']
+ },
  'gaston.html':{
   body:'main > .wrap:has(.atlas-filter)',hero:'.intro',next:['North Belmont','north-belmont.html'],ref:'Search the Gaston County atlas',
   chapters:[
@@ -163,6 +173,7 @@
   let hero=config.hero?body.querySelector(':scope > '+config.hero):null;
   const first=hero?hero.nextElementSibling:body.firstElementChild;
   const originalIds=new Set;
+  document.body.classList.add('cf-editorial');
   const guide=make('div','cf-guide');if(first)body.insertBefore(guide,first);else body.append(guide);
   const guided=make('p','cf-mode','Story mode · Read in order');guide.append(guided);
   const toc=make('nav','story-toc cf-mini-toc');toc.setAttribute('aria-label','On this page');
@@ -172,6 +183,7 @@
    jump(title,id);
    const chapter=make('section','story-chapter');chapter.id=id;
    const prose=make('div','story-prose');prose.append(make('p','cf-chapter-label','Chapter '+(i+1)),make('h2','',title),make('p','cf-chapter-deck',copy));chapter.append(prose);
+   if(id==='downtown-belmont')prose.append(link('See the downtown mansions and Stowe compound','belmont-mansions.html'));
    for(const ident of nodes){
     const source=document.getElementById(ident);
     if(source&&body.contains(source)&&!source.contains(guide)&&!originalIds.has(ident)){
@@ -200,8 +212,10 @@
   const text=make('div','story-prose');text.append(make('p','',config.method[0]),link('Open the atlas source shelf',config.method[1]));
   if(src)text.prepend(src);
   method.append(text);guide.append(method);
-  const next=make('footer','story-next');next.setAttribute('aria-label','Next story');
+  const next=make('section','story-next');next.setAttribute('aria-label','Next story');
   next.append(make('span','cf-mode','Next story'),link(config.next[0]+' →',config.next[1]));guide.append(next);
+  const hash=location.hash.slice(1); const jumpTarget=hash&&document.getElementById(hash);
+  if(jumpTarget&&guide.contains(jumpTarget))requestAnimationFrame(()=>jumpTarget.scrollIntoView({block:'start'}));
  }
  function home(){
   const main=document.querySelector('main');if(!main)return;
@@ -215,6 +229,15 @@
    const label=first?.querySelector('.research-start-label');if(label)label.textContent='Start here';
   }
  }
- function start(){navigation();if(page==='index.html')home();else if(configs[page]){try{story(configs[page]);}catch(err){console.warn('Fieldnotes story layout',err);}}}
+ function northReading(){
+  const main=document.querySelector('.nb-main'),toc=main?.querySelector(':scope > .story-toc');
+  const reference=main?.querySelector(':scope > #memory-map-chapter');
+  if(!main||!toc||!reference||main.querySelector('.cf-north-reading'))return;
+  document.body.classList.add('cf-editorial');
+  const reading=make('div','cf-north-reading');
+  toc.before(reading);
+  for(let e=toc;e&&e!==reference;){const following=e.nextElementSibling;reading.append(e);e=following;}
+ }
+ function start(){navigation();if(page==='index.html')home();else if(page==='north-belmont.html')northReading();else if(configs[page]){try{story(configs[page]);}catch(err){console.warn('Fieldnotes story layout',err);}}}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();

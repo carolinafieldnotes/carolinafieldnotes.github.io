@@ -132,3 +132,5 @@
 #cem-leads{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:6px 18px;list-style:none;padding:0}
 #cem-leads li{border-top:1px solid var(--fn-night-edge-78634f,var(--line));padding:6px 0}#cem-leads span{display:block;font-size:14px;color:var(--fn-night-ink-cfc8b7,#506151)}
 @media(max-width:760px){.cem-layout{grid-template-columns:1fr}.cem-filters{grid-template-columns:1fr;gap:9px}.cem-map-heading{align-items:start}.cem-coverage{display:block;white-space:normal}.cem-coverage b{display:block}.cem-index ul{max-height:270px}}
+
+@media(max-width:480px){.desk-jade-images{grid-template-columns:minmax(0,1fr);gap:16px}}

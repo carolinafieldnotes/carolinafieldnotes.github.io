@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">The Neuse River tooth: archival accession card</title>
+<desc id="desc">March 1, 1810. Historical label: mammoth. Modern index: mastodon. Original specimen unlocated. Original Fieldnotes graphic, not a facsimile.</desc>
+<rect width="640" height="360" rx="18" fill="#253b31"/>
+<rect x="14" y="14" width="612" height="332" rx="12" fill="#f5e7c9"/>
+<path d="M36 106h568M36 180h568M36 250h568" stroke="#b9a884"/>
+<g fill="#3c5041" font-family="monospace" font-size="19" letter-spacing="2">
+<text x="39" y="55">FIELDNOTES · ACCESSION RECORD</text>
+<text x="39" y="142">1810 LABEL</text><text x="39" y="218">MODERN INDEX</text><text x="39" y="285">ORIGINAL TOOTH</text>
+</g>
+<g fill="#263c31" font-family="Georgia,serif" font-size="32">
+<text x="39" y="90">Neuse River · March 1, 1810</text>
+<text x="330" y="149">“Mammoth”</text><text x="330" y="225">Mastodon</text><text x="330" y="292">Unlocated</text>
+</g>
+<text x="39" y="323" fill="#604a36" font-family="sans-serif" font-size="16">Modern reading aid, not the original newspaper or a specimen image.</text>
+</svg>

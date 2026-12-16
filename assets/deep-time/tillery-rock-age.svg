@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350" role="img" aria-labelledby="t d">
+<title id="t">How the age changed</title><desc id="d">An estimated Paleozoic fossil age on the left, and later evidence from ancient zircon grains and dated volcanic rock on the right.</desc>
+<rect width="560" height="350" rx="20" fill="#eadcc2"/><rect x="15" y="15" width="530" height="320" rx="13" fill="none" stroke="#816448" stroke-width="2"/>
+<text x="280" y="60" fill="#35291f" font-family="Georgia,serif" font-size="34" text-anchor="middle">How the age changed</text>
+<rect x="36" y="84" width="222" height="187" rx="12" fill="#f9ecd4" stroke="#a28361"/>
+<rect x="276" y="84" width="248" height="187" rx="12" fill="#f9ecd4" stroke="#a28361"/>
+<g fill="#35291f" font-family="Georgia,serif" text-anchor="middle">
+<text x="147" y="118" font-size="22" font-weight="bold">1969 report</text><text x="400" y="118" font-size="22" font-weight="bold">Later rock evidence</text>
+<text x="147" y="214" font-size="20">Possible Ordovician</text><text x="147" y="240" font-size="16">An age interpretation</text>
+<text x="400" y="214" font-size="20">Late Ediacaran context</text><text x="400" y="240" font-size="16">Measurements on rocks and grains</text>
+<text x="280" y="310" font-size="18" font-weight="bold">No direct date for the reported algae</text>
+</g>
+<path d="M91 176l15-33 70-8 31 22-10 31-80 6z" fill="#75847a" stroke="#43534e" stroke-width="2"/>
+<path d="M118 172l22-9m-1 19l27-14m-13-20l18-5" stroke="#35342c" stroke-width="4" stroke-linecap="round"/>
+<g fill="#80a4a0" stroke="#375754" stroke-width="2"><path d="M375 186l-8-34 23-20 16 18-5 43-13 3z"/><path d="M414 191l-6-25 22-23 13 13-6 35-12 7z"/></g>
+<path d="M390 132l-5 45 16 16m29-50l-8 45 15 3" fill="none" stroke="#e3eee1" stroke-width="2"/>
+</svg>

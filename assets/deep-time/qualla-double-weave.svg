@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+<title id="title">How a double-wall basket turns at the rim</title><desc id="desc">In a cutaway diagram a pale line rises from the inside base to the rim. A rust-colored line bends around the rim and descends to the outside base. This is a construction schematic, not a basket pattern.</desc>
+<rect width="680" height="430" rx="20" fill="#223b31"/>
+<rect x="16" y="16" width="648" height="398" rx="14" fill="#f6e8cc"/>
+<text x="42" y="60" fill="#34483a" font-family="monospace" font-size="18" letter-spacing="2">QUALLA BOUNDARY · RIVERCANE</text>
+<text x="42" y="104" fill="#223b31" font-family="Georgia,serif" font-size="34">The weave turns at the rim</text>
+<path d="M139 164 L177 321 Q180 337 200 340 H488 Q511 340 517 319 L553 165" fill="none" stroke="#9b4b36" stroke-width="10" stroke-linecap="round"/>
+<path d="M139 164 Q136 150 151 149 Q164 147 169 163 L207 299 Q212 311 229 311 H460 Q481 311 484 297 L522 164 Q526 150 539 149 Q553 149 553 165" fill="none" stroke="#746126" stroke-width="9" stroke-linecap="round"/>
+<path d="M199 263 L189 235 m0 0 l-4 15 m4-15 l12 10 M509 263 l-8 30 m0 0 l13-9 m-13 9 l-5-14" stroke="#3d4c36" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M344 151H170" stroke="#746126" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="352" y="157" fill="#374236" font-family="sans-serif" font-size="19">Fold over the rim</text>
+<text x="220" y="252" fill="#53481c" font-family="sans-serif" font-size="21">Inside wall: up</text>
+<text x="251" y="374" fill="#803d2b" font-family="sans-serif" font-size="21">Outside wall: down</text>
+<text x="42" y="400" fill="#5c5e4f" font-family="sans-serif" font-size="16">Fieldnotes construction diagram, not a basket pattern.</text>
+</svg>

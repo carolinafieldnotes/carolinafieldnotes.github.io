@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="348" viewBox="0 0 620 348" role="img" aria-labelledby="title desc">
+<title id="title">Aurora’s fossil marlin bill, to scale</title><desc id="desc">A 48-centimeter bar for the preserved bill fragment is compared with a 30-centimeter ruler on the same scale.</desc>
+<rect x="2" y="2" width="616" height="344" rx="17" fill="#f6edda" stroke="#ad9870" stroke-width="2"/>
+<text x="44" y="50" fill="#375748" font-family="sans-serif" font-size="18" font-weight="bold" letter-spacing="3">LEE CREEK · SPECIMEN CARD</text>
+<text x="44" y="101" fill="#25382e" font-family="Georgia,serif" font-size="42" font-weight="bold">48 cm of fossil bill</text>
+<text x="44" y="141" fill="#4c493d" font-family="sans-serif" font-size="19">USNM PAL 481933 · preserved length</text>
+<rect x="44" y="168" width="480" height="30" rx="5" fill="#376655"/>
+<path d="M44 208v15m100-15v15m100-15v15m100-15v15m100-15v15m80-15v15M44 218H524" fill="none" stroke="#637267" stroke-width="2"/>
+<g fill="#343b32" font-family="sans-serif" font-size="17" text-anchor="middle"><text x="44" y="246">0</text><text x="144" y="246">10</text><text x="244" y="246">20</text><text x="344" y="246">30</text><text x="444" y="246">40</text><text x="524" y="246">48 cm</text></g>
+<rect x="44" y="269" width="300" height="17" rx="4" fill="#997347"/>
+<text x="44" y="313" fill="#443827" font-family="sans-serif" font-size="18">30 cm ruler · same scale</text>
+</svg>

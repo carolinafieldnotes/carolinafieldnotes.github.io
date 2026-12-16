@@ -49,7 +49,8 @@ window.BELMONT_CHRISTMAS_STORIES = [
     "source": "https://millicanpictorialhistorymuseum.com/product/1954-christmas-parade-in-east-belmont-belmont-nc/",
     "source_label": "See the East Belmont photograph",
     "extra": "https://millicanpictorialhistorymuseum.com/product/1951-belmont-christmas-parade-belmont-nc/",
-    "extra_label": "Compare with the 1951 downtown parade"
+    "extra_label": "Compare with the 1951 downtown parade",
+    "featured_on": "2026-12-15"
   },
   {
     "id": "christmas-club",
@@ -131,5 +132,51 @@ window.BELMONT_CHRISTMAS_STORIES = [
     "extra": "https://millicanpictorialhistorymuseum.com/product/the-1955-glee-club-class-poses-for-a-group-picture-dressed-in-their-dutch-costumes-at-belmont-central-school-auditorium-stage-that-was-located-on-the-corner-of-south-main-street-central-avenue-besid/",
     "extra_label": "See the auditorium stage in 1955 \u00b7 Millican B3717",
     "featured_on": "2026-12-10"
+  },
+  {
+    "id": "wcgc-christmas-1950s",
+    "place": "WCGC radio station \u00b7 Belmont",
+    "date": "1950s \u00b7 party photograph undated",
+    "title": "Santa stopped at Belmont\u2019s radio station",
+    "story": "Santa and a crowd of children posed outside the brick WCGC studio, with the call letters over the door and cars parked close behind them. The museum dates the party only to the 1950s. A separate letter from station manager Bob Hilker says WCGC began operations on December 11, 1954, at 1270 AM with 500 watts. He also spelled out the call letters: \u201cWe Cover Gaston County.\u201d The letter dates the station\u2019s start, not the party.",
+    "source": "https://millicanpictorialhistorymuseum.com/product/children-having-a-christmas-party-at-wcgc-1950s-belmont-nc/",
+    "source_label": "See the party photo \u00b7 Millican B1402",
+    "extra": "https://nationalradioclub.org/QSLs/dthomas/NC/dthomas-NC-WCGC.pdf#page=1",
+    "extra_label": "Read WCGC\u2019s 1955 letter to an Ohio listener",
+    "featured_on": "2026-12-11"
+  },
+  {
+    "id": "crescent-mill-christmas-party",
+    "place": "Belmont \u00b7 Crescent Mill",
+    "date": "Undated museum photographs",
+    "title": "Christmas between the mill machines",
+    "story": "People crowd the floor in a Crescent Mill Christmas-party photograph. Look behind the group: the rows of mill machinery are still in view. The Millican museum catalogs two photographs under Crescent Mill Christmas-party titles, but gives no year for either, so the images don\u2019t establish when the gathering happened.",
+    "source": "https://millicanpictorialhistorymuseum.com/product/employees-at-a-crescent-mill-christmas-party-belmont-nc/",
+    "source_label": "Millican museum \u00b7 employee photograph B934",
+    "extra": "https://millicanpictorialhistorymuseum.com/product/crescent-mill-christmas-party-belmont-nc/",
+    "extra_label": "Millican museum \u00b7 another Crescent Mill party photograph",
+    "featured_on": "2026-12-12"
+  },
+  {
+    "id": "dogwood-lane-christmas-dinner-1959",
+    "place": "Belmont \u00b7 Dogwood Lane",
+    "date": "Reported December 22, 1959",
+    "title": "A Christmas gift exchange on Dogwood Lane",
+    "story": "Nineteen members of First Baptist\u2019s Ruth Class gathered for a Christmas dinner and gift exchange, reported the Gastonia Gazette. Despite the church\u2019s name in the headline, the gathering was at a member\u2019s home on Dogwood Lane, not at the church.",
+    "source": "https://newspaperarchive.com/the-gastonia-gazette-dec-22-1959-p-11/",
+    "source_label": "Gastonia Gazette, page 11 \u00b7 archive preview",
+    "featured_on": "2026-12-13"
+  },
+  {
+    "id": "santa-hustle-2019",
+    "featured_on": "2026-12-14",
+    "place": "Downtown Belmont \u00b7 Stowe Park",
+    "date": "December 14, 2019",
+    "title": "Stowe Park was the start and finish of the Santa Hustle",
+    "story": "The Santa Hustle sent runners out from Stowe Park and brought them back to the same spot. Belmont\u2019s council approved a temporary street-closure ordinance for the half marathon and 5K. The race results preserve a record of the finishers.",
+    "source": "https://cityofbelmont.civicweb.net/document/18924/#page=1",
+    "source_label": "See the street-closure item in the council minutes",
+    "extra": "https://results.raceroster.com/v3/events/w2bmrqfrybnd29y4/race/366924",
+    "extra_label": "See the Belmont half marathon results"
   }
 ];
