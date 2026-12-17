@@ -1,6 +1,7 @@
 """Refresh the public HTML heads, sitemap and robots.txt with Python 3."""
 from html import escape, unescape
 from pathlib import Path
+import json
 import re
 from xml.etree import ElementTree as ET
 
@@ -8,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://carolinafieldnotes.github.io/"
 DESCRIPTIONS = {
     "index": "Vanishing places, forgotten history, and Carolina oddities.",
-    "jeepers-eastridge": "Inside Jeepers! at Eastridge Mall in Gastonia, NC, the third-floor ceiling put a 63-inch limit on Python Pit. Trace two coasters from Gastonia and Concord Mills.",
+    "jeepers-eastridge": "See Jay Miller’s 2005 photos of Jeepers! at Eastridge Mall in Gastonia, NC. Python Pit, the third-floor roller coaster at Westfield Eastridge, had a 63-inch limit.",
     "county-cabarrus": "Explore Concord and Mount Pleasant in Cabarrus County, North Carolina, including Jeepers! at Concord Mills and its Python Pit roller coaster.",
     "north-belmont": "Explore North Belmont, NC, through the Gay Theatre, Stowe Spinning, Acme Mill and a hand-drawn map of 42 landmarks in the 1950s mill villages.",
     "belmont-mansions": "Find the Stowe compound at 29 N. Main St., Belmont, NC. Compare aerial photographs, auction records and maps of the Stowe and Lineberger houses.",
@@ -60,6 +61,7 @@ DESCRIPTIONS = {
     "kress-gastonia-photos": "Compare four views of the S. H. Kress Department Store at 111 West Main Avenue in Gastonia, NC, from the furniture outlet to the surviving Kress sign.",
 }
 TITLES = {
+    "jeepers-eastridge": "Jeepers! at Eastridge Mall · Python Pit in Gastonia, NC",
     "north-belmont": "North Belmont, NC · Gay Theatre, Stowe Spinning & the Mill Villages",
     "belmont-mansions": "29 N. Main St., Belmont, NC · The Stowe Compound & Other Mansions",
     "haunted": "Carolina Oddities · North Carolina Mysteries & Folklore",
@@ -103,6 +105,13 @@ def series_description(page, body):
     raise ValueError(f"Add a description for {page}")
 
 
+def article_info(html):
+    published = re.search(r'<meta property="article:published_time" content="([^"]+)"', html)[1]
+    modified = re.search(r'<meta property="article:modified_time" content="([^"]+)"', html)[1]
+    photos = re.findall(r'<img\b[^>]*src="(assets/[^"]+)"', html)
+    return {"datePublished": published, "dateModified": modified, "image": [BASE + p for p in photos]}
+
+
 def update(path):
     page = path.stem
     html = path.read_text()
@@ -132,13 +141,29 @@ def update(path):
         "locale": "en_US",
         "image": BASE + "assets/" + asset,
     }
+    if page in ("index", "jeepers-eastridge"):
+        og["image:alt"] = unescape(re.search(r'<img\b[^>]*alt="([^"]+)"', body)[1])
     tags = [
         "<!-- Atlas metadata -->",
         f'<meta name="description" content="{escape(description)}">',
         f'<link rel="canonical" href="{url}">',
         *(f'<meta property="og:{key}" content="{escape(value)}">' for key, value in og.items()),
-        "<!-- End atlas metadata -->",
     ]
+    if page == "jeepers-eastridge":
+        organization = {"@type": "Organization", "name": "Carolina Fieldnotes", "url": BASE}
+        article = {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "mainEntityOfPage": url,
+            "headline": TITLES[page],
+            "description": description,
+            "author": organization,
+            "publisher": organization,
+            **article_info(html),
+        }
+        tags.append('<script type="application/ld+json">' + json.dumps(
+            article, indent=2, ensure_ascii=False) + '</script>')
+    tags.append("<!-- End atlas metadata -->")
     head = head.replace("</title>", "</title>\n" + "\n".join(tags), 1)
     output = head + "</head>" + body
     if output != html:
@@ -157,8 +182,18 @@ def write_sitemap():
     urls = [BASE if p == ROOT / "index.html" else BASE + p.relative_to(ROOT).as_posix()
             for p in public_pages()]
     sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    image_ns = "http://www.google.com/schemas/sitemap-image/1.1"
+    ET.register_namespace("image", image_ns)
     for url in sorted(urls):
-        ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = url
+        entry = ET.SubElement(sitemap, "url")
+        ET.SubElement(entry, "loc").text = url
+        if url == BASE + "jeepers-eastridge.html":
+            info = article_info((ROOT / "jeepers-eastridge.html").read_text())
+            ET.SubElement(entry, "lastmod").text = info["dateModified"]
+            ET.SubElement(entry, "priority").text = "1.0"
+            for src in info["image"]:
+                image = ET.SubElement(entry, f"{{{image_ns}}}image")
+                ET.SubElement(image, f"{{{image_ns}}}loc").text = src
     ET.indent(sitemap)
     ET.ElementTree(sitemap).write(ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")

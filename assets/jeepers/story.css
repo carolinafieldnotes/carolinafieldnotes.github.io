@@ -42,7 +42,7 @@
 .standfirst {font-size:clamp(22px,2.05vw,32px);line-height:1.28;text-wrap:pretty}
 .opening time {display:block;color:var(--muted);margin-top:22px;font:14px system-ui,sans-serif}
 .reading {max-width:680px;margin:var(--space) auto}
-.jeepers-story .reading:first-of-type>p:first-child::first-letter {
+.admission>div>p:first-child::first-letter {
   float:left;
   color:var(--red);
   font-size:3.45em;
@@ -52,6 +52,21 @@
 .mall,.companion-body {max-width:1040px;margin:auto;grid-template-columns: .78fr 1.22fr}
 .plates {grid-template-columns:repeat(2,1fr);gap:24px;margin:var(--space) 0;align-items:start}
 .plates strong {margin-right:6px}
+.miller figcaption small {display:block;margin-top:4px;font-size:12px}
+.miller>a {display:block;cursor:zoom-in}
+.admission {grid-template-columns:1.4fr 1fr;margin-block:var(--space)}
+.track {grid-template-columns:1.2fr 1fr;margin-bottom:var(--space)}
+.track+.mall,.second-life {padding-top:var(--space);border-top:1px solid var(--rule)}
+.midway {grid-template-columns:repeat(3,1fr)}
+.second-life>h2 {max-width:1040px;margin:0 auto 32px}
+.second-life .plates {margin-bottom:0}
+.second-life .reading {margin-top:32px}
+@media(max-width:840px){
+  .jeepers-story .mall .miller {max-width:100%}
+  .jeepers-story .admission .miller {max-width:380px}
+  .jeepers-story .track .miller {order:0}
+  .midway {grid-template-columns:1fr}
+}
 .companion {border-top:1px solid var(--ink);padding:var(--space) 0}
 .companion :is(.dateline,h2) {text-align:center}
 .companion h2 {margin:12px auto 32px}

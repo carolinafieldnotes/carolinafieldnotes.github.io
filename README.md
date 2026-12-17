@@ -10,7 +10,7 @@ The newest date leads. The next three stories fill the side column. Ties follow 
 
 - `collection` selects the link that remains in the homepage grid after a story rotates out. Use `local` (default), `change` or `deep`.
 - `aliases` adds search terms. The build preserves existing curated search results.
-- `credit` supplies the homepage photo credit. Include `photoSource`, `license` and `licenseUrl` together to link the original and license.
+- `credit` supplies the homepage photo credit. Use `photoCaption` to show a caption and credit under the lead image. Set `photoSource` to link the original. If the photo has a public license, include both `license` and `licenseUrl`.
 
 ## Build and check
 

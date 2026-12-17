@@ -63,7 +63,7 @@ class CoverTests(unittest.TestCase):
             block = cover.split(f"<!-- {group} -->")[1].split(f"<!-- /{group} -->")[0]
             self.assertIn(f'id="{item["id"]}"', block)
         self.assertIn("quarry.html", (self.site / "assets/field-finder/index.js").read_text())
-        urls = [loc.text for loc in ET.parse(self.site / "sitemap.xml").iterfind(".//{*}loc")]
+        urls = [loc.text for loc in ET.parse(self.site / "sitemap.xml").iterfind("./{*}url/{*}loc")]
         self.assertIn("https://carolinafieldnotes.github.io/quarry.html", urls)
         self.assertEqual(len(urls), len(set(urls)))
         self.assertEqual(self.build(), cover)

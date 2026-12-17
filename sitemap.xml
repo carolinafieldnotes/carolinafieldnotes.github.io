@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://carolinafieldnotes.github.io/</loc>
   </url>
@@ -404,6 +404,53 @@
   </url>
   <url>
     <loc>https://carolinafieldnotes.github.io/jeepers-eastridge.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-mall-python-pit-ceiling-cutout-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-python-pit-63-inch-height-sign-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-python-pit-loading-platform-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-python-pit-lift-hill-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-python-pit-teal-pillar-track-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-entrance-sign-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-coconut-drop-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-jjs-driving-school-bumper-cars-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-kiddie-coaster-arcade-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/eastridge-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/eastridge-2023.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/sea-serpent.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/eastridge-upper-level.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/jeepers-eastridge-python-pit-indoor-turn-2005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://carolinafieldnotes.github.io/assets/jeepers/python-pit-williamsburg.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://carolinafieldnotes.github.io/kress-gastonia-photos.html</loc>

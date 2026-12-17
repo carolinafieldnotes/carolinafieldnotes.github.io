@@ -48,6 +48,10 @@ def card(item, lead):
     cls = ' class="lead"' if lead else ""
     priority = ' fetchpriority="high"' if lead else ""
     img = f'<img src="{s["image"]}" alt="{s["imageAlt"]}"{priority}>'
+    if lead and item.get("photoCaption"):
+        caption = escape(item["photoCaption"])
+        img = (f'<figure>{img}<figcaption>{caption} '
+               f'<small>{escape(item["credit"])}</small></figcaption></figure>')
     if not lead:
         img = f'<div class="plate">{img}</div>'
     return f'''      <a{cls} id="{s['id']}" href="{s['url']}">
@@ -73,11 +77,14 @@ def replace_block(html, marker, content):
 def credit(story):
     text = escape(story["credit"])
     if "photoSource" in story:
-        for key in ("photoSource", "licenseUrl"):
-            if not story[key].startswith("https://"):
-                raise ValueError("Expected an HTTPS attribution link")
-        text += (f' <a href="{escape(story["photoSource"])}">Original photo</a>'
-                 f' (<a href="{escape(story["licenseUrl"])}">{escape(story["license"])}</a>).')
+        if not story["photoSource"].startswith("https://"):
+            raise ValueError("Expected an HTTPS attribution link")
+        text += f' <a href="{escape(story["photoSource"])}">Original photo</a>'
+        if "license" in story or "licenseUrl" in story:
+            if not story.get("license") or not story.get("licenseUrl", "").startswith("https://"):
+                raise ValueError("Expected a license with an HTTPS link")
+            text += f' (<a href="{escape(story["licenseUrl"])}">{escape(story["license"])}</a>)'
+        text += "."
     return text
 
 

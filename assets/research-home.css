@@ -73,7 +73,11 @@ h3 {font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;line-height:1.08;text
 .stories p,#county-curiosity p {color:var(--muted);margin-top:.45em;line-height:1.4}
 .stories .lead {grid-row:span 3;display:block;padding:0}
 .lead img {aspect-ratio:1.94;height:auto;object-position:50% 61%;margin-bottom:20px}
-#jeepers img {object-position:22% 48%}
+#jeepers img {object-position:45% 42%}
+.lead figure {margin:0 0 18px}
+.lead figure img {margin:0}
+.lead figcaption {padding-top:8px;color:var(--muted);font:13px/1.45 system-ui,sans-serif}
+.lead figcaption small {display:block;font-size:12px;margin-top:2px}
 .lead h3 {font-size:clamp(36px,3.65vw,60px)}
 .lead p,#county-curiosity p {font-size:clamp(18px,1.4vw,21px);max-width:70ch}
 #county-curiosity {padding:36px 0 40px;border-block:1px solid var(--ink);display:grid;grid-template-columns:1fr 2.15fr;gap:32px}
