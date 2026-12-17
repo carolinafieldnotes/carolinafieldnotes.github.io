@@ -9,7 +9,7 @@ GUIDES = [
     ("Downtown Mansions", "belmont-mansions.html"),
     ("Gaston Field Guide", "gaston.html"),
     ("Storm History", "belmont-storms.html"),
-    ("Haunted &amp; Creepy", "haunted.html"),
+    ("Carolina Oddities", "haunted.html"),
     ("Standing Sites", "standing-sites.html"),
 ]
 MAPS = [

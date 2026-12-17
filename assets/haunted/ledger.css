@@ -83,3 +83,28 @@
  .tour-facts dd{font-size:.87rem}
  .tour-hero img.tour-map-print{height:10.5rem}
 }
+
+/* The opening excerpt links to the full newspaper column. */
+.reading .ledger-hero.title-band img[src$="tramping-ground-1882.webp"] {
+  aspect-ratio: 640 / 579;
+  object-fit: cover;
+  object-position: bottom;
+}
+.reading .ledger-main #ledger-filter {margin-block:1rem}
+.ledger-main .ledger-region[hidden],.ledger-main .ledger-case[hidden] {display:none}
+.reading .ledger-main .ledger-sub {color:var(--secondary);font:14px/1.5 var(--caption)}
+.reading .ledger-main figure {border:none}
+.reading .ledger-main figcaption {padding:.6rem 0;color:var(--secondary);font:14px/1.45 var(--caption)}
+.ledger-main .oddity-cite {display:inline-block;font:600 14px var(--caption);padding:.65rem 0}
+.oddity-related {display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-top:1px solid var(--rule);padding:1.5rem 0}
+.oddity-related h2 {font:normal 2rem/1.1 var(--book);margin:.35rem 0}
+.oddity-related p {margin:.4rem 0}
+.oddity-notes {border-block:1px solid var(--rule);margin:1.75rem 0;font:15px/1.6 var(--caption);overflow-wrap:anywhere}
+.oddity-notes summary {cursor:pointer;font-weight:600;padding:1rem 0}
+.oddity-notes :is(p,section) {max-width:76ch}
+.oddity-notes section {padding:.8rem 0;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.oddity-notes h3 {font:normal 1.35rem/1.24 var(--book);margin:.35rem 0}
+.oddity-notes ul {padding-left:1.2em}
+.oddity-notes li {margin-block:.45em}
+.oddity-next {font:italic 1.35rem/1.45 var(--book);max-width:60ch}
+@media(max-width:680px){.oddity-related {grid-template-columns:1fr;gap:1rem}}

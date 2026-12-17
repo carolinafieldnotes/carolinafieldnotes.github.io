@@ -125,17 +125,8 @@
   ],
   referenceNodes:'.storm-date-index',method:['Historical storm tracks and damage reports describe a particular survey or report, not every affected property.','sources.html']
  },
- 'haunted.html':{
-  body:'.ledger-main',next:['Belmont’s storm history','belmont-storms.html'],ref:'Browse the case register',chapters:[
-   ['ledger-work','What the mills put on the record','In 1929 a police chief and a millworker, Ella May Wiggins, were killed in separate incidents connected to the Loray strike. One case ended in convictions, the other in acquittals. Twenty years later, another Gaston County labor dispute reached the Supreme Court over who could book a meeting hall.', []],
-   ['ledger-local','What people remember locally','The Crouse and Hoffman Hotel stories survive as local traditions. At Spencer Mountain, the old mill landscape gives the story a setting you can trace without needing to settle whether the haunting happened.', []],
-   ['ledger-state','How the stories spread across North Carolina','From the Blue Ridge to the coast, a roadside ghost story and a documented disappearance leave very different paper trails. Compare the roadside story of Lydia’s Bridge with the records behind Nell Cropsey’s death.', []],
-   ['ledger-downtown','Back to downtown Belmont','In downtown Belmont, the walking tour puts stories back on real streets. The reported mill and brewery tales are one thread; the hotel’s documented history is another.', []]
-  ],
-  method:['Court outcomes, contemporary newspaper reports, and oral traditions are different kinds of evidence. The individual cases retain their citations.','sources.html']
- },
  'dark-belmont.html':{
-  body:'.tour-main',next:['The Dark Ledger','haunted.html'],ref:'Tour details & map links',chapters:[
+  body:'.tour-main',next:['Carolina Oddities','haunted.html'],ref:'Tour details & map links',chapters:[
    ['walk-orientation','Start downtown','The walking tour begins at Primal Brewery. First get your bearings; the practical tour details are at the end.', []],
    ['walk-mill','The story from Climax Mill','The tour pairs a story from Climax Mill with the brewery’s account of a ghost named Walter.', ['reported-stories']],
    ['walk-record','What the surviving records can tell us','The hotel and downtown history walk supply context independent of the ghost tour.', ['independent-leads']],
@@ -151,7 +142,7 @@
   ], referenceLinks:[['South Creek landing and its map','aurora.html#south-creek'],['Town population explorer','populations.html'],['Beaufort County atlas','county-beaufort.html']],method:['A quiet streetscape does not establish whether a particular property is occupied. Refer to the dated photographs and record links.','sources.html']
  },
  'high-strangeness.html':{
-  body:'.strange-main',next:['Scandals and folklore in the Dark Ledger','haunted.html'],ref:'Search and browse the case files',chapters:[
+  body:'.strange-main',next:['Carolina Oddities','haunted.html'],ref:'Search and browse the case files',chapters:[
    ['strange-start','Start with the skies over Gaston County','Start with the 1948 Belmont file, then look at reports from Cherryville and Gastonia. Each case starts with what someone said they saw from a particular place.', []],
    ['strange-sources','Reports, witnesses, and investigators','The useful tension in the files is between a witness’s description and the explanation or classification that came later. The original report and the investigator’s conclusion can be read side by side.', []],
    ['strange-elsewhere','Beyond Gaston: tracks, lights, and legends','The bare circle in Chatham County and tales of strange lights belong to a different tradition from the federal sightings files. The archive follows both without treating them as the same kind of evidence.', []],

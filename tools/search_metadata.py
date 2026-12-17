@@ -20,7 +20,7 @@ DESCRIPTIONS = {
     "gaston-research-leads": "Explore 23 Gaston County research leads, including the Wolfe dairy farm, Baker’s Mill Store and Hiram Masonic Lodge, with links to the records.",
     "residential-leads": "A yellow truck outlasts a house on Brown Drive. Compare six addresses in Google Street View and explore 98 Gaston County homes in Documented Decay.",
     "standing-sites": "Track the closure of Cook Literacy Model School and Bossong Hosiery Mills and plans for Firestone plants in Gastonia and Kings Mountain, NC.",
-    "haunted": "The Dark Ledger follows North Carolina ghost stories, court cases and local mysteries from Gaston County to the red rain of New Hope Township.",
+    "haunted": "Sixteen North Carolina stories from the Devil’s Tramping Ground to the Maco Light, told through newspaper clippings, court records and local accounts.",
     "dark-belmont": "Walk downtown Belmont, North Carolina, with a guide to ghost stories, true crime and local history drawn from maps, newspapers and court records.",
     "high-strangeness": "Follow North Carolina reports of strange lights, a silver object over Belmont, the legend of Knobby and the mysteries of the Devil’s Tramping Ground.",
     "aurora": "A photographic walk along Main Street to South Creek in Aurora, North Carolina, with notes on the Beaufort County waterfront.",
@@ -62,7 +62,7 @@ DESCRIPTIONS = {
 TITLES = {
     "north-belmont": "North Belmont, NC · Gay Theatre, Stowe Spinning & the Mill Villages",
     "belmont-mansions": "29 N. Main St., Belmont, NC · The Stowe Compound & Other Mansions",
-    "haunted": "The Dark Ledger · North Carolina Ghost Stories & Local Mysteries",
+    "haunted": "Carolina Oddities · North Carolina Mysteries & Folklore",
     "infrastructure-atlas": "Infrastructure That Leads Nowhere · North Carolina Atlas",
 }
 # Use a photograph from the story when possible. Indexes share the atlas compass.
