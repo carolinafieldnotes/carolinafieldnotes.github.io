@@ -77,3 +77,5 @@
   .plates {grid-template-columns:1fr}
   .jeepers-story figcaption {font-size:13px}
 }
+.jeepers-next p {margin:0 auto;max-width:680px;font:italic 20px/1.5 Georgia,serif}
+.jeepers-next a {white-space:normal;color:var(--red)}

@@ -7,7 +7,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://carolinafieldnotes.github.io/"
 DESCRIPTIONS = {
-    "index": "A personal atlas of changing towns, forgotten infrastructure, and the traces they leave on the map.",
+    "index": "Vanishing places, forgotten history, and Carolina oddities.",
     "jeepers-eastridge": "Inside Jeepers! at Eastridge Mall in Gastonia, NC, the third-floor ceiling put a 63-inch limit on Python Pit. Trace two coasters from Gastonia and Concord Mills.",
     "county-cabarrus": "Explore Concord and Mount Pleasant in Cabarrus County, North Carolina, including Jeepers! at Concord Mills and its Python Pit roller coaster.",
     "north-belmont": "Explore North Belmont, NC, through the Gay Theatre, Stowe Spinning, Acme Mill and a hand-drawn map of 42 landmarks in the 1950s mill villages.",

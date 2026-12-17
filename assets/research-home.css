@@ -118,3 +118,12 @@ footer a {text-decoration:underline;white-space:nowrap}
   .columns h3 {min-height:0;font-size:26px}
   footer {flex-wrap:wrap}
 }
+
+.home-footer {flex-wrap:wrap}
+.home-footer .origin {
+  flex-basis:100%;
+  max-width:76ch;
+  margin:0 auto 8px 0;
+  font:clamp(17px,1.4vw,20px)/1.55 Georgia,serif;
+  color:var(--ink);
+}
