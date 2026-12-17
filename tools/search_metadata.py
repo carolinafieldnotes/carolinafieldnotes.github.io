@@ -34,8 +34,8 @@ DESCRIPTIONS = {
     "infrastructure-atlas": "Explore North Carolina’s abandoned railways, orphaned bridges, former airfields and roads lost to reservoirs with historic maps and aerial photographs.",
     "NC-orphaned-infrastructure-guide": "A downloadable North Carolina field guide to severed railways, unfinished routes and lost crossings, with maps, aerials and links to original records.",
     "hollers": "Follow back roads into the narrow valleys of western North Carolina with an index of Appalachian hollers and links to road panoramas.",
-    "towns": "Compare 550 North Carolina municipalities through census history, housing vacancy and population estimates to see which towns have grown or shrunk.",
-    "populations": "Compare each North Carolina municipality’s July 2025 population estimate with its highest recorded census count in the population explorer.",
+    "towns": "Boardman lost 80.4% of its peak population. Compare 550 North Carolina municipalities, see how isolated 75 towns are and visit 20 Main Streets.",
+    "populations": "Search 550 North Carolina towns by name and county. Compare census peaks with July 2025 estimates and sort 75 towns by development, nearby residents or drive time.",
     "counties": "Use the map or alphabetical directory to browse all 100 North Carolina counties and find town profiles, historic sites and infrastructure records.",
     "county-chatham": "Read about the red rain over New Hope Township in 1884 and explore Chatham County’s Triassic fossils, the Devil’s Tramping Ground and local towns.",
     "county-gaston": "Explore Gaston County, NC, from the North Belmont mill villages and Dallas Court Square to Crowders Mountain mines and the county’s cemetery atlas.",
@@ -67,6 +67,8 @@ TITLES = {
 }
 # Use a photograph from the story when possible. Indexes share the atlas compass.
 IMAGES = {
+    "towns": "aulander.webp",
+    "populations": "aulander.webp",
     "belmont-mansions": "belmont-mansions/stowe-compound-2023.webp",
     "north-belmont": "north-belmont/acme-1921.webp",
     "belmont-christmas": "north-belmont/cason-christmas-train-2015.webp",

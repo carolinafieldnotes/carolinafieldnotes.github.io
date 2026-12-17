@@ -1,0 +1,677 @@
+{
+  "Hamilton": {
+    "rank": 1,
+    "cover5": 0.006118584581583921,
+    "cover10": 0.011574626588872917,
+    "rank10": 17,
+    "people5": 1869,
+    "minutes": 20.805,
+    "destination": "Williamston"
+  },
+  "Como": {
+    "rank": 2,
+    "cover5": 0.006388271274849193,
+    "cover10": 0.011305108543285577,
+    "rank10": 16,
+    "people5": 1525,
+    "minutes": 22.266666666666666,
+    "destination": "Franklin"
+  },
+  "Lansing": {
+    "rank": 3,
+    "cover5": 0.006666605185618968,
+    "cover10": 0.009519289236078839,
+    "rank10": 11,
+    "people5": 4532,
+    "minutes": 51.75,
+    "destination": "Boone"
+  },
+  "Fair Bluff": {
+    "rank": 4,
+    "cover5": 0.007766427413753184,
+    "cover10": 0.013234285278153159,
+    "rank10": 25,
+    "people5": 1568,
+    "minutes": 41.01,
+    "destination": "Marion"
+  },
+  "Mesic": {
+    "rank": 5,
+    "cover5": 0.007822488818978976,
+    "cover10": 0.00788630252699807,
+    "rank10": 4,
+    "people5": 1247,
+    "minutes": 44.87166666666667,
+    "destination": "New Bern"
+  },
+  "Robbinsville": {
+    "rank": 6,
+    "cover5": 0.00794906204906205,
+    "cover10": 0.006785916388600971,
+    "rank10": 1,
+    "people5": 5063,
+    "minutes": 73.93333333333334,
+    "destination": "Cullowhee"
+  },
+  "Lewiston Woodville": {
+    "rank": 7,
+    "cover5": 0.008695571476298304,
+    "cover10": 0.006996352784026522,
+    "rank10": 2,
+    "people5": 1804,
+    "minutes": 42.559999999999995,
+    "destination": "Williamston"
+  },
+  "Jackson": {
+    "rank": 8,
+    "cover5": 0.008710528626421616,
+    "cover10": 0.011254906111162402,
+    "rank10": 15,
+    "people5": 1461,
+    "minutes": 27.253333333333334,
+    "destination": "Roanoke Rapids"
+  },
+  "Roxobel": {
+    "rank": 9,
+    "cover5": 0.008919592509224236,
+    "cover10": 0.010072767047645386,
+    "rank10": 13,
+    "people5": 1489,
+    "minutes": 55.885,
+    "destination": "Williamston"
+  },
+  "Dover": {
+    "rank": 10,
+    "cover5": 0.0089742311349934,
+    "cover10": 0.02214438872031432,
+    "rank10": 46,
+    "people5": 1767,
+    "minutes": 19.41,
+    "destination": "Kinston"
+  },
+  "Andrews": {
+    "rank": 11,
+    "cover5": 0.009085793357933579,
+    "cover10": 0.007899483550545016,
+    "rank10": 5,
+    "people5": 5651,
+    "minutes": 77.82666666666667,
+    "destination": "Cullowhee"
+  },
+  "Boardman": {
+    "rank": 12,
+    "cover5": 0.009105169984799615,
+    "cover10": 0.012913967147075546,
+    "rank10": 22,
+    "people5": 2285,
+    "minutes": 24.511666666666667,
+    "destination": "Lumberton"
+  },
+  "Aulander": {
+    "rank": 13,
+    "cover5": 0.009359108019337934,
+    "cover10": 0.016032872836032067,
+    "rank10": 32,
+    "people5": 2629,
+    "minutes": 50.67166666666667,
+    "destination": "Williamston"
+  },
+  "Hobgood": {
+    "rank": 14,
+    "cover5": 0.009586336586087084,
+    "cover10": 0.010451660849660803,
+    "rank10": 14,
+    "people5": 1158,
+    "minutes": 23.631666666666668,
+    "destination": "Tarboro"
+  },
+  "Columbia": {
+    "rank": 15,
+    "cover5": 0.009676716348096017,
+    "cover10": 0.007553580335493698,
+    "rank10": 3,
+    "people5": 2238,
+    "minutes": 67.04,
+    "destination": "Williamston"
+  },
+  "Littleton": {
+    "rank": 16,
+    "cover5": 0.010541898851941725,
+    "cover10": 0.013524029996975237,
+    "rank10": 27,
+    "people5": 3209,
+    "minutes": 22.456666666666667,
+    "destination": "Roanoke Rapids"
+  },
+  "Speed": {
+    "rank": 17,
+    "cover5": 0.010544469388320724,
+    "cover10": 0.021553788800888322,
+    "rank10": 42,
+    "people5": 1455,
+    "minutes": 15.083333333333334,
+    "destination": "Tarboro"
+  },
+  "Kelford": {
+    "rank": 18,
+    "cover5": 0.010833926602174854,
+    "cover10": 0.009452764730879143,
+    "rank10": 10,
+    "people5": 1537,
+    "minutes": 51.78,
+    "destination": "Williamston"
+  },
+  "Creswell": {
+    "rank": 19,
+    "cover5": 0.010882241875253497,
+    "cover10": 0.009944845006937826,
+    "rank10": 12,
+    "people5": 1866,
+    "minutes": 58.35,
+    "destination": "Williamston"
+  },
+  "Lasker": {
+    "rank": 20,
+    "cover5": 0.010889474072570975,
+    "cover10": 0.011707653031465504,
+    "rank10": 18,
+    "people5": 1468,
+    "minutes": 41.913333333333334,
+    "destination": "Roanoke Rapids"
+  },
+  "Cerro Gordo": {
+    "rank": 21,
+    "cover5": 0.011141211013240263,
+    "cover10": 0.014627970131272988,
+    "rank10": 29,
+    "people5": 3030,
+    "minutes": 37.736666666666665,
+    "destination": "Lumberton"
+  },
+  "Scotland Neck": {
+    "rank": 22,
+    "cover5": 0.011164051236553178,
+    "cover10": 0.008257274109110794,
+    "rank10": 6,
+    "people5": 3712,
+    "minutes": 37.181666666666665,
+    "destination": "Tarboro"
+  },
+  "Hassell": {
+    "rank": 23,
+    "cover5": 0.011310425402220292,
+    "cover10": 0.012607461061412903,
+    "rank10": 20,
+    "people5": 2140,
+    "minutes": 23.435,
+    "destination": "Williamston"
+  },
+  "Halifax": {
+    "rank": 24,
+    "cover5": 0.012013756707325586,
+    "cover10": 0.02525725199010721,
+    "rank10": 51,
+    "people5": 1521,
+    "minutes": 17.866666666666667,
+    "destination": "Roanoke Rapids"
+  },
+  "Enfield": {
+    "rank": 25,
+    "cover5": 0.012113930773316092,
+    "cover10": 0.01299254186101739,
+    "rank10": 23,
+    "people5": 3736,
+    "minutes": 28.68,
+    "destination": "Rocky Mount"
+  },
+  "Pantego": {
+    "rank": 26,
+    "cover5": 0.012337065955874896,
+    "cover10": 0.00918452444310224,
+    "rank10": 8,
+    "people5": 2999,
+    "minutes": 38.473333333333336,
+    "destination": "Washington"
+  },
+  "Roper": {
+    "rank": 27,
+    "cover5": 0.012420796458014671,
+    "cover10": 0.016303694469270616,
+    "rank10": 33,
+    "people5": 2403,
+    "minutes": 43.08833333333334,
+    "destination": "Williamston"
+  },
+  "Milton": {
+    "rank": 28,
+    "cover5": 0.012487132634985285,
+    "cover10": 0.022105635852390306,
+    "rank10": 45,
+    "people5": 3397,
+    "minutes": 23.88,
+    "destination": "Danville"
+  },
+  "Orrum": {
+    "rank": 29,
+    "cover5": 0.012489376590036006,
+    "cover10": 0.01844261493370928,
+    "rank10": 36,
+    "people5": 3709,
+    "minutes": 26.273333333333333,
+    "destination": "Lumberton"
+  },
+  "Belhaven": {
+    "rank": 30,
+    "cover5": 0.012839586354751246,
+    "cover10": 0.009394985596519693,
+    "rank10": 9,
+    "people5": 2842,
+    "minutes": 41.70666666666667,
+    "destination": "Washington"
+  },
+  "Macon": {
+    "rank": 31,
+    "cover5": 0.012956497235169931,
+    "cover10": 0.014914691015739195,
+    "rank10": 31,
+    "people5": 3208,
+    "minutes": 31.171666666666667,
+    "destination": "Henderson"
+  },
+  "Leggett": {
+    "rank": 32,
+    "cover5": 0.013725154024142065,
+    "cover10": 0.023176409066985836,
+    "rank10": 48,
+    "people5": 3293,
+    "minutes": 11.911666666666667,
+    "destination": "Tarboro"
+  },
+  "Windsor": {
+    "rank": 33,
+    "cover5": 0.014170246648396416,
+    "cover10": 0.008509263801196171,
+    "rank10": 7,
+    "people5": 5695,
+    "minutes": 22.798333333333336,
+    "destination": "Williamston"
+  },
+  "Polkville": {
+    "rank": 34,
+    "cover5": 0.014216706267733973,
+    "cover10": 0.021945356108146807,
+    "rank10": 44,
+    "people5": 6340,
+    "minutes": 19.26833333333333,
+    "destination": "Shelby"
+  },
+  "Robersonville": {
+    "rank": 35,
+    "cover5": 0.014737882552908465,
+    "cover10": 0.014846846321857501,
+    "rank10": 30,
+    "people5": 3706,
+    "minutes": 18.011666666666667,
+    "destination": "Williamston"
+  },
+  "Warrenton": {
+    "rank": 36,
+    "cover5": 0.014879906809903297,
+    "cover10": 0.01199699684511386,
+    "rank10": 19,
+    "people5": 6208,
+    "minutes": 29.81833333333333,
+    "destination": "Henderson"
+  },
+  "Murfreesboro": {
+    "rank": 37,
+    "cover5": 0.015334648049785583,
+    "cover10": 0.013477582560139879,
+    "rank10": 26,
+    "people5": 6719,
+    "minutes": 31.896666666666665,
+    "destination": "Franklin"
+  },
+  "Falkland": {
+    "rank": 38,
+    "cover5": 0.01584439846621612,
+    "cover10": 0.04027485104482863,
+    "rank10": 66,
+    "people5": 5327,
+    "minutes": 18.445,
+    "destination": "Greenville"
+  },
+  "Fairmont": {
+    "rank": 39,
+    "cover5": 0.01620653758067874,
+    "cover10": 0.022738379387460084,
+    "rank10": 47,
+    "people5": 7213,
+    "minutes": 20.813333333333333,
+    "destination": "Lumberton"
+  },
+  "Polkton": {
+    "rank": 40,
+    "cover5": 0.017036677797946487,
+    "cover10": 0.020293431741595383,
+    "rank10": 40,
+    "people5": 5170,
+    "minutes": 14.946666666666665,
+    "destination": "Wadesboro"
+  },
+  "Morven": {
+    "rank": 41,
+    "cover5": 0.017514507798375125,
+    "cover10": 0.020191189523067726,
+    "rank10": 39,
+    "people5": 2649,
+    "minutes": 12.07,
+    "destination": "Wadesboro"
+  },
+  "Norman": {
+    "rank": 42,
+    "cover5": 0.018105113715446926,
+    "cover10": 0.020752061547486097,
+    "rank10": 41,
+    "people5": 1959,
+    "minutes": 24.526666666666664,
+    "destination": "Rockingham"
+  },
+  "Rowland": {
+    "rank": 43,
+    "cover5": 0.018194127378762814,
+    "cover10": 0.02421983653376255,
+    "rank10": 50,
+    "people5": 3577,
+    "minutes": 14.889999999999999,
+    "destination": "Dillon"
+  },
+  "Seven Springs": {
+    "rank": 44,
+    "cover5": 0.01862885380638923,
+    "cover10": 0.026365822774819227,
+    "rank10": 53,
+    "people5": 5257,
+    "minutes": 24.703333333333333,
+    "destination": "Goldsboro"
+  },
+  "Kittrell": {
+    "rank": 45,
+    "cover5": 0.01905619496476819,
+    "cover10": 0.03453981920124562,
+    "rank10": 59,
+    "people5": 6507,
+    "minutes": 14.361666666666668,
+    "destination": "Henderson"
+  },
+  "Linden": {
+    "rank": 46,
+    "cover5": 0.019268384409625753,
+    "cover10": 0.03817420646683953,
+    "rank10": 64,
+    "people5": 5951,
+    "minutes": 18.115000000000002,
+    "destination": "Dunn"
+  },
+  "Chadbourn": {
+    "rank": 47,
+    "cover5": 0.020526792229745332,
+    "cover10": 0.021619775356432593,
+    "rank10": 43,
+    "people5": 6248,
+    "minutes": 37.35166666666667,
+    "destination": "Lumberton"
+  },
+  "Ahoskie": {
+    "rank": 48,
+    "cover5": 0.02119056080416853,
+    "cover10": 0.014243270501417151,
+    "rank10": 28,
+    "people5": 9263,
+    "minutes": 53.965,
+    "destination": "Suffolk"
+  },
+  "Williamston": {
+    "rank": 49,
+    "cover5": 0.02132007822685789,
+    "cover10": 0.012636938012433553,
+    "rank10": 21,
+    "people5": 8745,
+    "minutes": 0,
+    "destination": "Williamston"
+  },
+  "Red Springs": {
+    "rank": 50,
+    "cover5": 0.02336652871184687,
+    "cover10": 0.025941232429044676,
+    "rank10": 52,
+    "people5": 9951,
+    "minutes": 27.226666666666667,
+    "destination": "Hope Mills"
+  },
+  "Everetts": {
+    "rank": 51,
+    "cover5": 0.024029840404646972,
+    "cover10": 0.017238834218628374,
+    "rank10": 34,
+    "people5": 6269,
+    "minutes": 10.715,
+    "destination": "Williamston"
+  },
+  "Plymouth": {
+    "rank": 52,
+    "cover5": 0.02425571542103236,
+    "cover10": 0.01300138385228812,
+    "rank10": 24,
+    "people5": 6060,
+    "minutes": 33.288333333333334,
+    "destination": "Williamston"
+  },
+  "Middleburg": {
+    "rank": 53,
+    "cover5": 0.025555041400427296,
+    "cover10": 0.033819091117616086,
+    "rank10": 56,
+    "people5": 6859,
+    "minutes": 13.648333333333333,
+    "destination": "Henderson"
+  },
+  "Wadesboro": {
+    "rank": 54,
+    "cover5": 0.028339102267468764,
+    "cover10": 0.018330918845052887,
+    "rank10": 35,
+    "people5": 9347,
+    "minutes": 0,
+    "destination": "Wadesboro"
+  },
+  "Lumber Bridge": {
+    "rank": 55,
+    "cover5": 0.02935694702151818,
+    "cover10": 0.058361468709258305,
+    "rank10": 71,
+    "people5": 9558,
+    "minutes": 15.518333333333334,
+    "destination": "Hope Mills"
+  },
+  "Whiteville": {
+    "rank": 56,
+    "cover5": 0.032971390213416045,
+    "cover10": 0.01981513684184394,
+    "rank10": 38,
+    "people5": 11909,
+    "minutes": 45.165,
+    "destination": "Lumberton"
+  },
+  "Edenton": {
+    "rank": 57,
+    "cover5": 0.03580184468908063,
+    "cover10": 0.019303127832498698,
+    "rank10": 37,
+    "people5": 8342,
+    "minutes": 43.195,
+    "destination": "Elizabeth City"
+  },
+  "Maxton": {
+    "rank": 58,
+    "cover5": 0.038901424765434955,
+    "cover10": 0.0389364429159177,
+    "rank10": 65,
+    "people5": 7315,
+    "minutes": 14.346666666666666,
+    "destination": "Laurinburg"
+  },
+  "Garysburg": {
+    "rank": 59,
+    "cover5": 0.04695303626552301,
+    "cover10": 0.03392471001165416,
+    "rank10": 57,
+    "people5": 9419,
+    "minutes": 13.171666666666665,
+    "destination": "Roanoke Rapids"
+  },
+  "Princeville": {
+    "rank": 60,
+    "cover5": 0.050574607586200464,
+    "cover10": 0.024163076022601922,
+    "rank10": 49,
+    "people5": 14964,
+    "minutes": 7.098333333333333,
+    "destination": "Tarboro"
+  },
+  "Laurinburg": {
+    "rank": 61,
+    "cover5": 0.05435764153602336,
+    "cover10": 0.03602218860425762,
+    "rank10": 61,
+    "people5": 19375,
+    "minutes": 0,
+    "destination": "Laurinburg"
+  },
+  "Havelock": {
+    "rank": 62,
+    "cover5": 0.0690327884342814,
+    "cover10": 0.03597935012046651,
+    "rank10": 60,
+    "people5": 20145,
+    "minutes": 0,
+    "destination": "Havelock"
+  },
+  "Henderson": {
+    "rank": 63,
+    "cover5": 0.07119320934739667,
+    "cover10": 0.03088565741432151,
+    "rank10": 54,
+    "people5": 26627,
+    "minutes": 0,
+    "destination": "Henderson"
+  },
+  "Weldon": {
+    "rank": 64,
+    "cover5": 0.07515338234391451,
+    "cover10": 0.034014562784554565,
+    "rank10": 58,
+    "people5": 20893,
+    "minutes": 8.51,
+    "destination": "Roanoke Rapids"
+  },
+  "Rockingham": {
+    "rank": 65,
+    "cover5": 0.07873901743678756,
+    "cover10": 0.043735086479551585,
+    "rank10": 67,
+    "people5": 24715,
+    "minutes": 0,
+    "destination": "Rockingham"
+  },
+  "Roanoke Rapids": {
+    "rank": 66,
+    "cover5": 0.08396287974992674,
+    "cover10": 0.03254392512797675,
+    "rank10": 55,
+    "people5": 27864,
+    "minutes": 0,
+    "destination": "Roanoke Rapids"
+  },
+  "Lumberton": {
+    "rank": 67,
+    "cover5": 0.08539739719187894,
+    "cover10": 0.03631758099837161,
+    "rank10": 62,
+    "people5": 29857,
+    "minutes": 0,
+    "destination": "Lumberton"
+  },
+  "Kinston": {
+    "rank": 68,
+    "cover5": 0.08655113805362379,
+    "cover10": 0.03798573051825323,
+    "rank10": 63,
+    "people5": 26745,
+    "minutes": 0,
+    "destination": "Kinston"
+  },
+  "Hamlet": {
+    "rank": 69,
+    "cover5": 0.08731402235259171,
+    "cover10": 0.04400694606432885,
+    "rank10": 68,
+    "people5": 20277,
+    "minutes": 0,
+    "destination": "Hamlet"
+  },
+  "Bridgeton": {
+    "rank": 70,
+    "cover5": 0.09476094424998786,
+    "cover10": 0.04940154447336732,
+    "rank10": 70,
+    "people5": 28273,
+    "minutes": 15.245000000000001,
+    "destination": "New Bern"
+  },
+  "Dobbins Heights": {
+    "rank": 71,
+    "cover5": 0.09981495236857255,
+    "cover10": 0.044666219056910275,
+    "rank10": 69,
+    "people5": 24698,
+    "minutes": 4.265,
+    "destination": "Hamlet"
+  },
+  "East Spencer": {
+    "rank": 72,
+    "cover5": 0.10613682697770796,
+    "cover10": 0.06616046804937659,
+    "rank10": 73,
+    "people5": 41875,
+    "minutes": 11.743333333333334,
+    "destination": "Salisbury"
+  },
+  "Rocky Mount": {
+    "rank": 73,
+    "cover5": 0.1421604880861591,
+    "cover10": 0.0651854734258259,
+    "rank10": 72,
+    "people5": 54946,
+    "minutes": 0,
+    "destination": "Rocky Mount"
+  },
+  "Goldsboro": {
+    "rank": 74,
+    "cover5": 0.1530364975309934,
+    "cover10": 0.06621194047451662,
+    "rank10": 74,
+    "people5": 47227,
+    "minutes": 0,
+    "destination": "Goldsboro"
+  },
+  "Jacksonville": {
+    "rank": 75,
+    "cover5": 0.1927047553740818,
+    "cover10": 0.08048072797289453,
+    "rank10": 75,
+    "people5": 75015,
+    "minutes": 0,
+    "destination": "Jacksonville"
+  }
+}

@@ -30,3 +30,7 @@ On a push to `main`, [the cover workflow](.github/workflows/cover.yml) runs the 
 Follow [VOICE.md](VOICE.md) for every feature, caption and cover description.
 
 The archive rotates at midnight in the Carolinas. Its first story lives in the From the Archive block in `index.html` so it also works without JavaScript. Add other stories to the entries in [daily-archive.js](assets/daily-archive.js), with a location, headline, description, link text and internal path. Choose pages that have no other link on the cover. This rotation runs independently of the featured investigations.
+
+## Population Explorer
+
+Run `python3 -B tools/town_remoteness.py` after replacing the population workbook. This separate export requires `openpyxl`. It checks the municipal names, counties, census peaks and estimates against `assets/town-populations.json` before writing the 75 measured towns to `assets/town-remoteness.json`. Review the static findings, rankings and town profiles separately when the figures change.

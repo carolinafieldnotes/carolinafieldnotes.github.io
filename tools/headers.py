@@ -57,6 +57,8 @@ def header(page):
     {menu("Field Guides", GUIDES)}
     {menu("Maps", MAPS)}
     {link("Documented Decay", "residential-leads.html")}
+    {link("Vanishing Towns", "towns.html")}
+    {link("Population Explorer", "populations.html")}
     {menu("Browse All", [("Place Index", "places.html"), ("Collections", "index.html#collections")])}
     {link(SEARCH, "find.html", ' aria-label="Search"')}
   </nav>

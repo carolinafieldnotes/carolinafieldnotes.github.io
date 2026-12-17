@@ -1,0 +1,102 @@
+/* Town study, comparison cards and field profiles. */
+.study {padding-bottom:2rem}
+.study :is(section,details):target,.study #rankings:target {scroll-margin-top:1rem;outline:none;background:none}
+.study .study-intro {display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:clamp(28px,4vw,58px) 0;border-bottom:1px solid var(--rule)}
+.study-intro .kicker {margin:0}
+.reading .study h1 {font-size:clamp(40px,4.65vw,68px)}
+.study-intro h1+p,.study .turn,.study .aulander p {font:normal clamp(19px,1.65vw,24px)/1.36 var(--book);margin:.8rem 0 0;max-width:55ch;color:var(--secondary)}
+.reading main .study-button {
+  display:inline-block;flex:none;background:var(--type);color:var(--page);padding:1rem 1.3rem;
+  font:600 16px/1.35 var(--caption);text-decoration:none;border-radius:3px;white-space:normal;text-align:center
+}
+.reading main .study-button:hover {background:var(--accent)}
+#numbers {padding:1.5rem 0 2rem;border-bottom:1px solid var(--rule)}
+#numbers h2 {margin:0 0 1rem;font-size:14px}
+.big-numbers {display:grid;grid-template-columns:repeat(5,1fr)}
+.big-numbers a {display:block;color:var(--secondary);font:16px/1.38 var(--book);text-decoration:none;padding:0 clamp(13px,1.75vw,26px);border-left:1px solid var(--rule)}
+.big-numbers a:first-child {padding-left:0;border:0}
+.big-numbers a:last-child {padding-right:0}
+.big-numbers b {display:block;font:normal clamp(27px,3vw,43px)/1.1 var(--book);letter-spacing:-.045em;color:var(--type);margin-bottom:9px;white-space:nowrap}
+.big-numbers a:hover b,.ranking a:hover,.town-list a:hover {color:var(--accent);text-decoration:underline}
+.boards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;padding:2.2rem 0}
+.reading .study :is(.boards section,#profiles,.browse)>h2,.study .aulander h3 {
+  font:normal clamp(28px,2.7vw,40px)/1.1 var(--book);letter-spacing:-.04em;color:var(--type);margin:0 0 .65rem
+}
+.boards section>p {font-size:15px;line-height:1.5;color:var(--secondary);min-height:4.5em;margin:0 0 1rem}
+.ranking,.town-list {margin:0;padding:0;list-style:none}
+.ranking li,.town-list li {margin:0;padding:0;border-top:1px solid var(--rule)}
+.ranking a {display:grid;grid-template-columns:25px 1fr auto;position:relative;gap:12px;align-items:center;padding:13px 0 16px}
+.ranking a,.town-list a {color:var(--type);font:normal 21px/1.16 var(--book);text-decoration:none}
+.ranking .position {color:var(--accent);font:var(--label)}
+.ranking .result {text-align:right;font-variant-numeric:tabular-nums}
+.ranking small,.town-list small {display:block;color:var(--secondary);font:13px/1.4 var(--caption);margin-top:4px}
+.rank-bar {position:absolute;bottom:0;left:0;height:3px;width:var(--share);background:var(--accent)}
+#remoteness .rank-bar {background:var(--fn-night-ink-badcc6,#447562)}
+.remaining {margin-top:0}
+.study summary {cursor:pointer;min-height:44px;padding:12px 0;line-height:1.4}
+.remaining summary,.continue {color:var(--accent);font:600 15px/1.4 var(--caption)}
+.continue {display:inline-block;margin-top:12px;text-decoration:underline}
+.study :is(#profiles,.browse,.method,.turn) {border-top:1px solid var(--rule);padding-top:1.8rem;margin-top:1.2rem}
+.study .aulander {display:grid;grid-template-columns:1.15fr 1fr;gap:4%;align-items:center;margin:1.6rem 0 2rem;text-decoration:none}
+.aulander figure,.town-book .feature-town figure {margin:0}
+.aulander img,.feature-town figure img {width:100%;height:auto;display:block}
+.aulander figcaption,.feature-town figcaption {margin-top:8px;font:14px/1.46 var(--caption);color:var(--secondary)}
+.study .aulander h3 {font-size:clamp(36px,4vw,64px);margin-top:.4rem}
+.town-list {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2rem}
+.town-list a {display:block;padding:1rem 0}
+#former-places {padding:0;border:0;background:none}
+.study .method {font-size:15px;color:var(--secondary);padding-top:.5rem}
+.study .method p,#former-places p {max-width:78ch}
+.study .turn {max-width:none;font-style:italic}
+#population-summary {font:var(--label);color:var(--accent);margin:1.4rem 0 .5rem;letter-spacing:.05em;text-transform:uppercase}
+#population-summary+p {max-width:75ch;color:var(--secondary);margin:.5rem 0}
+#pop-filters {grid-template-columns:1fr .85fr 1.25fr;gap:1rem;position:static;min-width:0;margin:0;padding:1.25rem 0 .5rem}
+#pop-filters[hidden],#pop-more[hidden] {display:none}
+#pop-filters label {min-width:0}
+#pop-filters select,#pop-filters input {font-size:16px;width:100%;box-sizing:border-box}
+#pop-results {margin:1.3rem 0;gap:1.8rem 2rem}
+#pop-results .atlas-pop-card {display:flex;flex-direction:column;border:0;border-top:1px solid var(--rule);border-radius:0;padding:1.1rem 0 0;background:none}
+#pop-results h2 {font:normal 29px/1.05 var(--book);letter-spacing:-.035em}
+#pop-results h2 a {color:var(--type);text-decoration:none}
+#pop-results .atlas-now .atlas-plot-track span {background:var(--accent)}
+#pop-results .atlas-plot-track {background:var(--wash)}
+.pop-remote {font-size:14px;margin:.4rem 0}
+.pop-remote>div {display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;padding:3px 0;color:var(--secondary)}
+.pop-remote dd {margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pop-remote .selected-metric {color:var(--accent);font-weight:700}
+.atlas-pop-links {margin-top:auto}
+#pop-more {border-color:var(--rule);color:var(--type);min-height:44px}
+.reading .feature-town .town-lead,.reading .feature-town .town-story,.reading .record .town-next {max-width:61ch;font:normal clamp(19px,1.5vw,22px)/1.55 var(--book);margin:.75em 0}
+.reading .feature-town .town-lead {font-size:clamp(22px,1.9vw,28px);line-height:1.28;max-width:50ch}
+.reading .feature-town h2 {font-size:clamp(34px,4vw,54px)}
+.feature-town figure {max-width:740px}
+.reading .feature-town figure {margin-block:1.5rem}
+.reading .record .town-ring {font:15px/1.55 var(--caption);color:var(--secondary)}
+.reading .record .town-next {font-style:italic}
+@media(max-width:965px){
+ .study .study-intro {display:block}
+ .study-intro .study-button {margin-top:1.2rem}
+ .big-numbers {grid-template-columns:repeat(6,1fr);gap:18px}
+ .big-numbers a {grid-column:span 2;border:0;padding:0}
+ .big-numbers a:nth-child(n+4) {grid-column:span 3}
+ .town-list {grid-template-columns:repeat(3,1fr)}
+ .boards {gap:2rem}
+}
+@media(max-width:760px){
+ .study .study-intro {padding:1.6rem 0}
+ .study .study-button {box-sizing:border-box;width:100%}
+ .boards,.study .aulander {grid-template-columns:minmax(0,1fr);gap:1.5rem}
+ .boards section>p {min-height:0}
+ .town-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem}
+ #pop-filters {grid-template-columns:minmax(0,1fr);gap:.6rem}
+ .big-numbers {grid-template-columns:minmax(0,1fr);gap:0}
+ .big-numbers a,.big-numbers a:nth-child(n+4) {display:grid;grid-template-columns:34% 1fr;gap:12px;align-items:center;grid-column:auto;padding:11px 0;border-bottom:1px solid var(--rule)}
+ .big-numbers b {margin:0;font-size:clamp(22px,6.2vw,31px)}
+ .big-numbers a:last-child {border-bottom:0}
+ #numbers {padding:1.4rem 0 .6rem}
+ #numbers h2 {margin:0}
+ .ranking a {font-size:19px;gap:6px;grid-template-columns:20px 1fr auto}
+ .ranking small {font-size:12px}
+ .town-list a {font-size:19px;overflow-wrap:anywhere}
+}
+@media(max-width:420px){.town-list {grid-template-columns:1fr}}

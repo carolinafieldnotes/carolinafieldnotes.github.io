@@ -29,7 +29,7 @@
 .cf-mast .cf-global-nav {
   display:flex;
   align-items:center;
-  gap:clamp(1rem,3vw,2.65rem);
+  gap:clamp(14px,1.65vw,28px);
   font:600 14px/1.3 system-ui,sans-serif;
 }
 .cf-global-nav details {position:relative;padding:0;margin:0;border:0;background:none}
@@ -68,23 +68,25 @@
 .cf-global-nav svg,.ff-form svg {width:21px;height:21px;stroke:currentColor;stroke-width:1.8;fill:none}
 .cf-mast :is(summary:hover,a:hover,[aria-current],details[open]>summary) {color:var(--rust)}
 .cf-mast :focus-visible {outline:2px solid var(--rust);outline-offset:2px}
-@media(max-width:935px){
+@media(max-width:1170px){
   .cf-mast {flex-direction:column;gap:2px;padding:10px 4% 3px}
-  .cf-mast .cf-global-nav {width:min(100%,540px);justify-content:space-between;gap:8px;position:relative}
+  .cf-mast .cf-global-nav {width:min(100%,850px);justify-content:space-between;gap:8px;position:relative}
   .cf-global-nav details {position:static}
   .cf-global-nav details div {left:0}
   .cf-global-nav details:nth-child(2) div {left:50%;transform:translateX(-50%)}
 }
-@media(max-width:570px){
+@media(max-width:830px){
   .cf-mast {padding-inline:3%}
   .cf-mast .cf-logo {font-size:21px;gap:7px;min-height:35px}
-  .cf-mast .cf-global-nav {position:static;font-size:clamp(12px,3.15vw,14px);gap:6px;text-align:center}
+  .cf-mast .cf-global-nav {position:static;display:grid;grid-template-columns:1fr 1fr 1fr;font-size:clamp(12px,3.2vw,14px);gap:0 5px;text-align:center}
   .cf-mast .cf-global-nav details div {left:4%;right:auto}
   .cf-mast .cf-global-nav details:nth-child(2) div {left:50%}
   .cf-mast .cf-global-nav details:last-of-type div {left:auto;right:4%}
   .cf-logo svg {width:26px;height:26px}
-  .cf-global-nav summary {white-space:nowrap}
-  .cf-global-nav>a:first-of-type {justify-content:center;text-wrap:balance}
+  .cf-global-nav summary,.cf-global-nav>a {justify-content:center;text-wrap:balance;min-height:40px}
+  .cf-global-nav details:last-of-type {grid-area:1/3}
+  .cf-global-nav details[open] div {z-index:2}
+  .cf-global-nav details a {justify-content:flex-start}
   .cf-global-nav summary::after {flex:none;margin-left:5px;width:5px;height:5px}
   .cf-global-nav details a {font-size:14px;text-align:left}
   .cf-global-nav [aria-label="Search"] {position:absolute;right:3%;top:calc(6px + env(safe-area-inset-top,0px));margin:0}

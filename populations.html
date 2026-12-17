@@ -1,24 +1,52 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="assets/night/clock.js"></script><link rel="stylesheet" href="assets/night/palette.css"><link rel="stylesheet" href="assets/night/night.css"><link rel="stylesheet" href="assets/masthead.css"><meta name="theme-color" content="#243e31"><title>Population explorer · Carolina Fieldnotes</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="assets/night/clock.js"></script><link rel="stylesheet" href="assets/night/palette.css"><link rel="stylesheet" href="assets/night/night.css"><link rel="stylesheet" href="assets/masthead.css"><meta name="theme-color" content="#243e31"><title>Population Explorer · Carolina Fieldnotes</title>
 <!-- Atlas metadata -->
-<meta name="description" content="Compare each North Carolina municipality’s July 2025 population estimate with its highest recorded census count in the population explorer.">
+<meta name="description" content="Search 550 North Carolina towns by name and county. Compare census peaks with July 2025 estimates and sort 75 towns by development, nearby residents or drive time.">
 <link rel="canonical" href="https://carolinafieldnotes.github.io/populations.html">
-<meta property="og:title" content="Population explorer · Carolina Fieldnotes">
-<meta property="og:description" content="Compare each North Carolina municipality’s July 2025 population estimate with its highest recorded census count in the population explorer.">
+<meta property="og:title" content="Population Explorer · Carolina Fieldnotes">
+<meta property="og:description" content="Search 550 North Carolina towns by name and county. Compare census peaks with July 2025 estimates and sort 75 towns by development, nearby residents or drive time.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://carolinafieldnotes.github.io/populations.html">
 <meta property="og:site_name" content="Carolina Fieldnotes">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://carolinafieldnotes.github.io/assets/app/icon-512.png">
+<meta property="og:image" content="https://carolinafieldnotes.github.io/assets/aulander.webp">
 <!-- End atlas metadata --><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="assets/atlas-mobile.css"><script src="assets/populations.js" defer></script><link rel="manifest" href="/fieldnotes.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" sizes="180x180" href="/assets/app/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Fieldnotes"><link rel="stylesheet" href="assets/edition.css">
+<link rel="stylesheet" href="assets/town-study.css">
 </head><body class="edition reading directory"><a class="skip" href="#content">Skip to content</a><header class="cf-mast">
   <a href="index.html" class="cf-logo"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none"><circle cx="20" cy="20" r="15" stroke="currentColor"/><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-dasharray="1 3"/><path d="M20 0l3.1 15.7L40 20l-16.9 3.2L20 40l-3.7-16.8L0 20l16.3-4.3z" fill="currentColor"/></svg>Carolina Fieldnotes</a>
   <nav aria-label="Main navigation" class="cf-global-nav">
     <details name="atlas"><summary>Field Guides</summary><div><a href="north-belmont.html">North Belmont</a><a href="belmont-mansions.html">Downtown Mansions</a><a href="gaston.html">Gaston Field Guide</a><a href="belmont-storms.html">Storm History</a><a href="haunted.html">Haunted &amp; Creepy</a><a href="standing-sites.html">Standing Sites</a></div></details>
     <details name="atlas"><summary>Maps</summary><div><a href="counties.html">County Atlas</a><a href="map-desk.html">Map Desk</a><a href="gaston-cemeteries.html">Cemetery Atlas</a><a href="infrastructure-atlas.html">Infrastructure That Leads Nowhere</a></div></details>
     <a href="residential-leads.html">Documented Decay</a>
+    <a href="towns.html">Vanishing Towns</a>
+    <a href="populations.html" aria-current="page">Population Explorer</a>
     <details name="atlas"><summary>Browse All</summary><div><a href="places.html">Place Index</a><a href="index.html#collections">Collections</a></div></details>
     <a href="find.html" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>
   </nav>
-</header><main id="content"><div class="wrap atlas-explorer"><header class="title-band intro"><p class="kicker">Population studies · North Carolina</p><h1>Population explorer</h1><p>Compare each town’s July 2025 population estimate with its highest census count.</p></header><details class="reading-list"><summary>Population summary</summary>
-<dl class="atlas-ledger" aria-label="Records in this collection" id="population-summary"><div><dt>Municipalities</dt><dd>550</dd><dd class="ledger-note">In the atlas population records</dd></div><div><dt>Below recorded peak</dt><dd>271</dd><dd class="ledger-note">July 2025 estimate</dd></div><div><dt>Above recorded peak</dt><dd>278</dd><dd class="ledger-note">July 2025 estimate</dd></div></dl>
-</details><div class="atlas-filter explorer-filters" hidden id="pop-filters"><label for="pop-query">Find a town<input id="pop-query" type="search" placeholder="Try Milton or Lewiston Woodville" autocomplete="off"></label><label for="pop-county">County<select id="pop-county"><option value="">All counties</option></select></label><label for="pop-sort">Sort by<select id="pop-sort"><option value="loss">Largest % decline</option><option value="gain">Largest % growth</option><option value="name">Name A–Z</option><option value="size">Largest 2025 estimate</option><option value="oldest">Oldest peak year</option></select></label><output id="pop-count" role="status" aria-live="polite"></output></div><p class="atlas-key"><span></span>Census peak <span></span>July 2025 estimate. The longer bar within each card represents the larger count.</p><div id="pop-results" class="atlas-pop-grid"></div><button type="button" class="btn" id="pop-more" hidden>Show 24 more towns</button><p id="pop-fallback">Prefer the original tables? <a href="towns.html">Open Towns in transition</a> or <a href="downloads/nc-towns-population-rankings.xlsx">download the workbook</a>.</p><p class="sourcebox">Source: Carolina Fieldnotes’ town records. A census peak and a later population estimate are different kinds of counts. Population loss is a lead for virtual exploration, not proof that buildings are vacant.</p></div></main><footer><div class="wrap"><span>Carolina Fieldnotes</span><a href="sources.html#credits">Sources &amp; image credits</a></div></footer></body></html>
+</header>
+<main id="content" class="study"><div class="wrap">
+<header class="study-intro">
+<div><p class="kicker">North Carolina · 550 municipalities</p><h1>Population Explorer</h1>
+<p>Fallston had 627 people at its census peak. The July 2025 estimate came back at 627. Of the 550 places here, Fallston alone landed exactly on the mark.</p></div>
+<a class="study-button" href="towns.html">See Vanishing Towns →</a></header>
+<section class="explore-pop" aria-label="Compare towns">
+<p id="population-summary">271 below peak · 278 above · 1 unchanged</p>
+<p>Search by town or county. Choose a remoteness sort to compare the 75 towns measured for land cover, driving time and nearby population.</p>
+<div class="atlas-filter explorer-filters" hidden id="pop-filters"><label for="pop-query">Find a town<input id="pop-query" type="search" placeholder="Try Milton or Lewiston Woodville" autocomplete="off"></label><label for="pop-county">County<select id="pop-county"><option value="">All counties</option></select></label><label for="pop-sort">Sort by<select id="pop-sort"><option value="loss">Largest % decline</option><option value="gain">Largest % growth</option><option value="name">Name A–Z</option><option value="size">Largest 2025 estimate</option><option value="oldest">Oldest peak year</option><optgroup label="Remoteness · 75 towns">
+<option value="cover5">Least roofs &amp; pavement · 1–5 mi</option>
+<option value="cover10">Least roofs &amp; pavement · 1–10 mi</option>
+<option value="drive">Longest drive to 5,000+</option>
+<option value="nearby">Fewest people within 5 mi</option>
+</optgroup></select></label><output id="pop-count" role="status" aria-live="polite"></output></div><p class="atlas-key"><span></span>Census peak <span></span>July 2025 estimate. The longer bar within each card represents the larger count.</p><div id="pop-results" class="atlas-pop-grid"></div><button type="button" class="btn" id="pop-more" hidden>Show more towns</button>
+<p id="pop-fallback">Prefer the rankings? <a href="towns.html#rankings">Read the leaderboards</a> or <a href="downloads/nc-towns-population-rankings.xlsx">download the workbook</a>.</p>
+</section>
+<details class="method" id="method">
+<summary>About our sources &amp; dating</summary>
+<p>Each of the 550 municipalities has a highest recorded decennial census count and a July 2025 estimate from the North Carolina Office of State Budget and Management. The comparison puts 271 below their peak, 278 above and one exactly even. The years and boundaries vary. Open a town’s record for its census series, housing figures and local sources.</p>
+<p>The remoteness study covers 75 selected towns. For each one, the 2025 USGS Annual National Land Cover Database estimates the share of land covered by roofs, pavement and other hard surfaces. We skip the first mile, exclude open water and measure out to five miles, then ten. The two rings overlap. Changing from the selected street center to the Census point puts Como just ahead of Hamilton.</p>
+<p>Nearby population counts use 2020 Census blocks whose internal points fall within five miles, including the center. Whole blocks make these totals approximate.</p>
+<p>Drive times come from OSRM routes retrieved November 13, 2026. The study tested the 30 closest places with 5,000 or more residents in the 2020 Census, including census-designated places and destinations across state lines. The times are modeled trips to Census points, rounded to minutes. Places already at the threshold count as zero minutes.</p>
+<p><a href="downloads/nc-towns-population-rankings.xlsx">Download the population workbook</a> · <a href="sources.html#research-workbooks">Guide to the workbook tabs</a> <a href="sources.html#credits">Source shelf and image credits</a></p>
+</details>
+<p class="turn">What does a drop of 511 people look like on the street? <a href="town-a.html#aulander">Start at the painted welcome in Aulander</a>.</p>
+</div></main>
+<footer><div class="wrap"><span>Carolina Fieldnotes</span><a href="sources.html#credits">Sources &amp; image credits</a></div></footer></body></html>
