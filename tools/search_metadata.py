@@ -18,7 +18,7 @@ DESCRIPTIONS = {
     "gaston-cemeteries": "Search the Gaston County cemetery inventory by name, then follow maps, deed references and burial records to family plots and church graveyards.",
     "gaston-expanded-residential": "Browse an interactive map of 781 houses, cabins and bungalows in Gaston County, NC, with a searchable register and downloadable research data.",
     "gaston-research-leads": "Explore 23 Gaston County research leads, including the Wolfe dairy farm, Baker’s Mill Store and Hiram Masonic Lodge, with links to the records.",
-    "residential-leads": "Explore the original register of 98 Gaston County houses, cabins and bungalows through county records, street views and maps.",
+    "residential-leads": "A yellow truck outlasts a house on Brown Drive. Compare six addresses in Google Street View and explore 98 Gaston County homes in Documented Decay.",
     "standing-sites": "Track the closure of Cook Literacy Model School and Bossong Hosiery Mills and plans for Firestone plants in Gastonia and Kings Mountain, NC.",
     "haunted": "The Dark Ledger follows North Carolina ghost stories, court cases and local mysteries from Gaston County to the red rain of New Hope Township.",
     "dark-belmont": "Walk downtown Belmont, North Carolina, with a guide to ghost stories, true crime and local history drawn from maps, newspapers and court records.",

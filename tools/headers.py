@@ -10,6 +10,7 @@ GUIDES = [
     ("Gaston Field Guide", "gaston.html"),
     ("Storm History", "belmont-storms.html"),
     ("Haunted &amp; Creepy", "haunted.html"),
+    ("Standing Sites", "standing-sites.html"),
 ]
 MAPS = [
     ("County Atlas", "counties.html"),
@@ -22,6 +23,7 @@ MAPS = [
 # Every investigation has a card or a collection link on the cover.
 def home_destinations():
     links = {"index.html#collections": "#collections", "find.html": "#ff-q"}
+    links.update({"residential-leads.html": "#documented-decay", "standing-sites.html": "#standing-sites"})
     stories = json.loads((ROOT / "data/featured-investigations.json").read_text())
     for story in stories:
         links[story["url"].split("#")[0]] = "#" + story["id"]
@@ -54,7 +56,7 @@ def header(page):
   <nav aria-label="Main navigation" class="cf-global-nav">
     {menu("Field Guides", GUIDES)}
     {menu("Maps", MAPS)}
-    {link("Standing Sites", "standing-sites.html")}
+    {link("Documented Decay", "residential-leads.html")}
     {menu("Browse All", [("Place Index", "places.html"), ("Collections", "index.html#collections")])}
     {link(SEARCH, "find.html", ' aria-label="Search"')}
   </nav>
