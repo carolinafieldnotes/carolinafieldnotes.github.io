@@ -1,5 +1,6 @@
 """Run with python tools/headers.py to refresh the static, JS-optional mastheads."""
 from pathlib import Path
+import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,27 +17,30 @@ MAPS = [
     ("Cemetery Atlas", "gaston-cemeteries.html"),
     ("Infrastructure That Leads Nowhere", "infrastructure-atlas.html"),
 ]
-# On the cover, point readers at the existing story links.
-FEATURES = {
-    "north-belmont.html": "#north",
-    "belmont-mansions.html": "#stowe",
-    "haunted.html": "#ledger",
-    "infrastructure-atlas.html": "#infrastructure",
-    "index.html#collections": "#collections",
-    "find.html": "#ff-q",
-}
+
+
+# Every investigation has a card or a collection link on the cover.
+def home_destinations():
+    links = {"index.html#collections": "#collections", "find.html": "#ff-q"}
+    stories = json.loads((ROOT / "data/featured-investigations.json").read_text())
+    for story in stories:
+        links[story["url"].split("#")[0]] = "#" + story["id"]
+    return links
+
+
 COMPASS = '''<svg viewBox="0 0 40 40" aria-hidden="true" fill="none"><circle cx="20" cy="20" r="15" stroke="currentColor"/><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-dasharray="1 3"/><path d="M20 0l3.1 15.7L40 20l-16.9 3.2L20 40l-3.7-16.8L0 20l16.3-4.3z" fill="currentColor"/></svg>'''
 SEARCH = '''<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>'''
 
 
 def header(page):
     home = page.name == "index.html"
+    destinations = home_destinations() if home else {}
     # The standalone infrastructure guide is also distributed as a download.
     base = "" if page.parent == ROOT else "https://carolinafieldnotes.github.io/"
 
     def link(label, path, attrs=""):
         active = ' aria-current="page"' if path == page.name else ""
-        dest = FEATURES.get(path, path) if home else path
+        dest = destinations.get(path, path)
         return f'<a href="{base}{dest}"{attrs}{active}>{label}</a>'
 
     def menu(title, items):

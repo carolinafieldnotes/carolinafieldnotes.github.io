@@ -1,0 +1,79 @@
+.jeepers-story {
+  width:min(90%,1180px);
+  margin:auto;
+  font-size:clamp(19px,1.55vw,22px);
+  line-height:1.58;
+  --space:clamp(38px,5vw,74px);
+}
+.jeepers-story :is(figure,figcaption) {margin:0}
+.jeepers-story img {display:block;width:100%;height:auto}
+.jeepers-story figcaption {
+  padding-top:10px;
+  font:14px/1.52 system-ui,sans-serif;
+  color:var(--muted);
+}
+.jeepers-story a {text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--red)}
+.jeepers-story p+p {margin-top:1em}
+.jeepers-story h2 {
+  display:block;
+  margin-bottom:20px;
+  font:normal clamp(32px,3.5vw,52px)/1.06 Georgia,serif;
+  color:inherit;
+  text-transform:none;
+  letter-spacing:-.04em;
+  text-wrap:balance;
+}
+.jeepers-story h2::after {display:none}
+.opening,.mall,.plates,.companion-body {
+  display:grid;
+  grid-template-columns:1fr 1.25fr;
+  align-items:center;
+  gap:clamp(30px,5vw,78px);
+}
+.opening {padding:var(--space) 0 32px;border-bottom:1px solid var(--rule)}
+.jeepers-story .dateline,.plates strong {
+  color:var(--red);
+  font:bold 13px/1.4 "Courier New",monospace;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.opening h1 {font-size:clamp(80px,9vw,132px);letter-spacing:-.065em;line-height:1.02;margin:16px 0 22px}
+.opening h1 em {display:block;font-size:.49em;letter-spacing:-.045em;line-height:1.16}
+.standfirst {font-size:clamp(22px,2.05vw,32px);line-height:1.28;text-wrap:pretty}
+.opening time {display:block;color:var(--muted);margin-top:22px;font:14px system-ui,sans-serif}
+.reading {max-width:680px;margin:var(--space) auto}
+.jeepers-story .reading:first-of-type>p:first-child::first-letter {
+  float:left;
+  color:var(--red);
+  font-size:3.45em;
+  line-height:.84;
+  margin:.08em .1em 0 0;
+}
+.mall,.companion-body {max-width:1040px;margin:auto;grid-template-columns: .78fr 1.22fr}
+.plates {grid-template-columns:repeat(2,1fr);gap:24px;margin:var(--space) 0;align-items:start}
+.plates strong {margin-right:6px}
+.companion {border-top:1px solid var(--ink);padding:var(--space) 0}
+.companion :is(.dateline,h2) {text-align:center}
+.companion h2 {margin:12px auto 32px}
+.companion-body {grid-template-columns:1.24fr 1fr;align-items:start}
+.research {border-top:1px solid var(--rule);padding:26px 0 34px;color:var(--muted);font:16px/1.64 system-ui,sans-serif}
+.research summary {cursor:pointer;font-size:17px}
+.research h3 {font:normal 26px Georgia,serif;letter-spacing:-.02em;color:var(--ink);margin:1.5em auto .5em}
+.research :is(h3,p) {max-width:720px}
+.research p {margin-inline:auto}
+@media(max-width:840px){
+  .opening,.mall,.companion-body {grid-template-columns:1fr}
+  .jeepers-story {max-width:680px}
+  .opening {padding:32px 0 24px;gap:24px}
+  .opening h1 {font-size:clamp(63px,13.6vw,100px);margin:10px 0 16px}
+  .opening h1 em {font-size:.55em}
+  .opening time {margin-top:14px}
+  .opening .dateline,.companion .dateline {font-size:12px}
+  .mall figure {max-width:360px;margin:auto;order:2}
+  .companion :is(.dateline,h2) {text-align:left}
+  .companion h2 {margin-bottom:18px}
+}
+@media(max-width:600px){
+  .plates {grid-template-columns:1fr}
+  .jeepers-story figcaption {font-size:13px}
+}

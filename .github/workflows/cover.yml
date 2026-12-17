@@ -1,0 +1,36 @@
+name: Refresh the cover and sitemap
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/featured-investigations.json
+      - '**/*.html'
+      - tools/*.py
+      - .github/workflows/cover.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: build-fieldnotes-cover
+  cancel-in-progress: false
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/update_homepage.py
+      - name: Publish generated files only when the build changed them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html places.html assets/field-finder/index.js sitemap.xml robots.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the Fieldnotes cover and sitemap"
+          git push origin HEAD:main
+          # Token-authored pushes do not automatically start a branch-based Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

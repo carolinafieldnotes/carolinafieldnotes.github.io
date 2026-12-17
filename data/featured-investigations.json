@@ -1,0 +1,66 @@
+[
+  {
+    "id": "jeepers",
+    "title": "Jeepers! at Eastridge Mall",
+    "eyebrow": "Gastonia · 246 N. New Hope Rd.",
+    "deck": "Most kids have to grow tall enough to ride a roller coaster. On the third floor of Eastridge Mall, you could grow too tall for Python Pit.",
+    "url": "jeepers-eastridge.html",
+    "image": "assets/jeepers/python-pit-williamsburg.jpg",
+    "imageAlt": "The green snake train from Gastonia’s Python Pit banks around a curve at Go-Karts Plus in Williamsburg, Virginia",
+    "date": "2026-12-16",
+    "collection": "change",
+    "aliases": "Jeepers Eastridge Mall Gastonia Gaston County North Carolina Westfield 246 N New Hope Road Rhyne Dairy Farm Concord Mills Cabarrus County 8321 Concord Mills Boulevard Charlotte indoor amusement park Python Pit roller coaster 63 inches third floor Sea Serpent Fun Spot Atlanta Go-Karts Plus Williamsburg",
+    "credit": "Jeremy Thompson photographed Python Pit in Williamsburg in 2023.",
+    "photoSource": "https://www.flickr.com/photos/rollercoasterphilosophy/53008883505/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "id": "stowe",
+    "title": "The Stowe Compound",
+    "eyebrow": "29 N. Main St · Belmont",
+    "deck": "From Main Street, the trees hide almost everything. From above, a green roof appears between the pond and the railroad.",
+    "url": "belmont-mansions.html#stowe-compound",
+    "image": "assets/belmont-mansions/stowe-compound-2023.webp",
+    "imageAlt": "A wooded estate and pond beside the railroad in Belmont, seen from above in 2023",
+    "date": "2026-12-15",
+    "collection": "local",
+    "credit": "The 2023 aerial of the Stowe grounds comes from Gaston County GIS."
+  },
+  {
+    "id": "north",
+    "title": "North Belmont",
+    "eyebrow": "Mill villages",
+    "deck": "A hand-drawn map brings back the shops, ballfields and picture house of the 1950s.",
+    "url": "north-belmont.html",
+    "image": "assets/north-belmont/acme-1921.webp",
+    "imageAlt": "Acme Spinning and its water tower in 1921",
+    "date": "2026-12-14",
+    "collection": "local",
+    "credit": "The Acme view comes from the 1921 Gazette."
+  },
+  {
+    "id": "infrastructure",
+    "title": "Infrastructure That Leads Nowhere",
+    "eyebrow": "Railways & roads",
+    "deck": "Follow a rail line to the water’s edge or a city street down an old runway.",
+    "url": "infrastructure-atlas.html",
+    "image": "assets/belmont-storms/rail-washout.webp",
+    "imageAlt": "Railroad track drifting in the Catawba after the Belmont bridge washed out in 1916",
+    "date": "2026-12-13",
+    "collection": "change",
+    "credit": "Southern Railway’s photograph shows the 1916 Catawba flood at Belmont."
+  },
+  {
+    "id": "ledger",
+    "title": "The Dark Ledger",
+    "eyebrow": "Haunted & creepy",
+    "deck": "Read the court cases and newspaper accounts behind Carolina ghost stories.",
+    "url": "haunted.html",
+    "image": "assets/haunted/loray-1908.webp",
+    "imageAlt": "Mill workers outside the Loray Mill in 1908",
+    "date": "2026-12-12",
+    "collection": "local",
+    "credit": "The Loray Mill photograph dates to 1908."
+  }
+]

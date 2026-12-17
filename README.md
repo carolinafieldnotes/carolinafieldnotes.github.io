@@ -1,1 +1,26 @@
-# tarajf834-prog.github.io
+# Carolina Fieldnotes
+
+## Publish an investigation
+
+Add the article HTML with its title, description, canonical and social tags. Save its photograph in `assets/`. Include the source, photographer and license in the story.
+
+Add one object to [the cover manifest](data/featured-investigations.json). Keep earlier stories in the file. Use plain text for `title`, `eyebrow`, `deck` and `imageAlt`, a unique lowercase slug for `id`, a local HTML path for `url` and an `assets/` path for `image`. Use a real calendar date in `YYYY-MM-DD` format. An article URL can include a fragment.
+
+The newest date leads. The next three stories fill the side column. Ties follow file order. Dates rank stories immediately, including future dates. The December 12–15, 2026 dates for the four original features preserve their editorial order.
+
+- `collection` selects the link that remains in the homepage grid after a story rotates out. Use `local` (default), `change` or `deep`.
+- `aliases` adds search terms. The build preserves existing curated search results.
+- `credit` supplies the homepage photo credit. Include `photoSource`, `license` and `licenseUrl` together to link the original and license.
+
+## Build and check
+
+Run from the repository root with Python 3.10 or newer. No packages are required.
+
+```sh
+python3 -B tools/update_homepage.py
+python3 -B tools/test_homepage.py
+```
+
+The build refreshes the static cover, social image, Place Index, search entries, sitemap and robots file. Leave the paired generation comments in `index.html` intact. The sitemap also includes HTML pages outside the manifest. The tests run in a temporary directory.
+
+On a push to `main`, [the cover workflow](.github/workflows/cover.yml) runs the build for manifest, HTML and tool changes. It commits generated changes only when needed and requests a Pages rebuild. Running the build locally and committing its outputs alongside the article publishes everything in one revision.

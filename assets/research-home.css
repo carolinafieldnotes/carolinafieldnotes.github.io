@@ -67,12 +67,13 @@ h3 {font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;line-height:1.08;text
 .stories a:nth-child(2) {padding-top:0}
 .stories a:last-child {padding-bottom:0}
 .stories img {width:100%;height:100%;min-height:0;object-fit:cover;display:block}
-.plate {height:100%;overflow:hidden}
-#infrastructure img {object-position:43% top;height:119%;max-height:none}
+.plate {height:100%;min-height:0;overflow:hidden}
+#infrastructure:not(.lead) img {object-position:43% top;height:119%;max-height:none}
 .stories span {display:block;margin-bottom:7px}
 .stories p,#county-curiosity p {color:var(--muted);margin-top:.45em;line-height:1.4}
 .stories .lead {grid-row:span 3;display:block;padding:0}
 .lead img {aspect-ratio:1.94;height:auto;object-position:50% 61%;margin-bottom:20px}
+#jeepers img {object-position:22% 48%}
 .lead h3 {font-size:clamp(36px,3.65vw,60px)}
 .lead p,#county-curiosity p {font-size:clamp(18px,1.4vw,21px);max-width:70ch}
 #county-curiosity {padding:36px 0 40px;border-block:1px solid var(--ink);display:grid;grid-template-columns:1fr 2.15fr;gap:32px}
@@ -86,6 +87,7 @@ h3 {font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;line-height:1.08;text
 .columns h3 {font-size:clamp(23px,2vw,30px);min-height:2.3em;margin-bottom:12px}
 .columns a {display:block;padding:9px 0;border-top:1px solid var(--rule)}
 footer {border-top:1px solid var(--rule);display:flex;gap:20px;justify-content:space-between;padding:24px 0 40px;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
+footer p a {white-space:normal}
 footer summary {cursor:pointer}
 footer p {max-width:65ch;margin:12px 0}
 footer a {text-decoration:underline;white-space:nowrap}

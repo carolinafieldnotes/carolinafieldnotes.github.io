@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://carolinafieldnotes.github.io/"
 DESCRIPTIONS = {
     "index": "A personal atlas of changing towns, forgotten infrastructure, and the traces they leave on the map.",
+    "jeepers-eastridge": "Inside Jeepers! at Eastridge Mall in Gastonia, NC, the third-floor ceiling put a 63-inch limit on Python Pit. Trace two coasters from Gastonia and Concord Mills.",
+    "county-cabarrus": "Explore Concord and Mount Pleasant in Cabarrus County, North Carolina, including Jeepers! at Concord Mills and its Python Pit roller coaster.",
     "north-belmont": "Explore North Belmont, NC, through the Gay Theatre, Stowe Spinning, Acme Mill and a hand-drawn map of 42 landmarks in the 1950s mill villages.",
     "belmont-mansions": "Find the Stowe compound at 29 N. Main St., Belmont, NC. Compare aerial photographs, auction records and maps of the Stowe and Lineberger houses.",
     "belmont-storms": "Follow the 1916 Catawba River flood and later storms through Belmont and North Belmont, NC, with photographs of washed-out bridges and damaged streets.",
@@ -65,7 +67,6 @@ TITLES = {
 }
 # Use a photograph from the story when possible. Indexes share the atlas compass.
 IMAGES = {
-    "index": "belmont-mansions/stowe-compound-2023.webp",
     "belmont-mansions": "belmont-mansions/stowe-compound-2023.webp",
     "north-belmont": "north-belmont/acme-1921.webp",
     "belmont-christmas": "north-belmont/cason-christmas-train-2015.webp",
@@ -116,14 +117,14 @@ def update(path):
     head = re.sub(r"<title>.*?</title>", f"<title>{escape(title)}</title>", head, count=1)
     description = DESCRIPTIONS.get(page) or series_description(page, body)
     url = BASE if page == "index" else BASE + path.relative_to(ROOT).as_posix()
-    image = re.search(r'<img\b[^>]*?src="/?assets/([^"]+\.(?:webp|jpg|png))"', body)
+    image = re.search(r'<img\b[^>]*?src="/?assets/([^"]+\.(?:webp|jpe?g|png|avif|gif))"', body)
     asset = IMAGES.get(page, image[1] if image else "app/icon-512.png")
     if not (ROOT / "assets" / asset).is_file():
         raise FileNotFoundError(asset)
     og = {
         "title": title,
         "description": description,
-        "type": "website",
+        "type": "article" if page == "jeepers-eastridge" else "website",
         "url": url,
         "site_name": "Carolina Fieldnotes",
         "locale": "en_US",
@@ -143,11 +144,25 @@ def update(path):
     return url
 
 
-if __name__ == "__main__":
-    pages = [*ROOT.glob("*.html"), *ROOT.glob("downloads/**/*.html")]
+def public_pages():
+    return [p for p in ROOT.rglob("*.html")
+            if not any(part.startswith((".", "_")) for part in p.relative_to(ROOT).parts)
+            and not re.fullmatch(r"google[0-9a-f]+\.html", p.name)]
+
+
+def write_sitemap():
+    # New articles with hand-written metadata are also crawlable.
+    urls = [BASE if p == ROOT / "index.html" else BASE + p.relative_to(ROOT).as_posix()
+            for p in public_pages()]
     sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    for url in sorted(update(p) for p in pages):
+    for url in sorted(urls):
         ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = url
     ET.indent(sitemap)
     ET.ElementTree(sitemap).write(ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+
+
+if __name__ == "__main__":
+    for page in public_pages():
+        update(page)
+    write_sitemap()
