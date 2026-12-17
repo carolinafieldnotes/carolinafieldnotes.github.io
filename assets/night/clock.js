@@ -97,14 +97,13 @@
  }
  const configs={
  'belmont-mansions.html':{
-  body:'.estate-main', next:['North Belmont','north-belmont.html'],ref:'House-by-house index & map links',sources:'sources',referenceNodes:'#houses',
+  body:'.estate-main', staticEnding:true,ref:'House index and street maps',sources:'sources',referenceNodes:'#houses',
   chapters:[
-   ['chapter-stowe-compound','The Stowe compound','', ['stowe-compound']],
-   ['chapter-mansions-hill','The houses on the hill','North Main and West Woodrow bring the Linebergers’ two houses and their neighbors into view.', ['north-main']],
-   ['chapter-mansions-central','South Central Avenue','Cross to another stretch of family houses. Compare three Stowe households, including the manor rebuilt after a fire.', ['south-central']],
-   ['chapter-mansions-core','Before the brick estates','The older houses near Catawba Street tell what downtown was like before the biggest mills. Follow their owners into the newspaper and court records.', ['early-core','paper-trail','downtown-records']]
-  ],
-  method:['Each entry gives photo dates, current map addresses and older inventory numbers. View these homes from public streets.','sources.html']
+   ['chapter-stowe-compound','The Stowe Compound','', ['stowe-compound']],
+   ['chapter-mansions-hill','The houses on the hill','Two of the biggest changes on North Main happened indoors. The ballroom went to the children. The pharmacist’s house became a restaurant.', ['north-main']],
+   ['chapter-mansions-central','South Central Avenue','The architects of Stowe Manor had barely finished the house when they had to start over.', ['south-central']],
+   ['chapter-mansions-core','Before the brick estates','When the federal government came looking for a post office site, a house on Main Street took a short trip down an alley.', ['early-core','paper-trail','downtown-records']]
+  ]
  },
  'gaston.html':{
   body:'main > .wrap:has(.atlas-filter)',hero:'.intro',next:['North Belmont','north-belmont.html'],ref:'Search the Gaston County atlas',
@@ -198,19 +197,24 @@
    ref.append(rlinks);
   }
   const src=config.sources&&document.getElementById(config.sources);
+  const ending=config.staticEnding && body.querySelector(':scope > .story-next');
   if(config.referenceNodes)for(const node of Array.from(body.querySelectorAll(':scope > '+config.referenceNodes)))ref.append(node);
   for(const rest of [...body.children]){
-   if(rest===guide||rest===hero||rest===src||rest.matches('script,style,template'))continue;
+   if(rest===guide||rest===hero||rest===src||rest===ending||rest.matches('script,style,template'))continue;
    if(rest.classList.contains('au-crumb'))continue;
    ref.append(rest);
   }
   guide.append(ref);
-  const method=make('details','story-method');method.append(make('summary','','Sources & methodology'));
-  const text=make('div','story-prose');text.append(make('p','',config.method[0]),link('Open the atlas source shelf',config.method[1]));
-  if(src)text.prepend(src);
-  method.append(text);guide.append(method);
-  const next=make('section','story-next');next.setAttribute('aria-label','Next story');
-  next.append(make('span','cf-mode','Next story'),link(config.next[0]+' →',config.next[1]));guide.append(next);
+  if(config.staticEnding){
+   guide.append(src,ending);
+  }else{
+   const method=make('details','story-method');method.append(make('summary','','Sources & methodology'));
+   const text=make('div','story-prose');text.append(make('p','',config.method[0]),link('Open the atlas source shelf',config.method[1]));
+   if(src)text.prepend(src);
+   method.append(text);guide.append(method);
+   const next=make('section','story-next');next.setAttribute('aria-label','Next story');
+   next.append(make('span','cf-mode','Next story'),link(config.next[0]+' →',config.next[1]));guide.append(next);
+  }
   const hash=location.hash.slice(1); const jumpTarget=hash&&document.getElementById(hash);
   if(jumpTarget&&guide.contains(jumpTarget))requestAnimationFrame(()=>jumpTarget.scrollIntoView({block:'start'}));
  }
